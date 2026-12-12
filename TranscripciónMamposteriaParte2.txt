@@ -1,0 +1,4029 @@
+01 de diciembre 
+0:12
+Ups. Ups. Bueno, nuevamente buenas tardes para
+0:20
+todos. Eh, me confirman, por favor, que quienes
+0:25
+estén virtual si me escuchan bien y estén viendo la presentación ya, sus
+0:29
+pantallas. Correcto. Eto.
+1:01
+¿Alguien puede decir algo que no sé si los
+1:12
+escucho a los virtuales? Se escucha.
+1:30
+Pero yo no escucho. C. Ahí me escuchan.
+2:35
+Okay. Y alguien puede hablar. Yo no los escuches
+2:45
+eh nuevamente un problema. ¿Alguien puede hablar ahí?
+2:52
+Profe, ¿me escucha ahí? Sí, me están escuchando,
+2:55
+profe. Nosotros sí lo escuchamos. Y alguien está hablando allá.
+3:04
+¿Puedes hablar tú? Hola. Hola.
+3:07
+Hola, profe. Eh, no, yo no se escucha.
+3:36
+Okay. Ahí escuchan.
+4:53
+Bueno, listo. Sí, profe, se escucha ahí también. Ya.
+4:59
+Entonces, gracias ahí por la prueba.
+5:07
+Entonces, ahora sí, dudas, preguntas, comentarios.
+5:18
+Profe, profe, yo tenía unas dudas, pero no sé si pues es del trabajo, no sé si
+5:22
+ahorita al finalizar la clave. Pues si quiere bien pueda
+5:27
+de una vez si lo crees pertinente. Profe, es que es es que no como no nos
+5:36
+están cumpliendo las derivas, entonces eh queremos elegir otro ladrillo, pero
+5:41
+es que como que no hay mucha variedad, no se encuentra como ladrillos más
+5:46
+ligeros o de mayor resistencia. Y la pregunta es,
+5:56
+la pregunta debería, de hecho, pues son varias porque es que por lo general
+6:00
+cuando se elige ladrilla de concreto como que tiene mayor resistencia, pero
+6:08
+no las unidades deilla tienen mayor
+6:11
+resistencia clase concreto, pero por lo menos cuando se calcula el F
+6:16
+prima M con las mismas características da mayor la F prima M. Bueno, aunque
+6:22
+habrá que meter las características propias del ladrillo.
+6:25
+Claro que sí. De la unidad de mampos. Sí,
+6:30
+pero bueno, entonces en Arcillo es que igual ya tenemos una resistencia muy
+6:34
+alta que es de 28 y aún así no cumple. De 28. ¿Qué? Es la unidad.
+6:42
+De la unidad. Sí. Le dicen eventualmente si pueden escoger
+6:48
+otros muros. estructurales, quitar reboques, reducir masa,
+6:54
+calcular la rigidez con base en la sección transformada.
+6:59
+Recuerdan que aquí mostramos como potenciales
+7:02
+salidas cuando no se cumplían derivas o aumentar resistencia de morteros.
+7:09
+En el medio hay unidades de hasta 40 megapascales.
+7:15
+Sí. Y de hecho e para reducir peso pues ahí sí complicado
+7:23
+porque no usted nos dio creo que las el espesor de de la los espesor del mortero
+7:32
+y ya eso lo único que está calculando pues esas cositas que que tiene la
+7:37
+edificación. Yo estaba pensando eran tener en cuenta
+7:41
+el aporte de los muros perpendiculares. Eh, realmente no es práctico y si lo
+7:50
+haces tienes que poner un detalle de conexión efectiva
+7:54
+que lo mostramos acá también es una opción, no es muy práctico, pero es una
+7:58
+opción. Pero de poder la respuesta es sí se
+8:06
+puede. Sí, sí se puede, hay que considerarlos adecuadamente.
+8:13
+Y digamos ahí se se tendría en cuenta la inercia de, o sea, digamos en un muro se
+8:19
+tendría en cuenta la inercia de los muros perpendiculares, pues con el con
+8:23
+la inercia más el área por la distancia del cuadrado. Entonces,
+8:27
+y calculas como una sección en i, pero de lo que está dentro del ancho de alet
+8:31
+efectivo. Mm. Así.
+8:38
+Sí. Y digamos ahí, o sea, solamente ería para aporte de inercia. De resto los
+8:44
+muros siguen siendo como por decirlo individuales cada un, o sea, un muro.
+8:49
+Así es. Porque es que yo lo que yo lo que hice
+8:53
+fue como usted sabe que nosotros calculamos el espesor con la inercia, o
+8:59
+sea, la inercia sobre la longitud del muro, entonces se me ocurrió meterle esa
+9:04
+inercia ahí y obviamente eso aumenta el espesor a un espesor irreal como 400 mm,
+9:11
+pero mucho más de lo que No, pero revisa eso porque si ese
+9:14
+espesor está así no no es sensato. revisa el cálculo porque si puede
+9:19
+aumentar un poco el espesor, calcularlo con la inercia,
+9:24
+pero no hasta allá, hasta 400 mm. O sea, pero si sí si sí si es correcto,
+9:31
+o sea, porque es que no sé si me entendió el, por ejemplo, en un muro le
+9:36
+metí esa esa inercia adicional de los de los otros muros
+9:42
+perpendiculares que tiene y eso aumenta el espesor también. Por ejemplo, si es
+9:47
+de 120 mm, aumenta 400 mm. Recuerden, ¿no? No, recuerden una cosa
+9:51
+es la inercia, ¿no? O sea, usted va aumentar la inercia si tiene una sección
+9:56
+en i. Para quienes están aquí, Juan Carlos está preguntando, me está
+10:01
+diciendo que no le cumplen los eh digamos las derivas, que qué puede
+10:05
+hacer. Eh,
+10:09
+básicamente, digamos, si yo escojo los muros que
+10:14
+están de manera perpendicular, que eso es posible, no se hace
+10:19
+normalmente, pero básicamente si usted va a analizar
+10:24
+en este sentido, en el X, si usted quiere agarrar los muros que están de
+10:28
+manera perpendicular, usted puede aumentar la inercia teniendo lo que está
+10:33
+dentro del ancho efectivo de las aletas. Y esta sería la inercia, el momento de
+10:39
+inercia que le asigna a este elemento, ¿okay? Pero no va a aumentar el espesor
+10:47
+efectivo para cálculos de eh áreas a compresión. Usted lo puede tratar como
+10:53
+una sección rectangular equivalente, sí, si quiere, no hay problema, pero para
+10:57
+efectos solo de inercia. ¿Me hago entender?
+11:05
+Okay, listo. ¿Algo más que me dice que me
+11:11
+tenías más preguntas? E
+11:19
+creo que me pido. Bueno, después le pregun
+11:28
+preguntas al programa. Okay, profe, yo tengo una pregunta respecto a
+11:36
+las derivas. Sí se puede, si es posible. Claro que sí que pueda.
+11:40
+Okay, profe, respecto a el porcentaje pues eh máximo que se
+11:47
+puede permitir en los desplazamientos, eh todos los muros, solo para confirmar,
+11:54
+los diseñamos como voladizos, ¿cierto? Así es. El modelo envoladizo. Sí, señor.
+12:01
+Okay. O sea, eso quiere decir que tanto en ambas direcciones
+12:07
+vamos a tomar del 1%, no del pun.
+12:13
+El 1% está asociado a un modo de falla por flexión. Eso no quiere decir que sea
+12:19
+un elemento envoladizo necesariamente. Okay, okay, okay. Perfecto, prof.
+12:26
+Gracias. Bueno, con gusto.
+12:31
+¿Alguien más acá? Compañeros presenciales? ¿Todo está
+12:40
+claro? ¿Dudas, preguntas?
+12:48
+Sigamos entonces aquí nuestras clases.
+12:54
+Eh, mensaje parroquial. El examen pues ya estaba dicho y la
+13:00
+entrega del trabajo es el 10 de diciembre.
+13:03
+El examen por ahora es acá presencial, a menos que alguien tenga una situación
+13:08
+particular y me escribe, pero por ahora está pensado para que sea acá en el
+13:14
+salón de clase. Insisto, a menos que alguien tenga una situación particular y
+13:19
+me lo hace saber. Okay, para que tengamos esto presente. De
+13:25
+hecho, las clases se terminan el próximo jueves porque el martes es festivo y el
+13:32
+jueves de la otra semana sería el examen y la entrega del trabajo.
+13:38
+¿Qué va a caer en el examen? Si insisto, si usted entiende lo que hay que hacer
+13:44
+en el trabajo, seguramente le irá muy bien
+13:49
+para que ahí lo tengan presente. Y acá hemos presentado también eh cómo hacer
+13:55
+las cosas. No les voy a pedir, ah, calcúlme, no desarróllenme el diagrama
+14:00
+de interacción de este mur, que es lo que vamos a terminar de ver hoy, pues
+14:03
+ese tipo de cosas, ¿no? Cosas que se puedan hacer acá donde ustedes puedan
+14:07
+aplicar esos conceptos y esos números que hicieron en su trabajo acá en la
+14:12
+evaluación. Okay, pueden sacar las notas. Sí, igual
+14:18
+que la vez pasada. Necesitan calculadora. Bien.
+14:28
+necesitan Excel, ¿no? Con una calculadora es suficiente.
+14:36
+Okay. Entonces, ese mensaje ahí como para confirmar y no perdamos las
+14:42
+nociones de del tiempo, porque ya esto en teoría
+14:47
+el mensaje de la vicerrectoría de CES de la facultad es tratemos de terminar el
+14:53
+semestre, por supuesto. Nosotros digamos vamos a tratar de terminarlo con en los
+14:58
+tiempos que son y de hecho no no hay más tiempo, pues hasta el 17 creo que es
+15:03
+como máximo se pueden pasar notas o algo así a terminar las 18.
+15:08
+Entonces, la idea es como con el trabajo y y el examen tener tiempo prudente para
+15:14
+evaluar, para hacer las calificaciones pertinentes,
+15:18
+informarle las notas y pasarlas para que, digamos, estemos ahí al último día
+15:23
+no estemos corriendo por alguna equivocación.
+15:26
+Entonces, básicamente la clase es esta y la del próximo jueves para efectos de
+15:33
+trabajo y de examen. ¿Queda claro,
+15:40
+profe? Sí. M tengo una pregunta. Claro que sí. Respecto a los muros no
+15:48
+estructurales, que en el caso de la edificación que tenemos, por
+15:54
+decir, esos que quedan en las ventanas, hm, podemos tomar, pues se toma como una
+16:01
+altura promedio o porque eso no pues no está como especificado.
+16:08
+Eh, sí pueden tomar una altura de 120 si usted quiere y el resto que sea ventana.
+16:14
+Hm. o de uno. Sí, ya la tomamos. Ah, bueno, está bien.
+16:21
+Asuman algo. Están preguntando acá para los la altura de los elementos no
+16:25
+estructurales de las ventanas, lo que llamamos sillares. Esto que está aquí,
+16:30
+este tipo de cosas, pillares, ¿qué altura? Normalmente eso va un 1 con 20
+16:36
+para efectos de cálculo de masa. Y en cuanto también a los muros que
+16:40
+están en la zona de circulación pasa lo mismo. Sí.
+16:46
+Muros que estén en la zona de circulación
+16:50
+están debajo de ventanas, ¿no?
+16:54
+E en planta son cuatro apartamentos.
+17:01
+Sí. Entonces esa zona de circulación eh también encierra como donde están las
+17:06
+escaleras y se ven como unos bordecitos o no sé si lo estoy mal interpretando.
+17:17
+Yo miro algo acá. Eso que se ve como azul en el plano que
+17:21
+son como vidrios, ¿no? Sí, sí. Eso,
+17:27
+profe. Y no puedo decir que esos son muros y ahí aumenta la rigidez.
+17:32
+Los muros estructurales los seleccionan ustedes como diseñadores,
+17:36
+no hay problema con eso. Si ustedes creen que esos muros que dijeron que no
+17:42
+eran estructurales eh los necesitan como estructurales, bien pueda, no hay
+17:47
+problema. Ah, o sea, que se puede colocar los
+17:51
+muros no estructurales como estructurales, o sea, porque es que creo
+17:55
+que en el plano hay unos muros que son como amarillos, que están al de los
+17:58
+baños, entonces imagino que pues esos esos son muros que se tendrían que
+18:03
+perforar para tener las toas. Bueno, son eso se puede [ __ ] como muro
+18:10
+estructural. ¿Alguien alguien puede presentar el
+18:12
+plano? En este computador no tengo cats, profe. Yo
+18:19
+bien pueda profe, ¿ya están viendo?
+18:37
+Sí, señor. Pues aquí se ve, aquí se ve que esta
+18:42
+parte son los muros, los de rojo. Aquí esa parte que es el pasillo, la
+18:48
+parte de circulación. Bueno, esa es la planta de piso típico.
+18:53
+Entonces, esto me imagino que sería como una ventana porque pues como esto es un
+18:58
+pasillo aquí, esto debería tener una Sí, esos muros de ahí, si eso era a los
+19:03
+que se refería Jennifer y para todos, esos son seguramente pasamanos que no
+19:08
+son de altura completa o muros también a media altura.
+19:13
+Sí, pueden tomarlos entonces así.
+19:17
+Sí. Y también acá está eso amarillo queino que serían muros que como están
+19:22
+aquí en el baño tienen deberían tener como bueno, menos que aquí esa sería una
+19:27
+cavidad para la parte de los de los tubos, ¿no?
+19:30
+Así es. Sí, eso se llaman esa tipo de cavidades se
+19:34
+llaman buitrones, ¿sí? Que por es donde se pasan todas las tuberías que vienen.
+19:39
+Sí. Pero eso que está en amarillo, si usted
+19:42
+lo cree pertinente tomarlo como estructural, pues tómelo, no hay
+19:46
+problema. Pues yo creo que aportaría ahí medio
+19:50
+algo esto.
+19:53
+Yo creo que no, pero pero si quiere hágale con toda confianza.
+19:59
+Aunque si uno tomara esto, esto, esto, yo creo que sí es es este no es un muro
+20:07
+que llega hacia arriba porque se Yo creo que no. Yo creo que no, pero es
+20:11
+un muro que llega hasta la altura del pues del mesón.
+20:15
+Yo creo que no, porque recuerden que la rigidez va a depender de la longitud de
+20:19
+los muros y ahí lo que hay es un montón de muros chiquiticos cuya longitud es
+20:24
+muy pequeña y la rigidez que va a aportar es poco y nada, pero no están ni
+20:30
+más faltabas con las manos atadas para hacer el ejercicio.
+20:35
+Profe, ¿y si corremos aquí el baño más adelante y aquí hacemos un muro largo
+20:39
+así derechito? No, no se puede y no es necesario.
+20:47
+Está bien. Pero yo creo que sí aportaría.
+20:51
+Entonces tú me dices que est eso es lo único que pondríamos podríamos [ __ ]
+20:55
+como otro muro estructural. Sí, pues eso que está en amarillo si
+20:59
+ustedes quieren ponerlo, háganle. Diviértase un ratico más
+21:08
+porque digamos acá esa parte no colocar muro porque después no entraría aire.
+21:13
+Así es. No, eso no es eso que está en azul, como les dije, son muros bajos
+21:18
+como una especie de pasamanos. Entonces esos no es posible considerarlos.
+21:26
+Oh, bueno, está bien, profe. Pues para trazar las áreas
+21:32
+aferentes aquí es muy raro porque aquí no hay como varias.
+21:36
+Yo creo que eso que lo que uno tiene que intentar es que quede lógico, ¿no? Pues
+21:39
+que que el área que como que el como que hacer un punto y que la carga viaje para
+21:45
+la para el muro más más cercano, ¿cierto?
+21:48
+Exactamente. Esa es una de las premisas para aplicar.
+21:52
+Sí, porque es que acá esto se vuelve un despelote acá hacer eso. Acá muy fácil
+21:56
+porque acá pues hay zonas. Aquí hay zonas
+22:01
+acá también, pero esto acá está muy abierto.
+22:04
+Así es. Entonces aquí más toca como aplicar como
+22:08
+criterio, como ya ustedes tienen un buen criterio. Así
+22:13
+es. Ah, bueno,
+22:17
+listo. Es claro, Jennifer, que preguntaba
+22:21
+entonces de los muros y para todos. Sí, profe, muchas gracias.
+22:26
+¿Alguien más? No, para efectos prácticos, recuerden
+22:48
+que está escrito por ahí en los planos, ustedes son los diseñadores y lo que no
+22:52
+pueden cambiar es la longitud, pero los espesores es lo que ustedes van a
+22:57
+determinar. Entonces, si usted dice, "No, es de 15, de 12, de 13, no hay
+23:01
+problema." Okay. Para efectos de lo que estamos acá.
+23:05
+Ya en un proyecto, digamos, más aterrizado a la práctica, eso hay que
+23:11
+hacerlo ver. Mire, me funciona con esto. Entonces, deberíamos ampliar un poquito
+23:15
+los apartamentos, por ejemplo. Sí. Pero acá no hay restricción con respecto a
+23:21
+eso. ¿Qué hay restricción en la longitud de los muros?
+23:29
+de la losa. Yo también les di a ustedes un espesor
+23:32
+de losa. Recuerden, simplemente comentarios al
+23:39
+aire, esto se acaba en dos semanas. Las alturas ya es vamos a ponerle refuerza
+23:44
+al muro. Pero cada quien, por supuesto, a su ritmo. Importante que el 10 de
+23:49
+diciembre lleguemos. Listo. ¿Alguien más?
+24:00
+Profe, aquí una duda que se me ocurrió. Sí, señor.
+24:04
+Si digamos uno no le cumplieran las derivas, definitivamente digamos podría
+24:10
+cambiar de pronto a otro sistema estructural.
+24:14
+Eh, dentro de los que son están posibles en el reglamento. Sí, seguramente van a
+24:20
+llegar a tres. El de cabía reforzada. Bueno, hágale.
+24:28
+Pero no realmente la orientación es no es
+24:33
+necesario llegar hasta allá con un muro, con un sistema de mampostería reforzada
+24:38
+función. Okay. Para que no de pronto trates de,
+24:46
+no sé si voy a decir invertir tiempo en otras cosas que a lo mejor no te van a
+24:50
+llevar una solución. Pronto revisar lo que tienes, ajustar
+24:54
+algo porque con muros de mampostería reforzada funciona.
+25:04
+Es claro, Juan Carlos, creo. Sí, sí, profe, profe, ¿y el espesor de
+25:08
+mortero ese de 5 cm puede bajar a tres? El espesor de mortero de
+25:14
+de las losas tega.
+25:16
+Esa es una opción. usted diga, "Mire, para esto me tocó hacer esto y esto es
+25:20
+lo que hay que hacer y en el plano debe quedar bien clarito."
+25:24
+Ah, bueno, profe. Listo. ¿Alguien más?
+25:37
+Bueno, de cualquier manera y por supuesto en cualquier momento si hay
+25:42
+preguntas la idea es que la resolvamos acá, que se entienda que el 7 de
+25:47
+diciembre por allá prendiendo velitas, no vamos a estar pendiente del correo.
+25:54
+hasta el 10 tienen, como les decía, eh es la fecha para entregar y la idea es
+26:01
+pues que podamos llegar bien a esas fechas. Okay.
+26:08
+Bueno, sigamos entonces acá y donde quedábamos y se introdujo la vez pasada
+26:12
+de manera charlada cómo hacer un diagrama de interacción,
+26:19
+que es finalmente, entre otras cosas, creo yo, lo que nos falta, porque la
+26:23
+resistencia cortante es relativamente sencilla, para entender cómo diseño un
+26:27
+muro de mampostería. La vez pasada hablábamos de cuál era la resistencia a
+26:32
+la carga axial, desde la resistencia máxima teórica la resistencia nominal.
+26:37
+incluíamos el factor de esveltez y después multiplicábamos por 1.8 y
+26:41
+después por que es punto 65. Okay. Y hablábamos también cómo era el
+26:48
+comportamiento fuera del plano, donde decíamos, "¿Usted sabe diseñar una viga
+26:53
+de concreto?" Y la respuesta es sí. Es lo mismo acá es un análisis de una viga
+26:58
+de concreto que tiene una capa cero refuerzo en la mitad. Ese es el D. Y el
+27:06
+aquí se determina con base en f prima m y el beta 1 es igual a punto 85. El
+27:12
+resto igual.
+27:16
+Okay. Y empezábamos entonces a introducir esta
+27:20
+parte de un diagrama de interacción. Miren lo que tenemos acá. Entonces vamos
+27:24
+a analizar en el plano del muro cuando está
+27:28
+sometido a una carga lateral que le causa flexión. Y una carga lateral lo
+27:33
+que hace es comprimir en un lado y traccionar en el otro.
+27:36
+Profe, y si es cíclica. Sí, señor.
+27:38
+Qué pena, no estás compartiendo la pantalla.
+27:45
+yo veo eh
+27:55
+ahora sí se ve. Sí,
+28:00
+menos mal no había empezado a pasar nada, pero básicamente lo que decíamos
+28:04
+es un muro que está sometido a una carga lateral sismo viento. Las de la del
+28:09
+sismo tiende a ser cíclico. Entonces comprime y tracciona, pero en el otro
+28:15
+ciclo lo que estaba comprimido se tracciona y lo que estaba traccionado se
+28:18
+comprime. ¿Okay? Entonces uno, si el muro tiene un
+28:23
+refuerzo simétrico, con que uno haga un análisis en un sentido, uno básicamente
+28:28
+lo puede replicar en el otro sentido. Y lo que está aquí mostrado es actuando,
+28:35
+por ejemplo, de izquierda a derecha. Eso me causa un momento. Y si ven acá en la
+28:40
+gráfica de la izquierda a la segunda, entonces es yo tengo una parte que se
+28:44
+comprime y una parte que se tracciona. Y lo que está dentro de lo comprimido,
+28:51
+¿por qué es que lo vamos a resistir? ¿Alguien me recuerda
+29:02
+cuáles fueron las suposiciones básicas? ¿Qué resiste compresión?
+29:09
+la mampostería y el acero de refuerza. Recuerden que aquí
+29:16
+ya no vamos a discretizar el hacer el mortero. Aquí estamos hablando ya de
+29:21
+mamposía. Sí, ya analizamos y dijimos, vea, todo
+29:27
+este componente, esto es mampostería. Así como en el concreto, ¿no? Decimos,
+29:31
+"Ah, es que el agregado es el que resiste, ¿no? Todo es concreto." Y aquí
+29:36
+ya todo es mampostería en este estado. ¿Listo? Entonces, ¿qué resiste en
+29:41
+compresión? mampostería y acero y en tracción
+29:51
+en tracción el acero. Dentro de estos análisis de
+29:56
+resistencia que dijimos, la mampostería no resiste tracción.
+30:01
+Entonces, todo lo que esté fuera de la zona dentro del eje neutro, perdón, todo
+30:06
+lo que esté fuera del eje neutro está atracción y por ende atendido por el
+30:11
+acero de refuerzo. Pero lo que está dentro de la zona en
+30:15
+compresión es un aporte de la mampostería que está en compresión y del
+30:20
+acero que está en compresión. ¿Okay?
+30:24
+Y nosotros lo que hacíamos en concreto básicamente era llevar esto a
+30:29
+deformaciones unitarias y a fuerzas resultantes, que son estas dos gráficas
+30:33
+que están acá en la derecha, en la parte inferior.
+30:37
+Cuando nosotros vamos a hacer un diagrama de interacción, bien sea en
+30:40
+concreto o en este caso mampostería, yo necesito unas posiciones tentativas del
+30:48
+acero de refuerzo, porque al final me va a interesar cuál es el brazo interno que
+30:53
+van a tener esas capas de hacer de refuerzo. Y así también lo hacíamos,
+30:58
+digamos, de manera preliminar en concreto. Entonces, aquí con qué
+31:02
+refuerzo iniciamos con lo mínimo.
+31:08
+Okay. Entonces, yo pongo una distribución mínima, miren, promedio más
+31:12
+o menos cada uno con 2 m o la modulación que yo crea pertinente. Ya no es que a
+31:17
+mí me da con eso, no me da cada uno con dos, sino cada 1 m, porque también
+31:22
+necesito cumplir cuantías mínimas. Recuerden, en postería reforzada, la
+31:26
+separación máxima es 1,2 m. Entonces, cuando yo utilizo esto, ya yo
+31:32
+tengo una localización tentativa de lo que sería el acero de refuerzo en ese
+31:37
+mur. Y recordemos que en mampostería reforzada siempre, siempre debe haber
+31:42
+una barra, una dovela rellena en los extremos del muro y donde hay aberturas.
+31:49
+¿Okay? Entonces, bajo este ejercicio que voy a
+31:53
+presentar acá, yo ya tengo una configuración tentativa de hacer
+31:58
+refuerzo. Eso es importante. Y si yo conozco esa
+32:02
+configuración, entonces también voy a conocer lo que puse acá, unas
+32:07
+posiciones, unas distancias que voy a llamar D de lo que está aquí.
+32:15
+Y para efectos prácticos las voy a medir desde la fibra más comprimida, como el
+32:20
+momento aquí en este ejemplo está comprimiendo el lado derecho. Entonces
+32:24
+la fibra más comprimida con presión en la mampostería ya yo la identifico, que
+32:29
+sería lo mismo en el otro sentido. Y ese valor dijimos ya por las
+32:34
+hipótesis, así como el concreto es punto doble03. Yo ya sé cuánto vale la fibra
+32:40
+máxima compresión en la man posterior. ¿Okay?
+32:46
+¿Qué decíamos también? ¿En qué longitud lo que está aquí como en ese
+32:52
+paralelepípedo de color rojo, que es la zona
+32:55
+compresión? ¿Cuál es la longitud donde se extiende eso para efectos prácticos?
+33:01
+Decíamos, eso es en concreto beta 1 por C, pero en man postería decíamos beta 1
+33:07
+es igual a pun 85. Entonces esta distancia está acá
+33:15
+que yo llamé pues para hacer como medio, digamos
+33:21
+equivalente a lo del concreto, esta distancia de acá donde se reparte
+33:27
+toda esa parte en compresión, lo llamé igual a A. ¿Cuánto es A? 0.85C.
+33:38
+Okay. Y ustedes recuerdan a nivel de fuerzas
+33:42
+yo voy a tener una resultante donde digo, bueno, la resultante de la
+33:46
+mampostería en compresión, ¿cómo es que la calculamos?
+33:53
+O si puede ser concreto. Y la vez pasada lo hacíamos.
+34:11
+Esto que llamé aquí, por ejemplo, C subm en este diagrama de fuerzas estoy
+34:16
+comprimiendo, ¿cómo calcularía yo esa resultante?
+34:24
+Material. Mm,
+34:29
+lo necesita para llegar allá. Sí, es cierto. Pero, ¿alguien recuerda en
+34:34
+concreto qué era lo que hacíamos con ese rectángulo equivalente de Widney?
+34:44
+¿Me creen y se acuerdan que la resultante era el volumen de ese
+34:49
+rectángulo que estaba ahí? Pues si uno lo miraba entonces como uno que no es ya
+34:53
+un plano, sino como eso rojo que está allá que es un paralelo paralelepípedo.
+34:59
+Paralelograma es en 2D. Paralelepípedo es el que tiene volumen.
+35:04
+¿Sí? Entonces, ¿cuánto es el volumen de ese paralelepítedo que está ahí?
+35:13
+¿En qué longitud se extiende? ¿Cuánto
+35:26
+es esta longitud? Dijimos quién da más, quién da menos.
+35:48
+Nuestro amigo Whney. ¿Cuánto es esta longitud?
+35:56
+0.85 C. Eso es lo que llamé A.
+36:02
+¿Cuál es la intensidad? La altura de ese paralelepípedo.
+36:06
+Punto 8F prima M. Y en cuanto se extiende, digamos, si lo queremos ver en
+36:11
+el ancho que era el B, el espesor equivalente para nosotros.
+36:19
+Entonces, ¿puedo calcular el volumen de esto?
+36:22
+Sí. Entonces, la resultante de esto
+36:35
+es la intensidad, si ustedes quieren punto
+36:40
+80 F prima M
+36:46
+por la longitud, voy a llamarlo por A, donde A es punto 85C.
+36:57
+por el ancho donde se extiendo esto, que es el B, que para nosotros es el espesor
+37:04
+equivalente. Eso es la resultante del volumen de esa
+37:11
+figura que tengo ahí. ¿Me siguen?
+37:18
+Conozco F prima M. del a conozco pun 85 el beta 1 y conozco
+37:26
+c el neutro es el que voy a calcular. Así era lo que
+37:33
+hacía. El espesor equivalente lo conozco.
+37:38
+Entonces esta ecuación tiene una incógnita
+37:43
+que es el eje neutro. Y eso era lo que hacíamos nosotros,
+37:48
+resolver en el equilibrio para el eje neutro.
+37:52
+Entonces, en esta ecuación de la resultante de compresión de la
+37:55
+mampostería, ya tengo
+37:59
+esta ecuación que está acá. Sí,
+38:03
+el B era lo que decía ahí, el ancho efectivo.
+38:09
+Entonces, ya tengo este rojo que está aquí, ya lo tengo. ¿Y a qué distancia se
+38:15
+ubica la fibra más comprimida? a medios cae en el centroide de esa
+38:24
+figura y se extiende entonces en una distancia
+38:28
+a = a85C, la mitad es a medios.
+38:33
+Okay, eso es importante porque ahorita vamos a hacer sumatoria de fuerzas y
+38:38
+sumatoria de momento y es importante conocer las posiciones para poder sacar
+38:43
+los brazos adecuadamente. Ahora, en general
+38:49
+hay unas capas de acero, ¿sí? esta, esta, esta que pueden estar en
+38:56
+compresión o en tracción, que son estas que están
+39:00
+en la izquierda. A nivel generalizado, ¿cómo calculo yo la fuerza resultante en
+39:06
+una capa de acero refuerzo? Este es nuestro modelo de acero, que fue
+39:34
+lo que dijimos. Entonces decíamos, si la barra fluye,
+39:41
+el esfuerzo que voy a asumirle a esa barra es el fy.
+39:46
+Pero si la barra no fluye, el esfuerzo es módulo de elasticidad por la
+39:53
+deformación unitaria. Okay,
+40:01
+vamos bien. Hasta ahí. Ese es el esfuerzo. ¿Yo cómo calculo entonces la
+40:05
+fuerza? multiplico, voy a decir, el esfuerzo
+40:10
+generalizado por
+40:14
+el área y esto me da entonces la fuerza.
+40:20
+Sí. Y este esfuerzo va a ser igual fy si fluyó o igual a e por la deformación
+40:26
+unitaria si no ha fluido. Estamos bien.
+40:34
+Entonces me interesa conocer deformaciones unitarias para conocer los
+40:39
+esfuerzos en el acero y por ende reemplazarlo allá.
+40:44
+Porque al final, recuerden, vamos a hacer sumatoria de fuerzas igual a cer.
+40:48
+Y si nosotros entendemos eso, eso ganamos.
+40:54
+Estamos bien hasta acá. Entonces voy a decir de manera
+40:58
+generalizada que en este planteamiento que tengo la
+41:05
+fuerza en cualquier capa de acero, la capa I, es igual al área de acero de
+41:10
+refuerzo que tiene esa capa por el esfuerzo que se genera en esa capa.
+41:18
+Y acabamos de ver que el esfuerzo va a ser o fy o el módulo de electricidad por
+41:23
+la deformación unital. que para eso es que utilizamos entonces
+41:30
+este diagrama de deformación unitaria y nos vamos a concentrar entonces en
+41:40
+esta segunda gráfica, la que está en la mitad de la derecha.
+41:45
+De hecho, voy a copiar yo acá. Eh,
+41:57
+para que miremos algunas cosas
+42:06
+y rayemos y entendamos. Entonces, básicamente
+42:17
+lo que tengo acá es lo siguiente.
+42:46
+Entonces, lo que tengo aquí es dije, tengo un muro y en términos de
+42:52
+deformaciones unitaria, esta que está aquí es la deformación unitaria máxima
+42:57
+en la y hasta aquí tengo el eje neutro.
+43:02
+Entonces nosotros hacemos aquí aquí pues
+43:08
+esto es el eje neutro C y decimos, bueno, de acuerdo con las
+43:13
+posiciones, voy a poner otro color aquí. Entonces yo tengo una capa de acero
+43:17
+aquí, otra aquí, en cualquier otra parte, otra aquí, otra acá.
+43:25
+Okay. Y dije, entonces en cada capa de acero
+43:29
+voy a tener una deformación unitaria. Por ejemplo, esta la llamé, no sé, ES4,
+43:36
+está ES3, está ES2
+43:40
+y está ES1. la información unitaria en la capa 1 2 3 y 4. Y así también les
+43:46
+puse para cada uno de ellos midiendo siempre desde la fibra más comprimida la
+43:51
+distancia hasta esa Entonces esto es la distancia que hay hasta la capa uno,
+43:58
+esta que está acá, la distancia que hay hasta la capa dos.
+44:04
+Lo mismo acá, esta que está acá, la distancia que hay hasta la capa 3 y
+44:11
+esta pequeñita la distancia que hay hasta la capa 4.
+44:16
+Esas posiciones de de sub i yo la conozco.
+44:22
+Okay, vamos para allá mientras conozca. más es
+44:31
+cierto. Yo por ahora no conozco C.
+44:37
+Este ángulo que nosotros tenemos aquí es lo que nosotros llamamos la
+44:43
+curvatura. es una medida de qué tan doblado está
+44:49
+una sección, que era lo mismo en concreto. Y cuando nosotros hacemos por
+44:53
+allá trigonometría básica, la tangente de esa curvatura, si el ángulo es
+44:59
+pequeño, ¿a qué tiende la tangente? Al mismo ángulo.
+45:08
+¿Y a qué es igual esto? Por ejemplo, si yo agarro un triángulo ahí,
+45:17
+entonces voy a agarrar, miren, este triángulo,
+45:21
+está aquí en blanco. Tangente es cateto opuesto sobre cateto
+45:26
+adyacente. El cateto opuesto aquí es la deformación unitaria compresión de la
+45:32
+mampostería dividido el cateto adyacente,
+45:36
+que en este caso es. Okay,
+45:45
+ahí está. Estamos bien.
+45:50
+Ahora voy a agarrar cualquier otro triángulo.
+45:54
+Voy a agarrar este que está acá. el de la
+46:00
+fibra 4 que llamé ahí. La tangente del ángulo, pues el ángulo
+46:07
+es el mismo. Aquí hacemos triángulo, rectángulo, eh, sí, relación de
+46:11
+triángulo, más bien y sí son rectángulos. Entonces, la tangente de
+46:15
+este ángulo es el mismo, pero para ese triángulo es cateto opuesto, que el
+46:20
+cateto opuesto aquí es cuál, eh, S4 dividido el cateto adyacente.
+46:32
+¿Cuánto vale esto? C- D4. Okay, eso es lo que está ahí. Por
+46:41
+ahora lo voy a poner de
+46:46
+4 - ahorita van a ver por qué, pero es lo
+46:50
+mismo. Bueno, para ver que me salga un signo para ver cuál está en compresión y
+46:53
+cuál está en tracción. De hecho, en lo que yo estoy aquí, si vieron ahorita el
+46:58
+diagrama, las fuerzas las tomé como positivas, las de compresión estaban
+47:02
+apuntando hacia abajo y las de tracción entonces van a estar negativas.
+47:06
+Entonces, C - D o D - C me va a dar la misma magnitud, solo que si en esta
+47:11
+convención que yo tengo, no es la única, si algo sale negativo, quiere decir que
+47:16
+está en compresión. Okay,
+47:22
+estamos bien. Hasta aquí. Entonces, C - D o D - C, como queramos.
+47:28
+Bueno, de hecho, o sea, por facilidad, eh, ¿dónde está el borrador? Por Dios.
+47:35
+confundirnos ahí. Vamos a poner C, D - C. C - D. Okay. C - D4, que insisto va a
+47:45
+cambiar. es un signo. La magnitud es lo mismo.
+47:49
+Y si yo hago un triángulo, por ejemplo, voy a irme a
+47:55
+este triángulo. Este ángulo
+48:02
+alterno interno es el mismo. O sea, que la tangente de ese ángulo es igual a la
+48:07
+tangente de lo que yo hice anteriormente.
+48:10
+Entonces, ¿puedo hacer ese para la deformación unitaria en la capa dos?
+48:15
+Lo mismo, cateto opuesto de formación unitaria en la capa dos y
+48:21
+cateto adyacente ahora me interesa es esta distancia que está acá.
+48:28
+¿Cuánto es eso? D2 - C.
+48:34
+Insisto, lo puedo expresar como C - D2 y me va a dar, por ejemplo, ahí un signo
+48:39
+negativo, que era lo que les decía ahorita en la parte del signo, o sea, es
+48:42
+C - D o D - C. simplemente hay que ser consistente acá.
+48:47
+Entonces es la deformación unitaria en la capa 2 dividido voy a poner C men2.
+48:55
+Y para cualquier capa de acero de refuerzo, esto es la deformación
+48:59
+unitaria en la capa yésima cualquiera dividido C
+49:07
+menos el D, la distancia de la fibra más comprimida hasta esa capa de la del
+49:14
+acero. ¿Es claro esto?
+49:19
+Entonces, miremos esto que es la manera generalizada que siempre va a ser igual
+49:23
+a esto. Entonces yo de aquí puedo despejar, por
+49:29
+ejemplo, que la deformación unitaria en la capa i cualquiera
+49:35
+es igual a. Entonces, paso esto por acá. C - DI dividido
+49:43
+C que multiplica a la deformación unitaria en la mano posterior.
+49:50
+Yo conozco este valor. Sí,
+49:56
+este es punto doble03. O sea, ese ya yo lo
+50:01
+conozco en mis cálculos. Yo conozco D para cualquier capa.
+50:11
+Sí, lo conozco porque son las posiciones que yo dije que van a tener el acero de
+50:14
+refuerzos. Entonces, en cualquier capa yo conozco
+50:18
+de su I, conozco C, esa no la conozco.
+50:27
+Okay. Entonces, yo voy a plantear para cada
+50:31
+deformación unitaria una función que me va a quedar o una
+50:36
+ecuación que me va a quedar en función de deformación unitaria en la
+50:39
+mampostería. Listo. Punto03. La conozco. Distancia desde la fibra más comprimida
+50:44
+en la manostería hasta el centroide acero en tracción lo conozco, que es el
+50:48
+D. Y el eje neutro que no conozco, también me queda en función de una única
+50:55
+variable que es la misma que teníamos ahorita.
+50:58
+¿Okay? Entonces, si yo conozco la deformación unitaria en la mampostería,
+51:03
+yo puedo decir entonces que el esfuerzo en la capa i es igual. Nosotros decíamos
+51:10
+esto es igual a fy si hay fluencia a partir de la fluencia,
+51:19
+es decir, si la deformación unitaria es mayor o igual que la deformación de
+51:24
+fluencia, donde la deformación de fluencia es fy.
+51:32
+Recuerden que aquí lo que tenemos es un modelo elastoplástico. Entonces, aquí
+51:38
+estoy calculando justo este valor y decíamos es igual entonces si esto si
+51:45
+esto es menor que la fluencia es igual entonces al módulo de elasticidad
+51:52
+por la deformación unitaria en el acero. y la deformación unitaria en el acero es
+51:59
+menor que la deformación de fluencia, es decir, en esta línea.
+52:06
+¿Es claro? Y finalmente, cuando decíamos la fuerza
+52:14
+en cualquier capa de acero de refuerzo es el esfuerzo que yo calcule, que está
+52:19
+definido anteriormente por el área cero que yo tengo en esa capa.
+52:30
+se entiende eso entonces todas las ecuaciones que yo voy
+52:35
+a plantear para cada esfuerzo, que finalmente lo traduzco en fuerza, queda
+52:41
+en función de en función de
+52:49
+una variable que es el eje neutro. Y eso es lo que nosotros al final del
+52:57
+cuento tenemos que resolver. Y esto era lo que hacíamos en concreto
+53:04
+reforzado. Lo mismo, el mismo enfoque.
+53:10
+Estamos bien hasta acá. Entonces, ¿se entiende?
+53:14
+Dudas, preguntas, comentarios. Entonces, me voy a pasar
+53:24
+para las diapositivas que tenemos eso prácticamente
+53:30
+y terminemos de desarrollar. Entonces, miren que aquí está,
+53:37
+eh, okay. Ahí, ¿qué tengo? Ya dijimos la
+53:44
+resultante a compresión de la manostería y la resultante en cualquier capa de
+53:48
+acero. Esfuerzo por deformación unitaria, perdón, esfuerzo por área,
+53:55
+pero el esfuerzo decíamos, vamos a ponerlo en función entonces de la
+53:59
+deformación unitaria. Y miren que aquí esto es básicamente la ecuación que yo
+54:04
+les presenté anteriormente. Entonces, ¿a qué se igual el esfuerzo?
+54:11
+algo que depende del eje neutro, pero no puede ser mayor que fyar.
+54:24
+Eso es básicamente lo que nosotros tenemos ahí a nivel generalizado.
+54:30
+Entonces, vamos a hacer sumatoria de fuerzas verticales tiene que ser igual a
+54:35
+¿qué? A cero. Equilibrio en la sección. Y
+54:40
+sumatoria de momentos con respecto a cualquier punto tiene que ser igual a
+54:43
+¿qué? A cero.
+54:48
+Nótese que en esto que yo tengo acá, yo no le puse una carga axial
+54:55
+que viene del análisis, pero ahorita se la vamos a poner y eso
+55:00
+tiene que entrar en el clip. O sea, lo que si tengo aquí por ahora está
+55:03
+sometido, digamos, a flexión pura sin carga axial,
+55:08
+porque hacerlo a partir de aquí es mucho más sencillo. ¿Okay?
+55:13
+Entonces, sumatoria de fuerzas en el eje Y o vertical es igual a cer.
+55:19
+¿Qué tengo? que todo esto que está acá en este último diagrama de la izquierda,
+55:24
+si yo sumo todas esas fuerzas, la fuerza en la capa 1 más la 2 más la 3
+55:30
+más la 4 más la resultante a compresión en la mampostería
+55:36
+son. Todo eso tiene que ser igual a cer. ¿Okay?
+55:42
+Y recuerden que esto por esto que está acá, esto me va a dar un signo.
+55:49
+Entonces, básicamente yo puedo plantear una ecuación así. Sumatoria de fuerzas
+55:53
+verticales es la resultante a compresión en la postería que llame ese subm y aquí
+55:58
+puse la sumatoria de las fuerzas en el acero,
+56:02
+que si tengo 50 capas, pues ahí será suma de 50. Si tengo dos, son solo dos.
+56:09
+Okay, se entiende esa ecuación. Nada del otro mundo. Y acá lo que hice fue
+56:14
+reemplazar punto 80 prima m por a que es punto 85c
+56:19
+por b que es el espesor equivalente para transmitir esfuerzos axiales más la
+56:24
+sumatoria de los esfuerzos por las áreas. Pero los esfuerzos
+56:29
+dependen de la deformación unitaria que si fluye si no.
+56:35
+Al final del cuento, ¿cuántas variables hay en esas en esa
+56:40
+ecuación? Porque es una sola. Sí, es la única variable
+56:49
+porque en la resistencia de la mampostería pun 80 F prima M * A, a es
+56:55
+la que depende de C, es punto 85C. Entonces, en esa ecuación hay un semido
+57:02
+y en estas otras ecuaciones, en perdón, en estos otros términos,
+57:07
+en el f sub i, f sub sii que está acá arriba también depende de c.
+57:14
+Entonces, cuando yo arme toda esa ecuación
+57:18
+aparece una única variable. Resumen, tenemos una ecuación con una
+57:27
+variable. Es difícil resolver.
+57:32
+Depende. Pero el cuento se puede resolver. Sí, se
+57:39
+puede resolver sin problema. Tengo una ecuación, una variable. Si tuviese una
+57:44
+ecuación y dos variables, eh, ahí sí se complica un poco.
+57:50
+¿Se entiende? Entonces, ¿cuál es el procedimiento y lo
+57:54
+que hacemos normalmente? pues resuelva esta ecuación que está aquí. Como esto
+57:59
+es igual a cer despejese C si usted lo quiere ver así. Y cuando despeje C ya
+58:04
+tiene el valor entonces del eje neutro. Y si usted tiene el valor del eje
+58:10
+neutro, que es un valor que me garantiza este equilibrio, usted se puede devolver
+58:15
+con el valor numérico de C a reemplazarlo acá en C sub M porque A es
+58:21
+punto 85C y porque el esfuerzo va a depender de C.
+58:27
+Entonces, una vez se resuelva esa ecuación, hallamos el valor numérico de
+58:31
+C y lo que hago es devolverme a las otras ecuaciones para ver cuáles serían
+58:35
+las magnitudes de las fuerzas que yo tengo.
+58:41
+¿Okay? Entonces resolví C y ya resolví entonces
+58:47
+las magnitudes de las fuerzas que voy a tener en mi ecuación y en todo el muro.
+58:56
+Vamos bien hasta ahí se entiende.
+59:05
+Y lo otro que hacemos es sumatoria de momentos. ¿Con respecto a cuál punto?
+59:12
+Al que se nos dé la gana, si lo queremos decir aquí de manera coloquial, porque
+59:15
+hay que mantener el equilibrio. Por conveniencia
+59:21
+yo lo voy a plantear y voy a asumir que el centroide de este muro está en la
+59:26
+mitad. Vamos a decir que es simétrico. Entonces, el centroide está en la mitad.
+59:32
+Ahí va a estar. Entonces esa voy a ser mejor dicho, perdón, resultantes de
+59:37
+momentos con respecto a ese punto a la mitad que pudo haberlo hecho con
+59:42
+respecto al borde izquierdo. Sí, con respecto a D1 también, a lo que yo
+59:48
+quiera es equilibrio. Y el equilibrio con respecto a cualquier
+59:55
+punto debemos mantenerlo. Entonces, por ejemplo, si yo hago
+1:00:00
+sumatoria de fuerza con respecto, dije que lo iba a hacer con respecto al
+1:00:06
+centro del muro, es decir, con respecto a esto que estoy
+1:00:10
+llamando aquí LW medios, la mitad de la longitud del medio.
+1:00:15
+El momento a qué es igual? fuerza por su brazo. Ya yo conozco las
+1:00:23
+fuerzas que están actuando ahí numéricamente.
+1:00:27
+Sí, porque ya resolví y ya lo reemplacé. Pues ese es el procedimiento. Ahorita
+1:00:32
+les voy a mostrar cómo funciona esto. Ahora me falta determinar los brazos de
+1:00:38
+cada una de las fuerzas para sumarlos y decir este es el momento. De hecho,
+1:00:44
+aquí lo que aparece es que como esto, como están estas fuerzas, trata de
+1:00:49
+hacerlo girar así. Y ahí es donde igual que en las vigas
+1:00:55
+aparece un momento para que eso no gire infinitamente.
+1:00:59
+Entonces, básicamente aquí va a aparecer un momento que es la resistencia interna
+1:01:05
+para que eso no gire infinitamente. Ese es lo que aparece internamente, lo
+1:01:11
+que tiene que aparecer para mantener el equilibrio, porque lo contrario eso se
+1:01:15
+queda ahí por los siglos de los siglos de los siglos girando.
+1:01:20
+¿Okay? Entonces, básicamente eso es lo que
+1:01:25
+tengo acá. Ahora, hagamos un análisis rápido.
+1:01:30
+¿Cuál es el brazo de la resisten de la resultante a de la mampostería en
+1:01:35
+compresión, o sea, de esta fuerza?
+1:01:47
+¿Cuánto? menos
+1:01:55
+a medios. Recuerden que esto es donde está en A medios. Entonces, a mí me
+1:01:59
+interesa es básicamente esta distancia que es si yo quiero
+1:02:05
+calcular ese momento C subm por su brazo, que es LW medios
+1:02:12
+menos a medios.
+1:02:15
+Ese es el momento interno que causa los resultante de la compresión en la
+1:02:20
+mampostería. Vamos, para cualquier fibra de acero o
+1:02:25
+para cualquier capa. Eh, no sé, la A3 está aquí.
+1:02:31
+Entonces, me interesa su brazo. ¿Cuánto es esto?
+1:02:44
+NW med de dos. Ese es el brazo que tiene la
+1:02:53
+fuerza T2. Y lo mismo para T1, para esta que está
+1:03:00
+acá o para, perdón, está T3 - D3.
+1:03:07
+Pero si yo me voy a D1, entonces me interesa este brazo.
+1:03:16
+¿Cuánto es este brazo? No.
+1:03:33
+¿Cuánto vale esta acá todo esto entero? W.
+1:03:46
+¿Cuál es el brazo de D1 con respecto al centro?
+1:03:53
+de lo que yo ahí tengo conocido. Recuerden, la distancia la mido desde
+1:04:04
+siempre, desde la fibra más comprimida. Esto que está acá
+1:04:09
+es el de un, pues la distancia de uno, que no el de un el almacén, la
+1:04:15
+distancia, la fibra uno. Entonces, ¿cuánto vale este pedacito?
+1:04:24
+D - C D men
+1:04:33
+D1- LW M.
+1:04:37
+Sí. Entonces, a todo esto que está acá le quité esta parte y me quedó este
+1:04:45
+geometría básica en las cual a veces nos enredamos. por
+1:04:51
+cualquier cosa, pero no se le pasa. Entonces, miren que para eso es
+1:04:56
+T1 por su brazo. Si yo quisiera verlo así, es D1 - LW
+1:05:03
+medios. Esto me da la magnitud. Pero igual que en las deformaciones
+1:05:08
+unitarias, yo esto lo puedo decir es LW medios más bien
+1:05:15
+menos de un y el signo básicamente voy a tenerlo en cuenta ahí decir si es
+1:05:20
+tracción y compresión. Mejor dicho, el brazo generalizado de
+1:05:25
+cualquier fuerza es C, perdón, LW medios menos la distancia a
+1:05:32
+la cual esté la barra desde la fibra más comprimida.
+1:05:37
+Es claro. Y entonces ya eso entrará como positivo o como negativo para sumarle en
+1:05:43
+toda esa en toda esa sumatoria de momento o para restarlo.
+1:05:50
+¿Se entiende? Entonces, básicamente cuando yo hago
+1:05:56
+eso, que es lo que está aquí, ahí está la ecuación.
+1:05:59
+La sumatoria interna tiene que ser resultante de la mampostería más la
+1:06:03
+sumatoria de cada uno de los momentos que causa cada fuerza asociada a el
+1:06:10
+acero de refuerzo. Y como les dije, de manera generalizada
+1:06:15
+voy a poner LW men d su pi y lo que me dé el signo y debo considerar el signo,
+1:06:21
+¿okay? Básicamente eso me puede dar negativo, que es para lo que está acá
+1:06:25
+para que entre ahí y sume o reste. Y eso es entonces lo que resiste una
+1:06:36
+sección, un muro en el plano, que así es que se hace un diagrama de interacción
+1:06:40
+en columnas. Entonces, ¿cuál es la clave aquí?
+1:06:49
+encontrar el eje neutro, porque dependiendo del valor del eje neutro
+1:06:53
+cambian las fuerzas y si cambian las fuerzas también cambia el momento.
+1:07:00
+Es claro, así se hace un diagram de reacción,
+1:07:05
+repito, en columnas y en posterías lo mismo.
+1:07:10
+Pero usted dice, bueno, eso es si no tiene carga axial. Estos muros suelen
+1:07:14
+tener carga axial. Entonces, ¿qué es lo que nos gusta
+1:07:19
+cuando hay carga axial? Está bueno, aquí, por supuesto, esto lo
+1:07:24
+multiplicamos por fi en el plano y ya tengo la resistencia de diseño y eso lo
+1:07:29
+comparo con el momento, así como si fuese una columna que solo fu estuviese
+1:07:35
+sometido, digamos, a flexión. Okay,
+1:07:40
+pero miremos esta otra situación. Entonces tengo ese mismo muro, pero
+1:07:46
+ahora sometido a una carga axial, que los muros como
+1:07:50
+los elementos tipo columnas vienen acompañados de flexión y carga axial.
+1:07:58
+Entonces, por equilibrio dentro de la sección ya no solo sale un momento, sino
+1:08:04
+que también una carga axial para poder equilibrar todo eso que está allá.
+1:08:10
+Y en una situación de equilibrio límite, lo que yo resista tiene que ser igual al
+1:08:16
+menos a lo que yo le estoy poniendo. ¿Sí? O sea, en mi condición de
+1:08:22
+equilibrio límite, este p sub n, que es lo que resiste a compresión tiene que
+1:08:27
+ser igual a p sub u. Entonces, si yo hago sumatoria de
+1:08:35
+fuerzas verticales, ¿qué otro término aparece con respecto a
+1:08:39
+esta ecuación? ¿Qué otra cosa tengo? Pesupu,
+1:08:47
+pesupu. O sea, que yo lo puedo ver que súmele o
+1:08:52
+métalo aquí algebraicamente más pesu menos pupu o más bien ponga que
+1:08:58
+todo esto que está aquí tiene que ser igual a
+1:09:02
+p sub o p sub n que decíamos es la resistencia
+1:09:08
+interna en la condición de equilibrio línea.
+1:09:12
+Entonces, la ecuación es básicamente la misma, sino que la igualo a un valor de
+1:09:17
+resistencia, que es en la condición equilibrio lo que yo le estoy poniendo.
+1:09:27
+Yo sé cuánto vale la resistencia a la compresión de la mampostería.
+1:09:33
+La clase pasada veíamos que era punto 80 por este prim pun 80 por punto 80 f
+1:09:39
+prima am por a sub e por después viene la contribución de la cero. O sea, esto
+1:09:45
+que está aquí yo ya lo conozco. Al final la ecuación no es igual a cero,
+1:09:52
+sino que es igual a un valor. Claro, pero en la condición de
+1:10:07
+equilibrio límite ese p sub tiene que ser igualado al menos por esto. Era lo
+1:10:11
+que decíamos acá. Pero ya vamos a ver cómo variamos ahí la combinación de
+1:10:15
+carga. Claro que sí. Sí.
+1:10:20
+y hago sumatoria de momentos con respecto a cualquier punto, pero por
+1:10:25
+conveniencia lo hice con respecto al centro.
+1:10:30
+¿Qué momento hace esa esa nueva variable que tengo ahí?
+1:10:36
+Ninguno, porque su brazo es cero. Entonces, ¿qué se hace aquí? Se resuelve
+1:10:41
+esta ecuación o si quieren pase p sub n, como les decía, lo pasan a la izquierda
+1:10:47
+y esto es igual a cer. es equivalente, es lo mismo, ¿okay? Aparece un término
+1:10:52
+más o es igual a ese término, hay que resolver paral eje neutra. Resuelvo para
+1:10:57
+neutro y planteo mi ecuación de momento y hago la misma ecuación.
+1:11:07
+Es decir, la ecuación de momento que yo tengo aquí es la misma.
+1:11:15
+¿Se entiende esto? Y uno dice, "Pero si en diagrama
+1:11:19
+interacción me muestra un montón de puntos, ¿qué pasa acá?" Porque aquí solo
+1:11:24
+tengo un punto. ¿Qué pasa entonces si yo muevo la carga
+1:11:28
+axial? Era lo que preguntaba Tomás. ¿Qué pasa con el eje neutro?
+1:11:34
+¿Se queda igual o cambia? Se desplaza el eje neutro. Cambia. De
+1:11:39
+hecho, si yo pusiera un valor aquí diferente de carga axial,
+1:11:44
+esto me da otro eje neutro. Cambia sec, cambia todo por acá y por
+1:11:50
+ende cambia N. Ponga otro valor de carga axial, se desplaza el eje neutro y por
+1:11:57
+ende cambia todas las fuerzas internas, por ende cambia el momento.
+1:12:01
+Eso es el efecto de la carga axial en la resistencia momento. Y así es que se
+1:12:06
+construyen los diagramas de interacción. O lo que es equivalente, miren que la
+1:12:12
+carga axial está asociada a un eje neutro.
+1:12:15
+es equivalente decir cambie el eje neutro, que eso implica entonces un
+1:12:20
+cambio de carga axial, porque si usted mueve la carga axial, se
+1:12:24
+desplaza el eje neutro. Como si usted moviera el eje neutro, ¿cuál es la carga
+1:12:27
+axial que se asocia a ese eje neutro desplazado?
+1:12:39
+Básicamente esa es la parte teórica. Entonces, ya vamos a aplicar el
+1:12:43
+reglamento. Entonces, ¿qué aparece aquí? Usted dice,
+1:12:47
+"No, entonces yo muevo el eje neutro, cambio la carga axial o cambio la carga
+1:12:53
+axial, me cambia el eje neutro, por ende me cambia el momento." Es decir, para
+1:12:57
+ese mismo muro, yo cambio el eje neutro o la carga axial y ya tengo una
+1:13:01
+resistencia momento. Voy a tener una cantidad infinita o finita de puntos que
+1:13:07
+me van a generar una curva. Okay.
+1:13:13
+Y es de ahí entonces de donde salen los diferentes puntos de un diagrama de
+1:13:17
+interacción. Y ya vamos a ver esos límites aquí en unos 5 minuticos para
+1:13:21
+que cerremos aquí. Y la próxima entonces, ah, ya sé esto. Vamos a
+1:13:25
+aplicarte. Eh, lo pensé aguinaldo,
+1:13:31
+la vez pasada estaban aquí hablando de aguinaldos y demás.
+1:13:36
+Sí, les voy a pasar, como les dije, una hoja en Excel que yo tengo por ahí con
+1:13:41
+una macro que uno mete ahí unos valores, posición de refuerzo y tiene un botón,
+1:13:46
+se grabe una macro en su momento y él calcula el diagrama interacción. O sea,
+1:13:50
+este procedimiento que está aquí se puede automatizar porque miren que es
+1:13:54
+cambiar la carga axial varias veces o el eje neutro y registra el valor en
+1:14:00
+términos como de algoritmos. Eso es lo que tiene esa macro ahí, que
+1:14:04
+se las voy a mostrar seguramente ahorita aquí una vez entendamos los límites,
+1:14:08
+pero así se hace un diagrama de interacción en man posterior. ¿Qué de
+1:14:12
+diferente tiene del columnas? F prima M, básicamente la resistencia a
+1:14:18
+la compresión y que el beta 1 ya es punto 85 en todo este proceso.
+1:14:24
+Del resto el lo es lo mismo.
+1:14:30
+Okay. Entonces, ¿qué nos dice el reglamento?
+1:14:35
+Que voy a ir aquí de una vez. De hecho, ah, bueno, aquí está como un
+1:14:40
+procedimiento, pero es basado en lo anterior, no es el
+1:14:44
+único, pero creo que por facilidad se puede hacer. Y para responder esa
+1:14:48
+pregunta que decía Tomás, que hacía Tomás, bueno, ¿cuál es el límite para
+1:14:51
+alcir toda esa parte? Yo puedo hacer esto, ¿qué necesito? Por supuesto, el F
+1:14:56
+prima M, el FY, el suby, Yy, la localización de las del acero de
+1:15:01
+refuerzo, una tentativa, la longitud del muro, el espesor equivalente, o sea,
+1:15:06
+todos esos valores geométricos y propiedades mecánicas yo las necesito
+1:15:11
+como en concreto. ¿Okay? Y por supuesto también voy a necesitar las
+1:15:16
+combinaciones de carga de carga axial y momento, que son las que vienen del
+1:15:21
+análisis. Entonces, ¿qué es la recomendación que
+1:15:25
+yo estoy acá? Aquí está escrito un poquito, pero básicamente me voy a ir a
+1:15:29
+la curva. Uno puede hacer esto en varios pasos.
+1:15:33
+Diagrama de interacción en el eje de las ordenadas. En la X normalmente lo que
+1:15:38
+ponemos es la resistencia a flexión y en el eje de las abscisas, en el y, la
+1:15:43
+resistencia carga axial. Entonces, yo me voy a concentrar aquí,
+1:15:48
+me voy a mover de izquierda a derecha o en un lado, mejor dicho, y voy a
+1:15:51
+calcular tres, cuatro puntos sencillos y van a
+1:15:56
+ver que del resto es el resto va a ser un algo intermedio.
+1:16:01
+Entonces, el primer punto, carga axial pura,
+1:16:06
+lo que llamé P sub0, P sub0 por R, que es la resistencia.
+1:16:13
+Básicamente, recuerden cuando calculábamos por acá la resistencia
+1:16:18
+aquí, este, estoy calculando este punto
+1:16:25
+que es la resistencia acial teórica máxima por el coeficiente del
+1:16:32
+y de qué depende este p sub0 habíamos dicho est depende.
+1:16:36
+Aquí estaba la la la la la.
+1:16:44
+Eh, la la la. Perdón, perdón, perdón
+1:16:51
+para que no lo dejemos pasar. Se me perdió.
+1:17:01
+Esto es bateo 37. No,
+1:17:14
+esta esto es pescer cero.
+1:17:20
+O sea, ya yo conozco ese valor. Si yo tengo resistencia a la mampostería, el
+1:17:27
+área efectiva y el área acero de refuerzo, ya puedo conocer P sub.
+1:17:32
+Y después, ¿qué voy a hacer? Ah, bueno, multiplíquelo por punto 8, es decir,
+1:17:38
+tome el 80% de ese valor, que es lo que tengo aquí en este segundo punto, este
+1:17:45
+de aquí, y me estoy parando en el de carga axial pura, es decir, donde el
+1:17:49
+momento es Z. Ya tengo, si quieren, dos puntos de ese
+1:17:55
+diagrama. Hagamos un tercer punto,
+1:18:02
+momento o mejor dicho falla balanceada. ¿Qué pasa en la falla balanceada?
+1:18:11
+¿Cómo qué falla al mismo tiempo?
+1:18:24
+Vaya al mismo tiempo. ¿Cuál acero?
+1:18:31
+Todo el acero que está ahí, el más traccionado.
+1:18:39
+Y cuando decimos nosotros que falla, ¿qué valor deformación unitaria alcanza?
+1:18:47
+Punto 02. Pero recuerden es la fluencia que es fy
+1:18:55
+sobre e 420 sobre 200,000 se da punto 021.
+1:19:01
+Entonces, en esa condición de falla balanceada,
+1:19:04
+yo ya conozco este valor.
+1:19:11
+Este valor es e sub y conozco este valor.
+1:19:20
+Relación de triángulos puedo hallar el eje neutro.
+1:19:24
+Sí, sin ninguna otra interacción, sin ninguna nada, porque este ángulo, esta
+1:19:30
+relación de triángulos es la misma que esta que está acá.
+1:19:36
+Entonces, en la condición de falla balanceada, yo puedo tranquilamente
+1:19:39
+hallar un valor de eje neutro. Y si ya yo tengo el valor de eje neutro,
+1:19:46
+pues reemplacen la ecuación y ya tiene cuál es el valor de carga axial
+1:19:51
+balancear. Y si ya tiene esto que está acá, este
+1:19:55
+neutro, puede hallar cuál es el momento balanceado.
+1:20:00
+Mejor dicho, ahí básicamente es una condición de equilibrio muy sencilla. Un
+1:20:06
+dos triángulos hay que utilizar para hallar el eje neutro balanceado. meto
+1:20:10
+estas ecuaciones y ya tengo entonces este punto
+1:20:17
+que ese punto si voy para arriba me dice que entonces tengo zona compresión y si
+1:20:22
+estoy para abajo zona tracción. ¿Sí?
+1:20:30
+Entonces ya tengo, miren ahí cuatro puntos
+1:20:33
+sin hacer tanto cálculo, tanta iteración, tanto nada.
+1:20:39
+Otro punto, de hecho son cinco puntos. Momento, perdón, carga axial igual er,
+1:20:45
+es decir, estoy flexión pura. ¿Cuál es este caso?
+1:20:52
+El primero que hicimos. Mejor esto es igual a cer.
+1:20:59
+¿Qué hay que hacer ahí? resolver el eje neutro de la ecuación
+1:21:02
+que sale y me meto acá y ya hayo el momento para flexión pura.
+1:21:12
+¿Estamos bien? ¿Cómo calcularía el caso si yo
+1:21:19
+extendiera esto por acá para llegar a esta parte del diagrama?
+1:21:23
+¿Cómo calcularía este punto? Tracción pura.
+1:21:29
+Tracción. ¿Qué resiste la tracción? El acero. O sea, que la bampostería
+1:21:37
+chao. ¿Y cómo calculo la tracción o el aporte de tracción público?
+1:21:51
+Sí. Sí. Entonces, eso que me da la sumatoria de fuerza es igual a qué? En
+1:21:56
+tracción pura. Cuando nosotros estamos en tracción pura,
+1:22:02
+todas esto, todo lo que me quiere decir es que la sección toda está traccionada,
+1:22:07
+todo, todo. Es decir, en todas las capas de acero
+1:22:10
+refuerzo tengo fuerzas de tracción. ¿Cuál es la fuerza máxima de tracción
+1:22:15
+que me puede dar una capa de acero refuerzo?
+1:22:25
+Pero si yo analizo una sola capa de acero de refuerzo,
+1:22:30
+como es a qué esfuerzo estoy llegando en
+1:22:35
+tracción pura. ¿Qué es lo máximo que me da
+1:22:43
+el acero? 6.05.
+1:22:52
+No me da el FY, o sea, yo más de esfuerzo no lo puedo llevar de Fy. Llega
+1:22:57
+al fy y empieza a deformarse, a deformarse. O sea, que en la tracción
+1:23:01
+pura yo, ¿en qué esfuerzo estoy? En todas las barras,
+1:23:06
+este, y. Entonces, la fuerza resultante en cada capa es,
+1:23:12
+¿cómo paso? De esfuerzo a fuerz deuer de esfuerzo a fuerza.
+1:23:20
+por el área. Entonces, en tracción pura es la
+1:23:25
+sumatoria de las áreas por fy. Todas las barras están en
+1:23:32
+tracción pura, están fluyendo. Es decir, en este punto, si yo lo
+1:23:39
+quisiera hacer acá en este diagrama interacción, extenderlo, esto es igual a
+1:23:45
+f por la sumatoria
+1:23:48
+de las áreas. Todo el muro está en tracción.
+1:23:54
+Okay. Y ahí tengo cinco puntos.
+1:24:01
+forma sencilla. Usted dice, "Bueno, ya yo tengo estos
+1:24:05
+cinco puntos, esto que está aquí, tire esta así, esta."
+1:24:10
+Usted no se quiere complicar la vida, multiplique todo por el fi que deseamos
+1:24:14
+de punto seo queda. Entonces, multipliqué todo por
+1:24:21
+punto 6, me queda una figura así. Ya tiene su diagrama de interacción un
+1:24:27
+poco burdo, pero ahí está. Ah, usted dice, "No, es que yo quiero
+1:24:34
+refinarlo un poquito más." Se puede. Claro.
+1:24:38
+Usted conoce, por decir cualquier cosa, usted conoce aquí un valor de eje neutro
+1:24:44
+en este punto, el eje neutro balanceado.
+1:24:50
+Y para este punto conoce un valor de eje neutro.
+1:24:54
+Sí. Y para este punto también conoce un
+1:24:57
+valor de neutro. Lo que yo hago normalmente por facilidad
+1:25:03
+para no resolver esa ecuación muchas veces, aunque la resuelvo una sola vez.
+1:25:08
+digo, "Ah, bueno, si yo conozco este valor de eje neutro y este, entonces
+1:25:11
+todo lo que está aquí, el eje neutro varía entre estos dos valores
+1:25:17
+y el eje neutro de aquí a acá varía entre estos dos valores.
+1:25:23
+Entonces, ¿qué es lo que hago yo? Ah, bueno, divido esto en 20, en 30. Eso es
+1:25:28
+lo que hacen los programas de computador. Calculan cuatro o cinco
+1:25:32
+puntos y para no hacer ese procedimiento y gastar memoria muchas veces después
+1:25:36
+dividen eso en un delta deje neutro entre esos dos valores y simplemente va
+1:25:42
+como ya tiene un valor de eje neutro y lo reemplaza en esta ecuación.
+1:25:49
+Entonces si reemplaza el eje neutro en esta ecuación ya tiene el valor de carga
+1:25:53
+axial y si lo reemplaza aquí ya tiene los esfuerzos. incálcula esto.
+1:26:01
+Entonces, una forma de suavizar ese diagrama es
+1:26:05
+Ah, bueno, entonces hay puntos intermedios
+1:26:09
+entre los valores que ya usted conocía, este, este que está acá, este, y estos
+1:26:13
+que están acá también. Y ya miren que ya no queda un diagrama de interacción
+1:26:19
+tan burdo. Es equivalente porque usted recuerden
+1:26:29
+que un eje neutro equivale a una carga axial. O es lo mismo varíe entre esta
+1:26:35
+carga axial y esta carga axial y haya el eje neutro y varíe entre esta carga
+1:26:41
+axial y cero y hay el eje neutro. Solo que repito, a mí no me gusta resolver
+1:26:45
+esas ecuaciones 50,000 veces, sino que es equivalente meto de una vez el valor
+1:26:50
+del eje neutro y me da el valor de carga axial y por ende el valor de momento.
+1:26:58
+Sí, esa es otra forma. Y ahora sí multiplique por punto se est
+1:27:09
+ahí tiene un un valor un diagrama un poquito más decente.
+1:27:14
+Y no sé si recuerdan que yo les dije si ustedes pueden multiplicar todo por
+1:27:18
+punto se o a partir de cierto valor de carga axial pequeño ustedes pueden
+1:27:23
+variar de punto 6 a punto 85. ¿Cuál es ese valor? el menor de punto 10
+1:27:32
+F prima M por ASO P o el 25% de la carga axal balanceado. Toman el menor de ese
+1:27:38
+valor y si ustedes quieren hacer esto, van y lo meten a esta ecuación aquí esto
+1:27:44
+y hallan el eje neutro y a partir de ese valor hasta llegar básicamente a cero
+1:27:50
+ustedes pueden variar de punto 6 a punto 85.
+1:27:57
+Okay. Entonces ustedes podrían tener como aquí a partir de este valor empiece
+1:28:03
+a cambiar un poquito la pendiente porque ya el fi empieza a variar linealmente
+1:28:07
+entre pun 6 y punto 85. Eso se puede.
+1:28:13
+Por ejemplo, yo lo que hago es todo por punto seis. Si me quiero pegar de un
+1:28:18
+santo, si necesito pegarme un santo para cargas axiales bajas porque no me da,
+1:28:23
+venga. Si voy a multiplicar por punto 85.
+1:28:26
+Porque me da, miren, este poquito pues que puede servir
+1:28:31
+de capacidad aflicción. Y después, ¿qué hago? Ah, entonces ahí
+1:28:37
+sí me meto con cada combinación. Pu si está dentro del diagrama, bien, melo,
+1:28:44
+como dijo Tomás aquí para seguirle a ustedes entonces el el lenguaje. Si está
+1:28:48
+por fuera no cumple.
+1:28:54
+Baila. Entonces, para seguirle el lenguaje aquí o estamos melos o estamos
+1:28:58
+país, justo sobre la línea.
+1:29:12
+Ajá. Pero, ¿estamos melos o estamos pailas? Aquí en el lenguaje de Tomás,
+1:29:19
+para quienes juegan fútbol, la línea hace parte del terreno.
+1:29:24
+Ah, bueno, aquí también, obvio, si usted está en la línea, usted está justo en
+1:29:30
+esa curva de interacción. Funciona la línea funciona si usted está por
+1:29:36
+fuera, ¿no? Okay. Si está sobre en la línea, eso
+1:29:40
+pasó dejando, como decimos eh pasó el alambrado
+1:29:46
+con mucha cautela, así se hace un diagrama de interacción.
+1:29:54
+Okay, yo aquí para que terminemos rápidamente
+1:29:59
+les voy a mostrar simplemente uno. Eh eh eh eh eh
+1:30:07
+yo se los voy a enviar para que ustedes los vayan ahí cacharreando y estoy mucho
+1:30:10
+en el lenguaje de ustedes. Este
+1:30:16
+y la próxima, por supuesto, con el ejemplo y le digo, "Ah, mira, estas son
+1:30:19
+las combinaciones, este es el muro y esto es lo que podemos hacer." para que
+1:30:23
+lo vayan cacharando. Básicamente se hace como les acabo de explicar,
+1:30:27
+¿okay? y lo pueden utilizar. Como les dije, eso sí, si algo le sale mal, no me
+1:30:32
+llamen, yo los llamo, no me conocen. Aquí están básicamente
+1:30:37
+lo que se supone. Aquí está como una base de datos
+1:30:43
+del acero de refuerzo. Y acá en donde dice diagrama, pues uno
+1:30:47
+puede ingresar. Todo lo que está en azul en general es para ingresar.
+1:30:54
+Okay. Entonces, el muro 50,000, el nombre que ustedes le den, la longitud,
+1:31:01
+el espesor nominal, el ancho, el espesor equivalente, el espesor real. Recuerden
+1:31:09
+que para panderas con espesor real en la altura y esta es el área efectiva para
+1:31:15
+esfuerzos de compresión, que básicamente sería este espesor por la longitud o lo
+1:31:20
+pudo haber sacado el espesor con base en el área.
+1:31:24
+Okay, aquí está. Pues si es arcilla o es de
+1:31:28
+concreto, uno lo puede cambiar. Es para que él simplemente cambie el valor del
+1:31:31
+módulo elasticidad. Acá uno le mete aquí el F prima M.
+1:31:37
+Este valor ya lo conocemos, el fy los puede modificar y acá es la altura
+1:31:46
+efectiva para pande por qué porque con esto, miren que yo
+1:31:51
+calculo aquí el re, ah, es que tengo un muro más altico en un piso. Entonces,
+1:31:57
+eso me cambia el re y eso va a disminuir aquí cuando yo calcule estos valores.
+1:32:05
+Y lo que voy a hacer, esto se puede hacer para un, digamos, refuerzo
+1:32:09
+uniforme en toda la longitud, que es lo que se selecciona aquí. Okay. Poquito
+1:32:14
+aquí aparece. Y cuando uno pone esto aquí es lo que hace. Ah, usted le pone
+1:32:18
+12 barras, el número de barras, usted le pone el diámetro, por eso estaba acá
+1:32:23
+ahorita la que ustedes quieran. Y él dice, "Vea, más o menos aquí vamos a
+1:32:27
+ponerle, no sé, 12 número cuatro,
+1:32:33
+se número cuatro. Ya s, en promedio más o menos las barras están
+1:32:40
+ubicadas cada 107 en promedio en ese muro y la cuantidad que usted
+1:32:46
+tiene es esto. Ya uno mira si le compra, por ejemplo,
+1:32:50
+en este caso está cumpliendo es más de07%.
+1:32:56
+Okay. Ah, le puse yo que sé, número tres.
+1:33:00
+Recuerden que uno debe estar verificando estos valores acá. Okay. Entonces, uno
+1:33:05
+da esto y aquí uno mete, aquí está para meter hasta 12
+1:33:11
+combinaciones por sección, carga axial y momento.
+1:33:19
+Y si yo le doy aquí, hay que tener habilitado las macros. Miren que eso se
+1:33:23
+diagrama está todo chueco. Cada vez que yo hago un cambio allá, hay que darle en
+1:33:27
+este botón diagrama de interacción para que él lo corra.
+1:33:34
+¿Qué hace esto? Acá están los cálculos de la caja negra, pero miren toda la
+1:33:39
+ecuación que dice. Ah, toda esta ecuación a qué es igual a cero. Miren
+1:33:44
+que aquí pasa el P para la izquierda.
+1:33:48
+Entonces, el programa lo que hace es cuando uno le pone aquí el cálculo,
+1:33:52
+automáticamente los dé y ven aquí. Entonces él lo que hace es suponer un
+1:33:58
+valor de eje neutro, un porcentaje, ¿no? Eso está al 85%.
+1:34:04
+Y con este valor de eje neutro calcula la resultante a la compresión y calcula
+1:34:09
+cada una de las fuerzas en las capas de maposería.
+1:34:15
+Y esto lo que tiene aquí, esto es eh, ¿cómo es que es esto? Creo que tiene
+1:34:22
+esto un solver, ¿no? Esto tiene un
+1:34:29
+eh tampoco era esta donde dice como funciona apetivo, algo
+1:34:35
+así. Este análisis de esto es lo que tiene
+1:34:39
+aquí. Entonces, ¿qué tiene esto? ¿Cuánto tiene que ser esta sumatoria?
+1:34:48
+Cero. El equilibrio que yo lo pasé el P a la izquierda.
+1:34:54
+¿Y qué es lo que influye para qué es lo que me interesa a mí buscar? ¿Cuál
+1:34:57
+variable? XC. Entonces yo le digo, mira, haga con
+1:35:02
+toda esta ecuación, que esta es la suma de todo esto, que esto sea igual a
+1:35:05
+cerosición del ejército
+1:35:16
+sí, sí lo puse así, pero miren que aquí después lo multiplico.
+1:35:20
+¿Por qué? Para poner cualquier valor y después simplemente lo paso a la
+1:35:24
+magnitud que necesita. El muro es de 50 m, no me importa, toma el 85%, lo que
+1:35:29
+sea. Entonces, le voy a aceptar. Ah, eso es lo que hace aquí. Eso es lo que hace
+1:35:35
+la macro para todos estos puntos que están acá.
+1:35:42
+Entonces, la macro en su momento la grabé. Ah, bueno, agarre esto, después
+1:35:46
+esto, después esto, después esto. Entonces, cada vez que yo le cambie algo
+1:35:50
+acá, ah, le voy a poner, no sé, 12 número cinco.
+1:35:55
+Miren que el diagrama se pone un poquito chueco. Ahora vamos a poner 10, número
+1:36:00
+cinco, lo que fuese, diagrama cambia. Cada vez que se le
+1:36:03
+cambia algo, hay que darle ese botón para que lo
+1:36:08
+actualice. Y miren que aquí me muestra entonces cómo está.
+1:36:15
+Okay. Entonces, Aguinaldo les voy a enviar esto para que lo vayan
+1:36:20
+cacharreando. La próxima yo les voy a mostrar con mi ejemplo. Ah, me funciona
+1:36:25
+o no me funciona. No sé cosas así.
+1:36:33
+De hecho, por ejemplo, yo tenía, si no recuerdo, era número cuatro,
+1:36:39
+creo que era así. Creo que esa fue como la configuración
+1:36:43
+inicial, mi diagrama y miren que está por fuera.
+1:36:47
+Cumple, no cumple. ¿Qué debo hacer si no cumple?
+1:36:56
+Cancelar el curso. ¿Cómo aumento yo la capacidad de
+1:37:02
+flexión? Disminuye. Ponga más acero. Sí. Ponga
+1:37:09
+más barras o ponga mayor diámetro. Ah, es que voy a poner, yo que sé, 10
+1:37:16
+número cinco. Bueno, sabe que en promedio de eso está separado más o
+1:37:20
+menos cada 70 cm en este muro. Vaya, ya haga ahí.
+1:37:25
+Bueno, por ahí va la cosa. Si alguien quiere programarlo, no hay
+1:37:35
+problema, pero esta herramienta para efectos de lo que hacemos aquí funciona
+1:37:39
+bastante. Dudas, preguntas, comentarios.
+1:37:52
+La próxima lo que voy a hacer es, mire, recuerdan mi muro, estas son las
+1:37:56
+solicitaciones, las meto acá y voy jugando con el
+1:38:00
+refuerzo y listo. Ese es el diseño flexión y
+1:38:05
+fuerza. ¿Se entiende?
+1:38:14
+Dudas, preguntas, comentarios. Bueno, si no hay dudas, preguntas,
+1:38:25
+comentarios, yo mañana temprano les envío esto y por correo para que ustedes
+1:38:29
+vayan mirando. Quien quiera hacer su propia herramienta, no hay ningún
+1:38:33
+problema y más falta, pero esta la pueden usar. Eso sí, si hay algo malo,
+1:38:39
+como les dije y que quede grabado, no me llamen, yo los llamo, no me conocen.
+1:38:46
+Hay que habilitar las macros porque eso es una macro. Hay que confiar. Eso yo
+1:38:51
+espero que no tenga virus. Okay. No, no, no es mi intención meterme a sus No, ni
+1:38:56
+más faltaba. Ah, es que si lo activan entonces hay un virus que no ni más
+1:39:00
+faltables pero lo digo porque a veces uno protege y por allá cuando el
+1:39:05
+programa encuentra que hay macro le dice, "No, esto puede tenga cuidado
+1:39:10
+porque puede traer virus, no sé qué más." No es confiable, pero si no
+1:39:14
+confían en este, no la pueden ejecutar. ¿Dudas, preguntas, comentarios?
+1:39:31
+Todo muy claro. Bueno, si no hay dudas, preguntas,
+1:39:37
+comentarios, nos vemos el jueves y recuerden, el próximo martes es festivo
+1:39:42
+y el próximo jueves es el examen acá, a menos de que alguien me escriba que
+1:39:48
+porque tiene una situación particular y le agradezco si alguien tiene una
+1:39:52
+situación particular me lo va a saber desde ya porque por ahora la logística
+1:39:56
+es que todos estemos acá. Okay. Entonces, si alguien tiene una
+1:40:01
+situación particular, me escribe, me expone para que analicemos e la validez
+1:40:06
+o cómo podemos resolver la situación. Eh, algo también, digamos, de acuerdo
+1:40:13
+con el correo que se envió la semana pasada, yo entiendo que hasta cierta
+1:40:17
+fecha, no sé si hasta el hasta el cuatro ustedes pueden cancelar. Yo no tengo
+1:40:22
+problema, indudablemente eso, eh, y con los que quieran continuar también. Esto
+1:40:27
+siempre ha estado abierto y no se trata aquí de decir usted continúa o no
+1:40:30
+continúa, no. Aquí pues su momento se decidió continuar y y ahora el mensaje
+1:40:35
+es termine básicamente desde como las directivas y la idea es terminar pues de
+1:40:40
+la manera más sensata, ¿okay? Pero si alguien quiere cancelar por cualquier
+1:40:45
+razón ustedes tienen esa oportunidad de para ese tiro que pueden gastar,
+1:40:51
+no, yo no tengo problema. pues es están en su derecho, ¿okay? Así como los que
+1:40:56
+quieran continuar, el que quiera continuar también está en todo su
+1:41:00
+derecho. Eso no hay ningún problema acá en este caso que venimos a aprender y
+1:41:04
+que lo crea pertinente hasta cierto modo, de ciertas maneras, está bien, lo
+1:41:08
+contrario, ¿no? Listo. Entonces, pues a los compañeros que
+1:41:14
+están de manera virtual, gracias
+1:41:18
+y nos vemos el jueves acá, que sería la última sesión.
+1:41:24
+Profe, hacerle es una pregunta sobre el
+1:41:28
+trabajo. Cuéntame,
+1:41:32
+profe. Eh, por decir, para el cálculo de las derivas,
+1:41:37
+yo lo que hice fue pues usar la fórmula que nos enseñó en clase de la rigidez,
+1:41:43
+¿cierto? Para calcular la rigidez en cada uno de los pisos.
+1:41:46
+Okay. Entonces, mi pregunta es, ¿esa fórmula
+1:41:52
+toma la altura desde la base para cada muro? Para, por decir, si estoy en el
+1:41:58
+nivel cuatro, entonces yo voy a tomar la altura de esos muros siempre desde la
+1:42:05
+base. Sí. El H sub que aparece ahí es siempre
+1:42:10
+desde la base hasta el nivel donde yo esté aplicando la fuerza, hasta el nivel
+1:42:14
+que esté considerando. ¿Okay? Y recuerden que entonces eso implica
+1:42:17
+calcular rigideces por piso. Entonces ya sería la sumatoria.
+1:42:27
+Así es. La rigidez del piso es la sumatoria de las rigideces de cada muro
+1:42:33
+cuando calculeé la rigidez para ese piso particular.
+1:42:37
+Hm. Profe, y cuando ya voy a calcular los desplazamientos,
+1:42:43
+sí se puede hacer ya pues teniendo como la la fuerza horizontal
+1:42:48
+como dividiendo la fuerza horizontal sobre el desplazamiento o tengo que usar
+1:42:54
+la fórmula que nos enseñó en clase una larguita que mostró
+1:43:01
+eh respuesta rápida, diplomática puede utilizar lo que creas conveniente.
+1:43:10
+¿A qué me refiero con eso? Es pues si tú sabes análisis estructural, yo planteo
+1:43:16
+una fórmula acá, pero tú puedes utilizar un programa de computador o castigliano
+1:43:21
+o viga conjugado, doble integración. Y al final lo que nosotros tenemos ahí
+1:43:28
+es un modelo bastante sencillo donde nosotros dijimos lo que yo les presenté.
+1:43:33
+Mire, yo apliqué la fuerza aquí, aquí y acá. Entonces para cada uno de estos
+1:43:39
+saqué la sumatoria de los muros, de las rigideces para cuando la fuerza estaba
+1:43:43
+aplicada en ese piso. Y después lo que dije es la deformación. Yo R mis vides
+1:43:49
+de manera sencilla la saqué como una viga envoladizo y calculé la deformación
+1:43:55
+en cada piso debido a la fuerza aplicada en un nivel
+1:44:00
+más la deformación en cada piso debido a la fuerza aplicada en otro nivel más la
+1:44:08
+deformación en cada piso debido a la fuerza aplicada en otro nivel. como y
+1:44:12
+eso por qué, porque es un análisis lineal y elástico. Entonces, yo puedo
+1:44:16
+poner o todas las fuerzas al mismo tiempo o simplemente una fuerza a la
+1:44:20
+vez. Eso es lo que trata de reflejar esa ecuación que yo les presenté.
+1:44:26
+Profe, hay algo que me confunde y es cuando yo estoy haciendo eso, utilizo es
+1:44:32
+la fuerza horizontal, no la cortante. Así es. Así es. Claro, con esto utilizo
+1:44:37
+la fuerza horizontal equivalente porque es la acción que yo le estoy
+1:44:42
+aplicando a mi estructura y la cortante es el diagrama de cortante que sale de
+1:44:48
+la aplicación de estas fuerzas. Profe, entonces esas fuerzas que está
+1:44:56
+aplicando es la fuerza horizontal en cada piso.
+1:44:59
+Así es la fuerza horizontal equivalente en cada nivel. Al sumarlos, al sumarlos
+1:45:04
+estaría sumando, por decir ahí obtendría la
+1:45:09
+deformación en el nivel cinco, ¿sí? No, o sea, cuando yo le aplico una
+1:45:14
+fuerza en cualquier nivel, hay una deformación en el nivel cinco para
+1:45:19
+cualquier fuerza. Entonces, la deformación total en el
+1:45:24
+nivel CCO es la fuerza de cada uno de esta más la de esta más la de esta. más
+1:45:32
+la de la que se apliques y esa deformación. Sí, porque todas las
+1:45:37
+fuerzas pues van a tener un efecto así est en aplicadas en los pisos
+1:45:41
+inferiores. Exacto. Así es.
+1:45:43
+Pero entonces hm esa deformación si la calcula como la
+1:45:50
+fuerza que aplica sobre la rigidez de ese piso.
+1:45:53
+Así es. Así es. Así es. Listo, profe. O ya la otra sería
+1:46:01
+utilizar la fórmula pues que involucra como más cositas.
+1:46:06
+Sí, claro que sí. Insisto, por eso te decía de manera diplomática que utilizar
+1:46:11
+cualquier método de análisis estructural que tú conozcas.
+1:46:17
+Listo, profe. Okay.
+1:46:19
+Sí, profe. Muchas gracias. Claro. Bueno,
+1:46:23
+¿alguien más? Si no hay más nadie, pues entonces nos
+1:46:36
+vemos el jueves. Recuerden, en teoría es la última clase y ya después nos
+1:46:41
+veríamos la otra semana. Entonces, compañeros, los que están
+1:46:45
+virtuales, gracias ustedes también aquí los presenciales, cualquier cosa, pues
+1:46:48
+me van escribiendo e incluso para el examen, repito, si no recibo ningún
+1:46:53
+correo, pues yo asumo que no ninguno tiene alguna o ninguna situación
+1:46:58
+particular que que haga que que para esa persona pues se analice la situación y
+1:47:03
+todos estaríamos acá. Entonces, los que quieran, por supuesto, eh el próximo
+1:47:08
+jueves, el jueves de la próxima semana, más bien. Okay.
+1:47:12
+Entonces, feliz noche para todos, muchas gracias y nos vemos pronto.
+1:47:17
+Gracias, profe.
+
+
+
+03 de diciembre 
+
+
+0:28
+Buenas tardes a todos los presentes aquí y quienes están de manera virtual, por
+0:33
+favor, me confirman que me escuchan y que están viendo mi presentación en sus
+0:37
+pantallas. Listo.
+0:44
+Sí, profe. Bueno, gracias.
+0:48
+Dudas, preguntas, comentarios. Que no se acabe la materia. Está muy
+0:55
+buena. Ah,
+0:59
+qué bueno está verlo salgamos de esto de una vez por el bien
+1:24
+de todos. Hay días que son un poquito duros,
+1:30
+otros que son ya después salgan de esto. Cualquier cosa nos vemos el otro
+1:34
+semestre, no sé. Ah, bueno, qué bueno que estés
+1:40
+mentalizado. Dudas, preguntas, comentarios acá en la
+1:45
+parte técnica de la temática. Todo está claro por ahora.
+2:00
+Dentro de poco, en un par de, no sé, un par de minutos, 5 minutos, van a recibir
+2:05
+el archivo de Excel que les dije de llegar interacción. Hoy lo voy a mostrar
+2:10
+otra vez en mi ejemplo de diseño para que mostremos otra vez cómo funciona.
+2:16
+Repito, lo pueden usar para sus trabajos, incluso para su vida
+2:20
+profesional. Si quieren ustedes hacerlo uno parecido, un diagrama de interacción
+2:26
+en una herramienta que crean que es más sofisticada o mejor, no hay problema.
+2:32
+¿Okay? No, no se trata aquí de en términos generales de de decirles tienes
+2:39
+que ser este ni más faltado. Y la idea es terminar hoy, de hecho
+2:44
+terminar un poco rápido porque sé que habrá ciertas preguntas, ¿okay? A nivel
+2:50
+de diapositivas, hay más cosas ahí en las diapositivas, pero para efectos de
+2:54
+lo que quiero que logremos acá con la parte diseño a flexión y fuerza axial,
+3:00
+que ya lo vimos y hoy vamos a ver diseño acortante, que vamos a ver que es muy
+3:04
+sencillo. Con eso es suficiente para diseñar mamposería estructural y también
+3:09
+dada la situación en la que estamos, ¿okay?, Así que por la que pasamos ya no
+3:14
+vamos a renombrar eso. Ya estamos aquí ya básicamente terminando.
+3:19
+Entonces la idea es hablar hoy de diseño acordante
+3:23
+de la mampostería, muros de mampostería y básicamente digamos para efectos
+3:29
+prácticos con eso terminaríamos. Repito, en las diapositivas hay algo más.
+3:33
+Eventualmente eh después que salgamos de esto, de la
+3:38
+presión, de lo que implica, para quienes estén muy eh muy animados más bien,
+3:44
+podemos hablar un poquito de lo que faltó por ahí. ¿Okay?
+3:50
+Entonces, la vez pasada estábamos acá, les presentaba ese archivo del diagrama
+3:54
+de interacción, ¿okay? Y aquí yo les expliqué un
+4:00
+procedimiento de cómo hacer un diagrama de interacción que funciona de la misma
+4:05
+manera que en elementos de concreto reforzado sometidos a flexión y fuerza
+4:10
+axiar, por supuesto, haciendo los ajustes pertinentes necesarios para la
+4:15
+mampostería, donde por ejemplo el beta 1 es fijo, pun 85 y la intensidad del
+4:22
+rectángulo equivalente de Wilne es 80 F prima M, 1.85 F prima serie. Del resto
+4:29
+lo que se planteó acá fue equilibrio en la sección transversal,
+4:34
+manteniendo la deformación unitaria máxima en la mampostería punto03, que es
+4:39
+lo que aparece ahí en esa gráfica, en la segunda, en la mitad, en la que está en
+4:43
+el centro. Ese es siempre nuestro valor fijo para resistencia, para diseño por
+4:48
+resistencia. ¿Okay?
+4:51
+¿Qué hay que hacer? sume fuerzas todo lo que aparece y utiliza las
+4:56
+consideraciones que nosotros planteamos acá. La mamposía solo resiste con
+5:01
+presión, el acero sí resiste con presión y tracción.
+5:06
+¿Okay? Que eso es muy importante en el modelo del acero. Después que llega la
+5:10
+fluencia, lo forzamos a que siempre sea fy la fluencia. Y de ahí hacia atrás,
+5:17
+que es un modelo elástico, decimos es igual al módulo elasticidad por las
+5:21
+deformaciones unitarias. ¿Qué es lo que se ve planteado en las ecuaciones que
+5:24
+está allá en la parte superior para el esfuerzo. Y si yo calculo el esfuerzo,
+5:29
+puedo calcular la fuerza resultante en una capa de acero, simplemente
+5:32
+multiplicando el esfuerzo resultante por el área.
+5:37
+Y decíamos cuando planteamos toda esta ecuación o todas estas ecuaciones de
+5:42
+equilibrio, de hecho es una sola ecuación. Cuando planteamos las
+5:45
+diferentes resultantes, tanto en la mampostería como en el acero, todo nos
+5:50
+queda en función del eje neutro. Al final queda una única ecuación con
+5:55
+una variable. ¿Qué se hace? Resolver para el eje neutro y me devuelvo, meto
+6:01
+numéricamente y ya tengo los valores de las fuerzas. Y posteriormente planteo
+6:07
+sumatoria de momentos con respecto a cualquier punto. Yo por facilidad lo
+6:12
+hice con respecto al centro del muro, que es donde digamos resultaría la
+6:18
+fuerza resultante o sí, la resultante interna e de carga axial y por ende lo
+6:25
+hago en el centro entonces esa fuerza no genera momento.
+6:30
+Y eso es lo que está en esta última ecuación, en la parte inferior derecha,
+6:35
+que es plantear sumatoria de momentos con respecto al centro del muro. ¿Cómo
+6:41
+calculo el momento? Fuerza por su brazo, por distancia.
+6:47
+Okay, eso es entonces lo que tenemos hasta
+6:52
+ahora. La vez pasada les mostré un poquito. Hoy les voy a mostrar después
+6:55
+que hablemos de cortante como para cerrar eso y para yo mostrarles como la
+6:58
+aplicación. Ya en mi ejemplo de diseño con las fuerzas.
+7:04
+Vamos bien hasta acá. Entonces sigamos aquí y avancemos un
+7:10
+poco. Cortante pregunta por acá.
+7:23
+Vamos a ver. Entonces, por ejemplo, fuera del plano,
+7:27
+normalmente nosotros fuera del plano es perpendicular al plano, ¿okay? Ahí
+7:32
+nosotros no ponemos estribos. Entonces, en concreto reforzado, por
+7:38
+ejemplo, si yo no tengo estribos, ¿qué es lo que resiste la cortante concreto?
+7:44
+Acá es lo mismo. Si yo no tengo acero, ¿qué resiste la cortante? La
+7:48
+mampostería. Pero nosotros cuando tenemos un análisis
+7:52
+en el plano, que es lo que estoy mostrando acá, sí tenemos un acero de
+7:56
+refuerzo. Recuerden que yo les decía, por requisitos mínimos nosotros debemos
+8:00
+poner al menos un refuerzo en las juntas, que es el refuerzo por
+8:04
+temperaturas, que son los grafiles. Ese refuerzo se puede utilizar para
+8:09
+cortante. Está ahí. Y si ese refuerzo no nos funciona para
+8:15
+cortante, entonces nosotros ponemos lo que aparece aquí en esta parte inferior
+8:21
+es lo que decíamos en su momento, esas famosas
+8:25
+vigas de adherencia o vigas de cortante también se le llama.
+8:31
+¿Qué es eso? Cada cierta separación, si se van a poner en mampostería reforzada,
+8:36
+no puede exceder en mampostería reforzada más de 1,20 m. Okay. Y
+8:41
+básicamente es con esas unidades en U de las que hablábamos al inicio del curso,
+8:46
+se hace toda esa hilera con esa unidad en u y se rellena y ahí se mete una vara
+8:56
+1,20 m. La separación esta vertical, ¿okay? Cuando se pone
+9:03
+ese 1,20 es uno de los valores que utilizamos aquí a diestra y siniestra.
+9:09
+Entonces, acortante podemos tener dos situaciones donde solamente tengamos
+9:16
+o vamos a decir tres situaciones más bien. Uno, solamente la mampostería, no
+9:20
+tengo nada de refuerzo de ningún tipo. Dos, el refuerzo que va en las juntas,
+9:26
+los grafiles. Y tres, también la contribución de este refuerzo que yo
+9:31
+puedo poner aquí en esas unidades especiales. De hecho, cuando necesitamos
+9:37
+que la cortante es muy grande, lo que optamos es por poner este tipo de
+9:41
+solución. Entonces, ese es el equivalente a los
+9:46
+estribos en el acero en el concreto reforzado.
+9:50
+Okay. Sí, considero esas cerdas,
+9:58
+no necesariamente. Si usted quisiera, si recuerdan que nosotros partimos de un
+10:02
+mínimo o al menos como les propuse decir, bueno, esas celdas estaban
+10:07
+rellenas cada 1 con20 y esto que está acá normalmente se hace la perforación
+10:13
+justo donde va la celda vertical rellena.
+10:16
+Uno podría devolverse y decir, "Yo calculo un poquito la rigidez de eso."
+10:23
+Sí, esto atraviesa esto en todo, en toda la longitud del muro, pero solo va a
+10:29
+pasar, digamos, la vertical solamente donde tengo las celdas
+10:33
+rellenas. El resto es una unidad en que no permite que pase el mortero de
+10:39
+relleno. ¿Me hago entender?
+10:44
+Buena yigina. A ver,
+10:51
+vamos a pasar acá entonces para que esto sea lo más claro posible y
+11:00
+hacernos entender. Básicamente, ¿cuál es la idea?
+11:24
+Entonces nosotros tenemos un muro, ¿okay? Y nosotros dijimos por el diseño,
+11:35
+para el diseño, flexión y fuerza axial, voy a rellenar algunas cuantas celdas.
+11:40
+Entonces toda esta celda está rellena.
+11:46
+Estamos bien hasta acá. Ahora digo, por cortante, por alguna
+11:51
+razón de solicitación, me tocó disponer esas unidades que yo les estaba
+11:56
+mencionando acá, esas vigas de adherencia. Y esas unidades, la forma
+12:06
+es así. Entonces aquí
+12:12
+donde la vaya a poner, entonces voy a tener todo esto
+12:22
+relleno de mortero, pero estas unidades donde hay una
+12:28
+intersección con una celda rellena vertical, entonces
+12:32
+ahí simplemente se deja la perforación, se hace la perforación para que la barra
+12:38
+pueda continuar. Es decir, al yo ingresar esto de manera horizontal, solo
+12:43
+estoy agregando como una especie de una viga, un elemento horizontal.
+12:49
+Le aportaría, eventualmente le aporta un poco más de
+12:54
+masa, pero no es significativo. Así es.
+12:59
+Entonces, no es necesario con todas esas incertidumbres que podemos tener acá, no
+13:03
+es necesario. Pero si usted me pregunta el deber seres, devuélvase y calcule una
+13:08
+nueva masa, que eso es muy varía muy poco, y una nueva rigidez. Jennifer, si
+13:13
+está ahí muy este muy digamos desocupada y quiere
+13:18
+hacer todos, eso es posible, pero no es obligatorio porque esa carga pues no va
+13:23
+a ser significativa. Se entiende un poco mejor.
+13:30
+Listo. Entonces,
+13:36
+sigamos acá. Entonces, ¿qué vamos a tener a nivel
+13:44
+general? Nosotros
+13:49
+desde el punto de vista de diseño es la cortante
+13:53
+que se demanda, que es lo que llamo aquí bu, ¿sí? La que viene de las
+13:58
+combinaciones de mi análisis estructural no puede exceder la resistencia de
+14:03
+diseño. Y la resistencia de diseño aquí es el
+14:06
+valor de fi para cortante, ¿se acuerdan cuánto es?
+14:11
+0.75 por la resistencia nominal. La
+14:17
+resistencia nominal es lo que vamos a ver a continuación.
+14:22
+Eso es a nivel general. Y también como teníamos en concreto, yo
+14:28
+tengo un aporte del concreto y uno de la cer aquí. Entonces este B submía el
+14:35
+equivalente al B sub C en el concreto, lo que me aporta la mampostería por
+14:40
+cortante. ¿Okay?
+14:46
+Entonces, voy a tener dos eh contribuciones en ese elemento. Y
+14:51
+recuerden que aquí en este estado ya nosotros no estamos viendo la
+14:54
+mampostería que cuánto es el mortero de relleno, que cuánto es el mortero de
+14:58
+peganó. Ya para nosotros es un material conjunto llamado mampostería y creo que
+15:04
+la vez pasada mencionaba, como en el concreto yo no digo cuánto me soporta o
+15:08
+cuánto contribuye el agregado grueso, cuánto contribuye el agregado fino, no.
+15:12
+Para nosotros es un material homogéneo, del todo así, pero lo tratamos así.
+15:18
+Entonces aquí mampostería ya es ese conglomerado, ese todo.
+15:24
+¿Listo? Entonces la primera parte es cuánto me
+15:30
+aporta la mampostería. En el concreto, eso depende de la carga de compresión
+15:34
+también, pero normalmente en concreto, ¿alguien recuerda cuánto aporta el
+15:38
+concreto? punto 17 un sexto raíz de f prima c* b*
+15:46
+d y también en el título c y lo que
+15:50
+nosotros utilizamos del título 6 digo el reglamento 10 los libros de concreto le
+15:55
+dicen, "Ah, bueno, usted tiene carga axial." También podría considerar el
+15:59
+efecto de la carga axial. Si yo tengo una buena compresión, básicamente romper
+16:04
+esa superficie, lo que aporta el concreto y la mampostería está asociado
+16:07
+a fricción. Entonces, si yo tengo una carga axial de compresión, en teoría eso
+16:12
+mejora porque me es más difícil deslizar ese elemento. Y si yo tengo una carga de
+16:18
+tracción es más fácil deslizar ese elemento porque voy a tratar de abrir
+16:23
+grietas. Es lo mismo en la mampostería.
+16:27
+En la mampostería sí es necesario tener en cuenta de una u
+16:34
+otra manera cuánto
+16:38
+por un lado cuál es la relación de aspecto del muro y por el otro lado el
+16:43
+efecto de la carga axial. Y relación de aspectos. Recuerden
+16:48
+decíamos es qué tan alto es el muro con respecto a la longitud.
+16:53
+¿Alguien recuerda que decíamos para muros bajos? relaciones de aspecto bajas
+16:59
+tienden a fallar por cortante. Ese mecanismo de vielas de compresión se
+17:05
+desarrolla más fácil allá. Entonces, generalmente entre los
+17:10
+elementos sean más bajos, lo que tiende a gobernar es cortante
+17:15
+y eso se ve reflejado acá. Entonces, para determinar cuánto resiste la
+17:20
+mampostería SB subm, yo voy a tener que calcular una especie de lo que está aquí
+17:24
+en esta eh columna de la izquierda es algo equivalente a relación de aspecto.
+17:31
+Esto es mu el momento dividido la cortante y
+17:37
+dividido el brazo o la altura efectiva, como si yo mirara esto por acá paralelo
+17:44
+al plano. Para efectos de esto, como en concreto,
+17:49
+uno puede tomar en elementos tipo muros que ese D es más o menos el 80% de la
+17:55
+longitud del muro. Okay.
+17:59
+Importante para sacar esta relación que está acá, mu
+18:05
+d, como está ahí, siempre vamos a ingresar magnitudes.
+18:11
+Entonces, si el momento es negativo y el cortante es positivo, meto las
+18:15
+magnitudes, todo positivo. O si el momento es positivo y la cortante
+18:18
+negativo, meto las magnitudes. ¿Okay?
+18:25
+Entonces, eso me da un número y esa es la ese es lo equivalente a la
+18:31
+relación de aspecto. Si ese número es bajo, lo que quiere decir es que
+18:35
+eventualmente ese muro está sufriendo más o tomando más y resistiendo más por
+18:40
+cortante que por flexión. Entonces, primer paso, calculamos la
+18:45
+relación de aspecto que ahorita se las voy a mostrar ahí en un ejemplo.
+18:48
+Y con base en el número que yo obtenga voy a decir, bueno, si esa relación de
+18:53
+aspecto es menor de punto25, es un muro que seguramente es muy largo, está
+19:00
+tomando mucha cortante, recuerden, entre más largo sea el muro, más rígido, atrae
+19:05
+más fuerza lateral, por ende, este bu también va a ser más alto.
+19:11
+Entonces, para números bajos, lo que nos quiere decir es, yo tengo un muro
+19:15
+bastante largo. Si este es menor que punto 25, ¿cómo
+19:20
+calculamos la resistencia, lo que me aporta la mampostería?
+19:25
+Esas fórmulas, como muchas de las que nosotros utilizamos en la ingeniería
+19:29
+estructural para estos materiales, vienen de la parte experimental y se
+19:36
+propone así como en concreto uno dice, ¿cómo que punto 17? Eso no, eso no tiene
+19:42
+cuando uno hiciera un equilibrio, una ecuación, ¿de dónde sale eso? O por
+19:45
+ejemplo, pues no por ni más faltabas deigrar ni de otros tópicos, pero por
+19:52
+ejemplo en la hidráulica cuando hacíamos esas regresiones se aparecieron unos
+19:56
+exponentes por allá punto 58. Que igual también aparecen en las
+20:02
+estructuras. Por ejemplo, fuerza horizontal equivalente a la pun9 a la
+20:06
+puntique por 0.047.
+20:10
+Entonces, todo esto viene de aproximaciones
+20:14
+y esto, por ejemplo, se le se le aduce mucho en profesor Nigel Pris nezelandés,
+20:19
+ya murió, trabajó mucho tiempo en Nueva Zelanda, en Estados Unidos, uno de los
+20:23
+grandes, digamos, voy a decir, pioneros y ingenieros
+20:29
+reconocidos e investigador de la ingeniería estructural, ingeniería
+20:32
+sísmica. Y parte de las investigaciones que él hizo en sus muros, eh, dijo,
+20:37
+"Bueno, esto se parece más o menos a unas regresiones con unos valores
+20:41
+sensatos por debajo de lo que lo obtuvo y propuso esta ecuación.
+20:45
+Entonces, básicamente, ¿cómo se obtiene? menor que punto 25 esa relación de
+20:49
+aspecto. Básicamente lo que resiste la mampostería es punto 30 veces, recuerden
+20:56
+que hablamos de las áreas efectivas para la mampostería,
+21:00
+que en términos generales es el mismo área efectiva para compresión, el área
+21:05
+efectiva, el área neta que hemos sacado por raíz de f prima m y sumal
+21:12
+que este acto. Y ahorita les decía, en estos elementos,
+21:18
+cuando uno comprime, eso va a tratar entonces de evitar ese
+21:23
+deslizamiento entre las dos superficies. Ese es el
+21:27
+efecto de la carga axial. Y aquí en mampostería sí es obligatorio tenerlo de
+21:32
+manera explícita en cuenta cuando lo utilizamos.
+21:37
+Importante, esto se hace para cada combinación de
+21:42
+carga MU y DU. No es que yo agarre el momento más grande y la cortante más
+21:48
+grande o el momento más pequeñito y la cortante más pequeñita, ¿no? Recuerden,
+21:54
+nosotros tenemos combinaciones de carga. Entonces, para la combinación uno me dio
+21:58
+este momento y esta cortante y también para esa combinación tendré una fuerza
+22:04
+axial. Entonces todos estos cálculos se hacen
+22:09
+por combinación de cálcula, ¿okay? Y no es agarrar máximo momento y
+22:16
+máxima axial y máxima cortante, no todo, porque entendemos en nuestros análisis
+22:21
+que eso es lo que se genera en un escenario particular de carga y no puedo
+22:25
+combinar lo ese escenario con otro por allá que supuse.
+22:31
+¿Okay? Entonces, todos estos valores que aparecen ahí, MU, BU, PU,
+22:36
+dependen o se asocian a la misma combinación de carga.
+22:42
+Y aquí la carga de compresión es se toma positivo, también se ingresa
+22:50
+la magnitud. ¿Se entiende?
+22:57
+Eso es básicamente lo que hay que hacer, calcular una relación de aspecto y
+23:02
+utilizar una de estas ecuaciones. Entonces, básicamente si es menor de
+23:06
+punto25, esta primera ecuación que está a la derecha, que es la que acabamos de
+23:10
+mencionar, me voy para el otro extremo. El otro extremo es que esa relación de
+23:15
+aspecto sea mayor o igual a uno, que es lo que está acá en la parte inferior.
+23:20
+Ahí básicamente miren que tiene la misma forma de la ecuación de la primera,
+23:27
+simplemente que el punto 30 en lo que resiste la man postería lo cambio por
+23:32
+punto 20. Y vamos a decir, esos son los dos
+23:36
+límites para jugar con la mampostería. Menor de punto25 esa relación de aspecto
+23:43
+mayor a uno. Punto 30 por un lado, punto25 en lo que
+23:48
+resiste la mampostería. Y si estoy en valores intermedios, hay una ecuación
+23:52
+que básicamente esto lo que trata es de hacer una interpolación entre esto y
+23:57
+esto. Entonces, valores intermedios, yo voy a hacer esta interpolación que está
+24:02
+acá y aquí sí me interesa entonces cuál es el valor, porque de hecho cuando uno
+24:08
+hace esto es como, repito, una interpolación.
+24:11
+Eso es lo que está ahí. Entonces, esto es el equivalente al
+24:18
+punto 17 raí de f prima c* b* d. Esto es acá. Punto lo que ustedes
+24:24
+quieran. Todo esto que está acá, el AMB sería el área efectiva para
+24:30
+cortante, o sea, lo asociado allá A B por D en concreto. Y súmele un
+24:36
+porcentaje de la carga. ¿Cuánto? 25% de la carga.
+24:44
+entiende menos aquí de manera teórica, ahorita le vamos a poner números a eso.
+24:50
+Ojo, eso es lo que resiste. Solo la mampostería.
+24:54
+Solo la mampostería. Y cuando nosotros hacíamos en concreto y
+25:08
+de hecho por ejemplo en losas, en losas uno de manera perpendicular no suele
+25:12
+poner estilo a menos que los necesit, pero normalmente no. Aquí también uno
+25:17
+dice, bueno, si la mampostería es capaz de resistir solo la cortante, yo no
+25:24
+necesito poner el equivalente al estribo que decíamos que era ese refuerzo
+25:28
+horizontal, bien sea el de las juntas o bien sea el que están dispuestos en esas
+25:34
+vigas de adherencia de cortante. Pero también decíamos si la cortante
+25:40
+supera lo que resiste el concreto, lo decíamos en concreto, aquí lo mismo. Si
+25:43
+si supera lo que resiste la mampostería y por supuesto a nivel de resistencia de
+25:47
+diseño, es decir, con el fi, entonces hay que poner refuerzo.
+25:53
+Así de sencillo, en la misma concepción. Okay,
+26:00
+estamos bien. Ahora vamos para la cero.
+26:08
+Esas dos imágenes que están ahí, la de la la parte superior es simulando, es
+26:13
+una vista en planta y simulando el escenario donde yo solamente tengo el
+26:19
+acero de refuerzo horizontal dispuesto en las puntas. Esos grafiles de los que
+26:24
+hablamos que se disponen para retracción y temperatura.
+26:29
+Y esto que está en la parte inferior es como si yo hiciera un corte justo en esa
+26:33
+viga de adherencia. Y eso que está dentro es cuántas barras yo pude meter
+26:38
+ahí. Okay, se entienden los dibujos. una
+26:44
+vista en planta, la parte superior, el refuerzo solamente de la junta, esas
+26:49
+barras entre 4 y 5 mm que ponemos allá de diámetro. Y acá estas barras que 3 de
+26:56
+media, 5 octavos si quisiéramos, lo que finalmente necesitemos y
+27:03
+dispongamos ahí. ¿Qué creen ustedes que para resistir
+27:10
+cortante puede ser más efectivo? Lo de arriba o lo de abajo.
+27:28
+Algo que está solo en las juntas o algo que está embebido como en un
+27:33
+núcleo de mortero. Claro, hay más probabilidad de que esa
+27:41
+deslizamiento, digamos, no ocurra, entre otras cosas.
+27:47
+Aquí vamos a incluir entonces una especie de un factor de, voy a llamarlo
+27:51
+de eficiencia y suele ser más eficiente lo que está en
+27:57
+la parte superior, en la parte inferior, perdón, cuando el acero está dispuesto
+28:02
+para resistir cortante. De hecho, esas vigas se llaman vigas de cortante o
+28:06
+vigas de adherencia. Se ponen para qué? Para resistir
+28:10
+cortante. Okay.
+28:15
+Entonces, tenemos esas potenciales configuraciones. ¿Y cómo es que se
+28:21
+desarrolla cortante aquí? Lo mismo que en un muro, en un elemento tipo muro de
+28:25
+concreto y en elementos de concreto. Sometido una carga empieza a someter a
+28:30
+generarse unas grietas que normalmente aquí está entre 30 y 40, entre 30 y 60.
+28:37
+45 gr. Y eso simplifica mucho los cálculos porque hay que utilizar una
+28:43
+tangente por allá y tangente de 45 es 1. Pero básicamente es lo que tenemos en
+28:52
+este lado izquierdo. Yo le pongo una fuerza y supongamos que tiene un
+28:55
+refuerzo horizontal. Se van a tratar de formar grietas y por ahí entonces es
+29:00
+donde se empieza a transmitir la fuerza en esa fricción. ¿Qué hace el acero?
+29:05
+corta eso. Lo mismo que decíamos con los estribos de las vigas, cortan los
+29:10
+estribos las grietas diagonales. Aquí es el mismo caso. Entonces, ese
+29:16
+acero corta esta grieta diagonal, que es lo que se ve aquí en esta segunda
+29:20
+gráfica. Entonces, toda esta fuerza que viene por aquí, la corto con el acero.
+29:26
+Entre otras cosas eso lo amarras. El estribo confina y además corta. Trata de
+29:32
+cortar esa grieta diagonal. Entonces, la fuerza que se viene
+29:36
+transmitiendo por ahí dice, "Aquí estoy yo. Yo resisto cortante y la transmito."
+29:41
+La misma concepción del concreto reforzado.
+29:46
+¿Okay? Y normalmente en vigas, por ejemplo, nosotros ponemos eso cada una
+29:51
+cierta separación, por ejemplo, una separación S.
+29:57
+Aquí también nosotros solemos poner cada separación y ese acer refuerzo. Por
+30:01
+ejemplo, ahorita les dije cada uno con 20, por ejemplo, si son esas vigas o
+30:05
+cada 60 cm si son esas barras que están dispuestas en las juntas para eh digamos
+30:12
+inicialmente para retracción y temperatura.
+30:15
+Entonces, ya yo tengo ese refuerzo de una u otra manera distribuido en una
+30:19
+separación en altura que ya conozco. ¿Okay?
+30:25
+Eso es un poquito de la mecánica que hay a través de una viela de compresión y lo
+30:30
+ideal es que esa viela empiece a ser cortada por el acero de
+30:36
+refuerzo. ¿Dónde suele desarrollarse mejor esa biela? Cuando son elementos
+30:41
+más bajos. Y eso está asociado a la compresión,
+30:46
+perdón, a la compresión, a la fricción. La fricción.
+30:51
+De hecho, si vemos acá, por eso cuando el muro es más bajo, miren que este la
+30:57
+aproximación es de punto 30. Tiene en cuenta ese efecto. Entre más bajo sea el
+31:01
+muro, mejor se desarrollan esas bielas. Okay, eso es lo que dice aquí esto.
+31:10
+Ahora, ¿cómo voy a calcular lo que resiste
+31:14
+el acero acortante? Este R es la cuantía de refuerzo
+31:22
+que yo tengo de manera horizontal. Cualidad de refuerzo horizontal.
+31:28
+¿Qué es eso? cantidad de acero de refuerzo en el área, ahorita lo vamos a
+31:32
+ver cómo lo calculamos, pero una cuantidad cantidad de acero de refuerzo
+31:36
+con respecto a un área en elementos tipo muros
+31:41
+de concreto y mampostería y en elementos tipo columnas,
+31:45
+las cuantías se miden sobre el área. ¿Cuál área?
+31:53
+El área bruta. ¿Por qué digo esto? Porque en vigas las
+31:58
+cuantidades se miden sobre BD, que es el área efectiva. De hecho,
+32:05
+eso es cuando tenemos elementos a flexión, cuando son elementos sometidos
+32:09
+a flexión y fuerza axial, como esto, las guantías otra vez como una columna sobre
+32:15
+el área bruta. Okay,
+32:21
+eso es importante que lo tengamos presente. Entonces, este R es cuánto
+32:27
+acero de refuerzo yo tengo en un área. De hecho, ahorita lo vamos a ver. Yo
+32:31
+puedo decir, voy a agarrar como si yo lo pongo de manera uniforme. Yo agarro una
+32:36
+altura, no sé, cada 1 metro, cada 1 con 20 y el área sería entonces el espesor
+32:43
+por esa altura. Y como cada 1 con 20 en altura, yo
+32:47
+tendría lo mismo, sería, ¿qué área tengo en ese 1,20 dividido el espesor por 120?
+32:55
+Y eso es equivalente a sumar todas las barras en toda la altura del muro y
+32:59
+dividirlo por después por el espesor y toda la altura.
+33:04
+Esa es la cuantidad de refuerzo aquí horizontal. Ahorita les voy a mostrar,
+33:08
+¿okay? para que aterriciarnos un poco. Entonces, ese es el primer término y
+33:12
+esto indica entonces qué tanto acero tengo yo de refuerzo para resistir esa
+33:17
+cortante. Después, ¿qué viene el fy? El esfuerzo
+33:21
+que nosotros suponemos cuando estamos a nivel de resistencia.
+33:25
+Y eso lo multiplicamos por el área efectiva de cortando.
+33:32
+Así se calcula eh básicamente la resistencia de la C.
+33:38
+Y ya vamos a ponerle número pero falta algo. Es que en esta cuantía
+33:45
+yo voy a incluir lo que les decía ahorita, un factor de eficiencia.
+33:53
+De hecho, esta el área de acero a subs, ¿cuánto tengo
+33:58
+yo en una capa? Por ejemplo, en vigas decíamos, yo tengo
+34:02
+el estribo cerrado, dos ramas y las ramas internas. Todo eso contribuía
+34:06
+porque estaba en un mismo plano. Aquí también si si solo tengo una barra es
+34:12
+una barra. Si tengo las dos barra, los dos grafiles, es la sumatoria de esas
+34:16
+dos barras. Okay. dividido
+34:20
+básicamente la separación, lo que les decía, y el espesor que B para esto es
+34:26
+el ancho efectivo que nosotros vamos a utilizar
+34:30
+y multiplicado por ese coeficiente en ETA, una en ETA, una
+34:37
+letra griega, es básicamente qué tan eficiente es el refuerzo que yo dispongo
+34:42
+para resistir por tanto y básicamente que es esto que está acá.
+34:49
+Si estoy en la parte superior, ese coeficiente es 35%.
+34:57
+Pero si tengo una configuración como la de la parte interior, ese coeficiente es
+35:02
+el doble. Funciona mejor para cortante disponer
+35:09
+una sección en el muro justo para resistir esa fuerza. Ese es el mensaje
+35:14
+de esto que está acá. Ahora, no siempre necesito eso. Vamos a
+35:20
+ver ahorita en los cálculos que no siempre lo necesito. Si mi muro funciona
+35:24
+con esos grafiles que están ahí, no es necesario poner eso.
+35:29
+Como en vigas, si funciona con el estribo cerrado, a menos que yo necesite
+35:32
+poner otro gancho, porque es muy grande la viga, no es necesario poner más.
+35:38
+o en losas que mencionábamos. Si con el espesor es suficiente, no necesito poner
+35:44
+unos estribos o un refuerzo vertical. Pues me refiero a ganchos verticales en
+35:53
+la losa, ¿no? Aquí el refuerzo vertical aquí no
+35:57
+está entrando. Aquí para resistir cortante horizontal
+36:01
+es el refuerzo horizontal. di que pues que caso
+36:10
+en una losa, en el espesor de la losa, que la fuerza es perpendicular vertical,
+36:15
+si con el espesor de la losa lo que resiste el concreto es suficiente para
+36:19
+resistir cortante, yo no pongo más refuerzo, ganchos verticales en la losa
+36:23
+para resistir cortante tampoco. Si no los necesito, no los
+36:29
+pongo. De hecho, es este caso aquí. Si esto,
+36:36
+esto que está acá, perdón, es suficiente para entender
+36:41
+la resistencia a lo que se demanda cortante, pues yo no estoy obligado a
+36:44
+poner refuerzo a cortante. Pero si la cortante supera lo que resiste la
+36:49
+manostería, sí debo poner refuerzo cortante,
+36:56
+que de cualquier manera, insisto, nosotros vamos a poner al menos los
+37:00
+grafiles. Entonces si de una u otra manera yo
+37:06
+tengo, a pesar de que yo diga que no lo necesito, yo tengo algo ahí que me
+37:09
+resiste corante. La cuantía de los grafiles, recuerden
+37:14
+que decíamos son barras de al menos entre 4 y 5 mm, no pueden exceder el
+37:19
+diámetro, no puede exceder la mitad del tamaño de la junta y no puede ser menor
+37:23
+de 4 mm, lo que nos limita tener 4,5 y 5 mm de diámetro porque no solemos
+37:29
+utilizar eh un 1 cm de junta. Okay,
+37:39
+ese es, ojo, ese es el área trans, es el área transversal que tiene esa ese
+37:44
+grafito. Ahorita lo vamos a ver. Yo creo que tengo un ejemplo.
+37:49
+Diámetro. Diámetro. Diámetro. Pi por el diámetro al cuadrado sobre 4
+37:56
+es el área transversal, que es lo que nos interesa a nosotros.
+38:00
+Exactamente. Okay. Entonces, así se diseña un muro
+38:06
+acortante. Eso es lo que está ahí.
+38:13
+Ahora, no sé si ustedes recuerdan en concreto,
+38:17
+había que hacer una verificación siempre y es que por mucho acero que nosotros le
+38:21
+pusiéramos, uno no podía exceder un límite de su pene, que es cuánto,
+38:25
+¿alguien recuerda? El concreto no puede aportar más de pun
+38:39
+66√ de f prima c* b* d que si lo sumamos por acá, perdón, el acero lo puede
+38:45
+aportar más de punto 66√ b* d y si lo saamos con el punto 17 que aporta el
+38:50
+concreto, lo máximo que yo puedo sacar provecho es
+38:55
+punto 83 raíz de f prima c* B* D. ¿Cuál es la idea con esos límites?
+39:01
+Normalmente que yo no concentre mucha fuerza cortante en un solo elemento,
+39:06
+porque puede ser más propenso a fallar por fuerza cortante si un solo elemento
+39:11
+está atrayendo toda la fuerza. Eso es más o menos lo que tienen en mente esos
+39:15
+límites, porque puede generar un mecanismo de falla por aplastamiento en
+39:19
+los muros. Okay. Aquí también tenemos otro.
+39:24
+Aquí dice, "Mire, de cualquier manera, por mucho refuerzo que usted le ponga,
+39:29
+usted dice, "No, es que yo estoy votado con el refuerzo
+39:33
+o o mucho refuerzo que usted necesite. Nosotros no podemos tomar más ese B sub
+39:41
+N, es decir, la sumatoria de B sub MS B sub S no puede ser mayor que estos
+39:46
+valores que están acá y va a depender de la relación de aspecto.
+39:51
+Y por ejemplo, si la relación de aspecto es muy pequeña, menor de punto 25 o
+39:55
+igual a punto 25, no puedo tomar más de punto 50 el área efectiva para cortante
+40:01
+por raíz de f primaria. Es decir, usted se le dio por poner
+40:06
+barras número cinco cada 80 cm. Le va a decir, "Usted está votando la platica
+40:12
+porque yo no le voy a dejar sacarle todo el provecho a esas barras."
+40:19
+Eso es más o menos lo que dice acá. Entonces, nosotros también debemos
+40:22
+verificar eso, que por más acero que yo le ponga, no puedo sacarle todo el
+40:28
+provecho. ¿Se entiende?
+40:35
+Y así entonces el diseño acortante de un muro, repito, muy parecido con elementos
+40:41
+de concreto, un aporte de la mampostería, un aporte del acero.
+40:46
+Lo que aporte el acero va a depender, por supuesto, de la cantidad de acero. Y
+40:50
+aquí lo novedoso es que va a depender de cómo se configure ese acero. Si está
+40:55
+solo en los en las juntas, no es tan eficiente,
+40:59
+pero si está en elementos dispuesto para resistir cortante es más eficiente. el
+41:04
+doble deficiente que lo que está en la junta. Ahora, si yo tengo refuerzo en la
+41:08
+junta y puse ese otro refuerzo en esas vigas horizontales, ¿puedo utilizar
+41:12
+ambos? Sí, en teoría están ahí. Puedo sacarle provecho a los dos, pero no
+41:18
+puedo tomar más que estos valores que están acá.
+41:24
+¿Se entiende? ¿Todo bien? ¿Dudas, preguntas,
+41:32
+comentarios? acá en la audiencia, en la
+41:38
+superaudiencia que tenemos acá en el salón de clase
+41:43
+o los compañeros que están de manera virtual.
+41:54
+Todo está muy claro. Entonces voy a creérmelo que ahorita me decían
+41:59
+que este era el mejor curso. Bueno, como todo está muy claro,
+42:11
+oficialmente digo que hasta aquí es la temática de esto.
+42:16
+Ya pueden ir en paz. Nos vemos el otro semestre. Cualquier cosa.
+42:21
+Mentira, ya vamos a poner un poquito de aplicación pues de esto para que
+42:25
+aterricemos. Okay. Eh, como les dije por ahí, creo que estuvo programado las 6:15
+42:29
+o 6:20 dio llegarles un correo con el archivo de Excel que les presenté la vez
+42:34
+pasada, que pueden utilizarlo sin ningún problema. Otra vez, si no les funciona,
+42:40
+no me llaman, yo los llamo. Si no les da, no los conozco, no me conocce. sigan
+42:46
+su vida normal. Okay, entonces vamos a tratar de aterrizar esto.
+42:53
+Es ya lo hemos visto, pero por supuesto hay que ponerle números para que esto
+42:56
+también se vea de manera sensavo cómo es que uno puede aplicar.
+43:03
+Entonces, la la la volviendo al ejemplo de diseño,
+43:21
+que es el que yo estaba utilizando, yo al final les dije y les mostré todo esto
+43:26
+y esta y les decía, mire, estas son las solicitaciones para cada combina.
+43:31
+combinación de carga en ese muro. Y aquí los mostré para todos los
+43:36
+niveles. Es decir, yo ahí nivel a nivel, piso a piso, yo tengo lo que es BU, MU,
+43:44
+PU. Iniciero que ustedes también van por ahí
+43:50
+en el trabajo, ¿cierto? Perdón.
+43:54
+Llegando. Bueno, está bien. Amén. prometedores aquí, pero espero lleguen.
+44:01
+Okay, que eso es importante. Entonces, ya tengo solicitaciones y ahí
+44:07
+quedamos la última vez después de iniciar con la selección de la unidad,
+44:11
+de las morteros, de las mamposterías, determinar resistencia, cuáles muros
+44:16
+serán estructurales, cuáles no. después de iterar porque no me cumplía derivas
+44:22
+de utilizo, relleno todas las celdas, que bajo masa, que todas estas
+44:27
+estrategias y después de distribuir las fuerzas
+44:31
+globales de manera, digamos, ya particular en los elementos tipo muros,
+44:38
+distribuíamos un diagrama de cortante y a partir de eso sacábamos unas fuerzas
+44:42
+equivalentes y después sacábamos los momentos y la fuerza sísmicas la
+44:46
+dividamos por el R. Y salían estas combinaciones
+44:52
+en uno aquí en 30 segundos como diseñó el muro de mampostería y llevamos aquí 4
+44:57
+meses ya y ustedes apenas están llegando.
+45:04
+Entonces, por ejemplo, yo me voy a concentrar para efectos de aplicar esto.
+45:08
+Eso se hace como en todos los elementos, tramo a tramo en una viga. No es que yo
+45:12
+agarre el primer, no, yo analizo toda la viga y toda, si es una columna, toda la
+45:17
+altura. Recuerden, para efectos del trabajo es suficiente con que hagamos
+45:22
+esto en un solo elemento. Sería de la misma manera en los demás elementos.
+45:27
+¿Cuál es el elemento predilecto para hacer esto? ¿Por qué el más largo?
+45:35
+porque es el que más fuerza sísmica va a traer. Seguramente mayor carga, fuerza
+45:41
+cortante y mayor momento. Y para que se diviertan un poquito ahí también.
+45:47
+Entonces yo voy a decir en la base voy a analizar esa sección.
+45:52
+Entonces tengo para cada combinación de carga fuerza axial, cortante y momento.
+45:59
+MU, vuok. Entonces, ¿qué hace uno? Nosotros y yo
+46:07
+les decía al inicio, cuando yo saqué todas estas áreas dije, voy a suponer
+46:11
+que tengo lo mínimo. Y lo mínimo, cuando yo llegué a la
+46:16
+solución que me cumplía derivas era una barra de media, en mi ejemplo en este
+46:21
+muro, una barra de media pulgada cada en promedio cada 1 con 20
+46:28
+en promedio. Y recuerden, yo tuve que rellenar por allá porque en la primera
+46:33
+suposición eso no me funcionó y me cambió la masa y mejor dicho, esta fue
+46:39
+la solución para cumplir derivas. Entonces cuando yo llego aquí, yo digo,
+46:44
+bueno, voy a tratar de hacer una modulación, que es esto que se presenta
+46:48
+acá en la parte inferior. Si ven ahí hay como dos secciones transversales. Uno
+46:53
+dice, ¿por qué dos? Porque eso se llama la modulación. Yo tengo que verificar
+46:58
+que lo que yo ponga abajo y después lo que ponga arriba, pues también tenga
+47:02
+continuidad. Entonces, lo que está aquí podría ser la
+47:06
+primera hilera. ¿Okay? Y lo que está acá en la parte superior podría ser la
+47:11
+segunda. Es para que veamos que la continuidad en el acero de refuerzo se
+47:14
+da. Y no sé quién preguntaba, creo que era Hana la vez pasada que uno decía,
+47:20
+"Bueno, ¿y si yo tengo un muro, por ejemplo, este muro es de 6,53 m?"
+47:25
+Y uno dice, "Bueno, pero es que 6,53. Seguramente en las unidades no me van a
+47:29
+dar tantas unidades exactas." Nosotros cuando tenemos eso, tenemos que
+47:34
+especificar lo que se llama normalmente piezas de ajuste o piezas de complete.
+47:39
+También se le dice por ahí de manera coloquial. Si ustedes ven por aquí
+47:47
+esta que está acá, si ven aquí
+47:53
+y ahí básicamente es de acorte una pieza a la que necesite para que usted pueda
+47:59
+completar esa longitud de muro. Eso se llama modulación
+48:06
+de los muros. Y esto que estoy acá estoy encerrando se llaman piezas de ajuste o
+48:10
+piezas de complete. Okay,
+48:17
+es más claro. Tuve que preguntar la vez pasadas.
+48:24
+Entonces, esto en promedio, por ejemplo, y ya vamos a utilizar ese
+48:29
+diagrama interacción. Miren, miren el que el archivo que yo
+48:33
+les envié, que es un muro que tiene 6,53 m.
+48:41
+Esto básicamente fue lo que yo les envié.
+48:44
+De hecho, está con los datos de ese muro. Okay. Y aquí inicialmente yo
+48:49
+tengo, vea, 12, número cu eh eh
+48:57
+qué es lo que tengo allá. y por supuesto con la respectiva
+49:01
+resistencia, porque dependiendo de eso también va a a influenciar el diagrama
+49:05
+interoxía. Entonces, más o menos en promedio de acá acá con esto, esto no me
+49:11
+da 1:20. De hecho, si uno dice, "No, es que yo
+49:14
+quiero poner, vea, no siete, sino seis, eso me da 1,28 y es mayor de lo que yo
+49:21
+supuse. De hecho, la modulación de estas unidades me da para que más o menos eso
+49:28
+esté ubicado, o sea, cuando pongo esto de acá, esta distancia, más o menos es
+49:33
+más o menos 108, 107 en esta modulación que yo tengo. ¿Por
+49:40
+qué? Porque el muro no es múltiplo de 1,20 y por ende pues no me va a dar
+49:45
+exactamente si para hacerlo simétrico cada 1 con 20, pero no puedo ponerlo más
+49:51
+de 1,20 porque ese es el valor máximo. Alguien podrá decir, "Es que usted ahora
+49:56
+lo puso más cerquita, entonces tiene más acero." Usted puede cambiar esa área
+50:00
+efectiva para rigidez. Sí, eventualmente eso puede cambiar. Yo les mostré acá
+50:05
+cuando uno incluye al acero y no incluye el acero, por ejemplo, un ejemplo
+50:08
+sencillo que el área eso podría cambiar un poco, 5 6%.
+50:15
+Entonces, no es que no se pueda. Si yo quiero pegarme de un santo, voy y pongo
+50:19
+el refuerzo en todos los muros y me devuelvo y vuelvo a recalcular eso otra
+50:23
+vez. Pero si nos funciona con lo mínimo, uno
+50:28
+dice, pues con otro que le ponga adicional también va a funcionar.
+50:33
+Okay. Entonces, esta es mi modulación, lo que yo tengo acá, esto que les estoy
+50:39
+presentando y esto es una hilera, la inferior, esta es la que le sigue y así
+50:42
+sucesivamente. Entonces, ¿qué hago yo?
+50:46
+Voy y pongo las solicitaciones de las diferentes combinaciones,
+50:52
+genero mi diagrama de interacción, que recuerden pues lo que yo les pasé
+50:56
+simplemente para que ustedes con esta configuración simplemente
+51:02
+permitan lo que está ahí. Por supuesto, activen las eh digamos las macros porque
+51:08
+no funciona. Como les dije, no me interesa meterme en sus equipos, no no.
+51:12
+Simplemente el que no active eso, pues no le funciona la macro. Así de
+51:15
+sencillo, pero puedo utilizar otro. Entonces, miren acá y recuerden que yo
+51:20
+les dije este diagrama, ¿cómo se hizo? Calculó este que está aquí como en la
+51:24
+línea eh punteada de color naranja y multiplicó todo esto por punto 6. Este
+51:32
+diagrama no calculó cuánto es el 25% de la carga balanceada y empezó a varias.
+51:37
+No conclusión,
+51:41
+¿esto cumple o no cumple? Miren que estas estas que están acá
+51:48
+básicamente son estas combinaciones de carga.
+51:54
+¿Cumple o no cumple? No cumple.
+52:04
+¿Qué puedo hacer entonces para Estoy diseñando por ahora flexión y fuerza
+52:08
+axiat? Ya tengo todas las celdas rellenas, ¿qué
+52:15
+puedo hacer? ¿Cómo aumento yo la capacidad de flexión
+52:25
+de un elemento? Ponga más cero,
+52:32
+bien sea separación o diámetro.
+52:41
+Eso es una solución. Ah, güey. Es, ¿qué queremos poner aquí? Bueno, voy
+52:46
+a poner no siete número cuatro, sino quizás vamos a pasar eso a número cinco.
+52:55
+A ver qué tal. Pues eso aumenta las cuantías. Por supuesto, tengo más acero.
+53:00
+Vuelve y juegue. Recuerden, cada vez que hagamos un cálculo aquí
+53:04
+hay que decirle, programa, vuelva a generar el equilibrio. Porque yo si yo
+53:08
+cambio las posiciones y la cantidad, eso me genera fuerzas resultantes diferentes
+53:13
+y por ende también un equilibrio nuevo que mantener.
+53:18
+Por ejemplo, miren, pasando aquí a siete, ya no número cuatro, sino número
+53:22
+cinco, no me funciona. ¿Qué hay que hacer?
+53:30
+Huegue hasta el punto donde usted diga, "No, es
+53:33
+que yo tengo todas las celdas rellenas y todo el acero ahí." Ya. Si no le da con
+53:38
+eso, compañero, compañera, bendición con la izquierda. Devuélvase que su diseño
+53:44
+no le cumple. Okay. Y eso también no suele y en
+53:54
+concreto también. Ah, es que el momento me dio tanto, me dio, no sé, 600 kN
+53:59
+metro y lo máximo que yo le puedo poner a esto son 500
+54:03
+porque excedo la cuantidad máxima de la viga.
+54:07
+¿Qué nos toca hacer? Redimensionar. Esa es la ingeniería estructural.
+54:15
+Entonces yo empiezo a jugar. Yo voy a ver al final aquí para ser consistente
+54:20
+y que aunque fue lo que puse, no me dio. Ah, aquí está el mismo diagrama, no
+54:24
+cumple. 11 número 5.
+54:32
+Al final pongo 11 número 5. Entonces, más o menos ahí está número 5
+54:39
+a 64 cm. vuelve y juegue otra vez. Hay que hacer,
+54:46
+como les decía, cada vez que yo hago, hay que generar el equilibrio.
+54:51
+Ya está, cumple. No me toca volverme a cambiar todo el diseño.
+54:59
+A ustedes les puede pasar. Yo espero que no.
+55:05
+Okay, ya tengo mi diagrama de interacción. Ya
+55:10
+diseñé flexión y fuerza. La modulación seguramente tengo que
+55:17
+verificarlo. Ahora ustedes quieren decir, "No, es que
+55:21
+yo quiero poner exactamente porque yo dijo que la modulación no me cumple, yo
+55:26
+quiero que usted la verifique, usted puede hacer esto." Está superojita,
+55:31
+aunque sencilla, tiene sus capacidades. Si ustedes están de muy ociosos y
+55:36
+quieren meter las posiciones de manera manual, se puede hacer. Les recomiendo
+55:41
+que creen una copia. ¿Dónde se puede hacer esto? Ustedes dicen aquí, "Mire,
+55:46
+yo no quiero que sea uniforme, sino que sea manual."
+55:50
+Y cuando manual y aquí le ponen el número de barras que quieren, entonces
+55:54
+ustedes van acá a la derecha y aquí empiezan a poner, "Ah, bueno, la primera
+56:00
+está a esta distancia, la segunda está justo a esta distancia y meten el valor
+56:04
+aquí manualmente." ¿Okay? Y la tercera. y así hasta que
+56:11
+quieran acá y eso les da a ustedes entonces para
+56:15
+crear esta clase está tan buena. Miren, tenemos nuevos acompañantes
+56:20
+y así pueden ustedes en esta hojita decirle, yo quiero evaluar justo el muro
+56:26
+con la modulación que yo voy a disponer realmente.
+56:31
+Pero si hacen esto, les recomiendo, insisto, guardar o trabajar porque ya
+56:36
+tiene sus limitaciones, por supuesto, y no se devuelve cada vez que uno le ponga
+56:40
+por allá ingresar anualmente. Okay. Entonces, si por alguna razón
+56:47
+usted dic, "No es que yo quiero poner las barras de los extremos un poquito
+56:50
+más pegadas y las del centro más separad porque eso me da mayor brazo con
+56:55
+respecto al centroide que yo estoy analizando." Eso se puede hacer acá.
+57:00
+Ah, es que yo quiero que no, mire, yo quiero, por ejemplo, si ustedes voy a
+57:05
+ponerlo aquí esta misma cantidad, pero yo quiero que
+57:11
+estas que están acá, pues esto simplemente no es que no está que yo
+57:14
+quiero que la en el en el extremo no sean barras número cinco, sino barras
+57:18
+número seis. Bien. y la cambia acá también de puro
+57:23
+ocioso o ociosa. Pues otra vez, cada vez que
+57:28
+usted modifica algo acá ya esa hojita, hay que crear otra copia porque no no no
+57:35
+se devuelve. Entonces aquí, por ejemplo, ahí en esta
+57:39
+configuración se me dio por ponerle barras número seis en los extremos y en
+57:43
+el medio más bien número C. ¿Por qué? Porque Romis la quería así. Eso porque
+57:49
+sí. ¿Sabes que yo hago un cambio? Entonces hay que
+57:54
+darle acá.
+58:01
+Okay. Entonces ahí tienen para jugar con eso
+58:05
+pueden utilizarlo cuántos veces quieran. Esta es una
+58:11
+versión, digamos, un poquito académica. Yo creo que en la oficina alguna vez
+58:18
+mejoramos esto, pero esta no es para ustedes. Ah, miren,
+58:24
+aquí ya se hace todo el diagrama completo
+58:28
+y también verifica el cortante, que es lo que vamos a hacer usted acá, mano.
+58:34
+De hecho, esta tiene para meter chorro000 más combinaciones,
+58:39
+para meter hasta 23 combinaciones. Entonces, uno la puede meter aquí.
+58:44
+el bas, pero básicamente esta hoja lo que tiene es que duplicó, copió lo que
+58:51
+hice en una dirección, lo volví a hacer de derecha a izquierda.
+58:57
+Okay, esta ya es un poquito más sofisticada y esta hasta calcula el F
+59:02
+prima M aquí de una vez, ¿de acuerdo? Con el lo que uno le ponga y demás y los
+59:07
+morteros y lo agarra. Ya esta, como les decía,
+59:10
+está un poquito más atractiva. No es para ustedes. El aguinaldo no llega
+59:15
+hasta allá. Ya ya tuvieron su aguinaldo o su traído como dicen ustedes acá en
+59:22
+esta región. Listo.
+59:27
+Diseñamos a flexión y fuerza acción. ¿Cuál es la idea? que por supuesto
+59:31
+ustedes también dice general constructivo. Entonces la idea es que
+59:34
+ustedes me pongan una planta con la modulación y en altura dónde iría ese
+59:39
+acero de refuerzo. Ese es el detalle constructivo que se dice en el trabajo
+59:43
+que genere. Okay.
+59:51
+Entonces, volviendo a lo que tenía por aquí, ya
+59:58
+que es esto, pues finalmente, entonces yo digo, mira, este muro, esa es la
+1:00:01
+modulación que está ahí, que de hecho, si ven hasta aquí al final de puro
+1:00:06
+ocioso, así manualmente le puse más bien unas barras concentradas para generar un
+1:00:11
+mayor brazo, pude haberle dejado eh digamos de una manera más discreta, pero
+1:00:18
+aquí lo que hice fue manualmente allá y miren que metí, por ejemplo, estas
+1:00:21
+barras más cerca y las otras más alejadas.
+1:00:28
+Entonces aquí, repito, yo puedo poner lo que yo crea exactamente de acuerdo con
+1:00:33
+mi modulación. Okay,
+1:00:38
+listo, ya diseñé flexión y fuerza a cortante, que es lo otro que nos falta.
+1:00:47
+Dudas, preguntas, comentarios hasta acá. mejorados
+1:01:03
+cuando es que es toda derecha o
+1:01:10
+No, realmente a mí lo que me interesa, recuerden, es para efectos de calcular
+1:01:15
+fuerzas axiales es que tanta área neta tenga.
+1:01:20
+Yo creo que puede ser más práctico, digo yo, que todo ese el
+1:01:25
+saparet sea continuo, pero realmente decir es mejor o no es
+1:01:30
+mejor, todas tienen sus características particulares y con base en esas
+1:01:34
+características es que yo voy a hacer los calgos.
+1:01:38
+Sí, los dos pedazos
+1:01:43
+extremos ahí no se pone barra. Entonces,
+1:01:51
+recha. Sí, claro. Así es.
+1:01:55
+esas unidades todas las unidades que ustedes tengan
+1:02:01
+pueden servir o no para las características que ustedes necesitan.
+1:02:06
+Entonces decir esta es buena o esta es mala. Hay algunas que tienen mejores
+1:02:09
+prestaciones, otras no tantas. Entonces decir es bueno,
+1:02:18
+tendríamos que ver la ficha técnica para decir tiene mejores prestaciones o no.
+1:02:23
+Okay. Y y va a depender también incluso de dónde se produce, si son arcillas de
+1:02:28
+los Santanderes o por acá, digamos, de Antioquia, en Amagá. Eso también, esa
+1:02:32
+parte química, como hablaba en su momento, puede influenciar finalmente el
+1:02:37
+producto que sale e incluso el proceso de fabricación.
+1:02:41
+Entonces decir, "Esta es buena, esta es mala, esta sirve para este escenario,
+1:02:46
+esta sirve para este otro escenario." Es, creo que mejor la respuesta más
+1:02:51
+diplomática que te doy. Esta es más buena o esta es peor. No, todas sirven
+1:02:58
+para los escenarios que nosotros necesitemos utilizar.
+1:03:01
+Okay. Cortante.
+1:03:06
+Entonces, yo lo que tengo aquí son las solicitaciones otra vez en esa sección
+1:03:11
+crítica. La parte superior son mis solicitaciones
+1:03:15
+y aquí lo que tengo es básicamente las fórmulas para calcular esto.
+1:03:21
+¿Qué recomiendo hacer yo normalmente? Verificar que la cortante máxima que se
+1:03:27
+demanda no exceda lo máximo que yo puedo sacar provecho.
+1:03:34
+Porque si yo tengo que BU es mayor que fi por B submo,
+1:03:39
+eso usted puede ponerle mucho acero, pero el reglamento le va a decir, "Me
+1:03:43
+importa, no le puede sacar provecho." Entonces yo normalmente cuando voy a
+1:03:48
+diseñar cortante, yo recomiendo hacer primero esa verificación para decir,
+1:03:52
+bueno, sí puedo resistir normativamente la fuerza que se demanda. Eso es lo que
+1:03:58
+yo recomiendo hacer, que de hecho es lo que está aquí. Entonces, por ejemplo,
+1:04:02
+tomo d igual a pun8, la longitud del muro, para calcular estos que estaban
+1:04:08
+acá, esta relación espectra. Aquí hay algún error. Esto debería ser
+1:04:14
+todo el área porque a pesar de que tenga esfuerzo, perdón, refuerzo concentrado,
+1:04:21
+eso se refiere más cuando yo tengo celdas rellenas en los extremos y no en
+1:04:25
+el centro. De hecho, aquí hay algún errorcito particular.
+1:04:31
+Yo veo yo es que tengo otra un poquito
+1:04:40
+eh ya sé o no.
+1:05:13
+Veo, yo veo. Espero que se Aquí sí lo corregí.
+1:05:24
+que la grabación van a ver otro logo, pero es lo mismo.
+1:05:29
+Entonces, ¿qué hice aquí? Sacar, como tengo todas las celdas rellenas, el área
+1:05:35
+efectiva para cortante es básicamente tiende el área brutal.
+1:05:41
+Entonces, aquí el área efectiva para cortante, miren, es 722,538
+1:05:46
+mm². El D, el 80% de la longitud del muro de
+1:05:52
+653 me da 5,52. Entonces, yo, ¿qué voy a decir? Mire, la
+1:06:00
+relación y calculo acá las relaciones. A propósito, esto se hace para cuando
+1:06:05
+tenga momento en este análisis simplificado, es para lo que me genere
+1:06:08
+la carga axial. Entonces, aquí, ¿qué dice? MU 2467
+1:06:16
+sobre el D, básicamente esto que está acá y sobre el valor de
+1:06:22
+cortante sobre esto. Eso fue lo que calculé aquí a nivel
+1:06:29
+general. Okay. Entonces, calculo eso, me da dos, estoy
+1:06:34
+por encima de esto. Es decir, la resistencia máxima a la mampostería que
+1:06:38
+yo le puedo sacar provecho es punto 33 por esta área por raíz de f prima m.
+1:06:47
+Eso es lo máximo nominal a lo que yo puedo aspirar. Y por supuesto lo
+1:06:52
+multiplico por el fi, es lo que está aquí, que en el plano es
+1:06:57
+punto 6, fuera del plano es punto 75. Ahorita que dijo algo por ahí. Okay.
+1:07:05
+Entonces, en teoría, la resistencia de diseño máximo a lo que yo puedo aspirar
+1:07:11
+para este muro son 506 kN. Eso no quiere decir que eso es lo que
+1:07:16
+resiste, eso es lo máximo a lo cual yo puedo aspirar. ¿Ustedes
+1:07:22
+qué creen? Si es procedente o si es prudente diseñar este muro si me
+1:07:27
+cumpliría. ¿Por qué?
+1:07:37
+Así es. O sea, que si si me toca pegarme todos
+1:07:41
+los antos con refuerzo, yo podría llegar hasta este valor.
+1:07:47
+Es decir, como esto que está aquí o como esto es mayor que esto, más de la mitad,
+1:07:53
+por decirlo cerca dos veces, uno dice, bueno, sí vale la pena diseñar ese muro.
+1:07:59
+Y este valor hubiese sido este 506 menor que estos 226,
+1:08:04
+recoja y vámonos. Porque por mucho acero que usted le ponga, el reglamento le
+1:08:08
+dice, "No, compañero, no compañera, eso no me da."
+1:08:12
+Ahí no es diseñado el muro cortante, simplemente verifiqué que a nivel
+1:08:17
+normativo sí pueda diseñarlo. Okay,
+1:08:24
+se entiende ese paso. Listo. Entonces, simplemente apliquemos
+1:08:30
+esto. Ahora, ¿cuánto me resiste la mampostería? Estoy en esta ecuación,
+1:08:33
+dijimos, porque mi relación de aspecto es mayor de uno, medio alrededor de dos.
+1:08:39
+Entonces voy a calcular lo que resiste la mampostería
+1:08:44
+con esta ecuación que está acá en la parte inferior de la tabla.
+1:08:49
+¿Okay? Y recuerden que aquí voy a utilizar utilizando la carga asociada a
+1:08:54
+esto. Cuando yo hago ese valor aquí punto 20
+1:08:59
+por estos 722,000 por raíz de 12,5 creo más el 25% aquí lo
+1:09:05
+que me da menor es en esta combinación cuarto es la que menor me da. Entonces
+1:09:10
+yo hago eso y me da que lo que resiste solo la mampostería
+1:09:15
+son 653 kN. Y eso lo multiplico por el fi si
+1:09:23
+quisiera ver. Ah, esta es la resistencia que me ofrece el diseño. Solo la pose
+1:09:27
+multiplico esto por punto 6 y me da que es 392.
+1:09:35
+¿Qué conclusión podemos sacar hasta ahora?
+1:09:40
+Solo la mampostería resiste esa solicitación. Es decir, yo no estoy
+1:09:45
+obligado a poner a de refuerzo para cortar
+1:09:52
+el de temperatura, mejor dicho. Aquí con el de temperatura funciono porque eso me
+1:09:56
+da un poquito más, pero ya es suficiente con esto.
+1:10:04
+Okay, yo podría decir, "Listo, ya puedo hacer
+1:10:09
+eso." Pero entonces vamos a ver en el caso de
+1:10:13
+que yo utilizara el acero, en teoría, o sea, fi por bostería
+1:10:18
+es mayor que la solicitación última. Bien, la mampostería resiste, no
+1:10:24
+necesito, en este caso no es obligatorio poner esas vigas de cortante.
+1:10:31
+Esa es la gran conclusión y ni sería necesario tener en cuenta lo que aporta
+1:10:36
+el refuerzo de temperatura. Pero insisto, vamos a hacerlo para que veamos
+1:10:40
+el calo. Okay,
+1:10:44
+a vos vienes acá. Dudas, preguntas, comentarios.
+1:10:53
+Entonces voy a decir, "Ah, bueno, ¿qué tal si yo utilizo el refuerzo en la
+1:10:57
+junta?" De hecho, la cuantía de refuerzo total
+1:11:02
+es sign el refuerzo que tengo en la junta más el refuerzo en esa viga de
+1:11:07
+cortante. Esa sería la cantidad total que yo pondría disponer.
+1:11:14
+Normalmente nosotros vamos a poner aquí, como es postería reforzada, vamos a
+1:11:18
+poner a lo sumo cada tres hileras y no más de 60 cm.
+1:11:22
+Entonces, voy a tomar una separación de 60 cm para el refuerzo de la junta.
+1:11:28
+Y voy a poner aquí dos barras, creo que es de 4,5 si mal no recuerdo, pero esto
+1:11:34
+es el área transversal que me da una barra de esas bien pequeñitas, el área
+1:11:40
+transversal y tengo dos, aparece ese dos que está ahí, porque en cada plano, cada
+1:11:44
+60 cm, tengo una en cada junta, una en cada pared,
+1:11:50
+dos en la junta, perdón, una en cada pared, para ser más preciso en lo que se
+1:11:55
+menciona. Entonces, esta que está acá es el área
+1:11:59
+transversal de dos grafiles y abajo va la separación que van cada 60
+1:12:06
+cm dividido el espesor que yo utilizo aquí
+1:12:11
+para cortar, que es como el ancho donde yo voy a utilizar
+1:12:18
+y eso lo multiplico por el coeficiente de eficiencia. Aquí esto es pun 30, sino
+1:12:23
+pun 35. otro errorcito que apareció ahí, pero soy consistente aquí con eso a
+1:12:30
+pesar de que hay un error. Okay. Y eso me da entonces que la cuantía es punto
+1:12:35
+triple 011. Esa es la cuantía de refuerzo que se
+1:12:41
+asocia a esto que está acá, al refuerzo solo de la junta.
+1:12:48
+¿Qué hago? Pues utilizo esta ecuación que está acá.
+1:12:52
+Ya tengo esta cuantía el fy del grafil. El fy el 420 el 485. Si fuera de una
+1:13:01
+malla, yo tendría que ver, pero 420 por el área que ya lo sabemos acá efectiva
+1:13:06
+para cortante. Miren cuánto me da esa cuentecita.
+1:13:14
+El graf solo o los grafiles solo cada 60 cm me aportan de manera nominal
+1:13:23
+34 km. Muy poquito, pero insisto, en este caso yo no estoy
+1:13:30
+obligado a poner más a cer. Okay. Y cómo lo calcularía con las
+1:13:37
+barras también. Ah, es que voy a poner una barra número cuatro cada uno con
+1:13:41
+dos. calcule haga el mismo procedimiento. Una
+1:13:45
+por número 4 que tiene 129 mm dividido el espaciamiento de la número cuatro
+1:13:51
+tenía, por ejemplo, 100 y por el espesor y ahí va a tener entonces ahy por el
+1:13:55
+factor de punto 70 y va a obtener cuánto es esa cuantía de acero de refuerzo
+1:14:01
+asociada a eso. Puedo sumar esta que calculé aquí con la de las barras. Sí,
+1:14:05
+porque la acero está, pero tengo que ser consistente con la separación que tiene
+1:14:10
+cada cero y eso me daría otro valor y se lo sigo sumando.
+1:14:18
+Okay. Entonces, al final del cuento, la
+1:14:22
+resistencia nominal, miren, de esto es 687.
+1:14:28
+Pero ya habíamos visto que con solo la mampostería
+1:14:31
+con Okay.
+1:14:39
+Y ese es el diseño acortante de humor de aquí hay otra cosa. Sí, pero eso no
+1:14:46
+digamos que eso cuando nos damos por ahí en un curso de posgrado hablamos de otro
+1:14:50
+tipo de cosas, articulaciones plásticas y elementos de borde, eso digamos. De
+1:14:56
+hecho están las diapositivas, incluso les digo, no estaba como pensado
+1:15:00
+del todo por el curso para no ponerlos a a divertirse tanto. Okay.
+1:15:10
+Dudas, preguntas, comentarios. ¿Se entiende cómo hacer esto?
+1:15:17
+hasta el día que había cas para efectos del trabajo y del examen y
+1:15:25
+de todo. Hasta aquí esto. O sea, de hecho, si no vimos algo,
+1:15:33
+no es ni justo ni sensato preguntarles a ustedes por eso.
+1:15:40
+Okay. Dudas, preguntas, comentarios.
+1:15:46
+que examen es en gran parte lo del trabajo.
+1:15:57
+Eh, vamos a hablar de pronto un poquito de tasas de interés en el examen,
+1:16:05
+¿no crees? No, mentira. No, algo más. No, aquí no
+1:16:10
+vamos a hablar ni de economía ni de ciencias sociales en el examen, no te
+1:16:13
+preocupes. Ojo,
+1:16:17
+de hecho, para hacer el trabajo ustedes han tenido
+1:16:22
+que aplicar los conceptos desde selección de unidad
+1:16:26
+hasta cálculo de resistencia a la mampostería, hasta cálculo de espesores
+1:16:32
+equivalentes. No, no, no. Digamos que lo del primer
+1:16:40
+examen no para que no se complique, aunque ustedes lo deberían saber, eso es
+1:16:44
+tan sencillo. Ojalá salga. Miren, no, de hecho hay que
+1:16:50
+hacer cálculos. traigan calculadora, pero si ustedes saben calcular una
+1:16:55
+fuerza, aquí mostramos horizontal equivalente y con números y todo. Ahí le
+1:17:00
+estoy hablando el examen. Y ustedes saben interpretar diagramas de
+1:17:06
+interacción, no es para decirles, "Ah, ya hagan un
+1:17:10
+diagrama de interacción acá y o verifíquenme la fórmula." No, no se
+1:17:14
+trata de eso, que puede ser interesante, pero cálculos como estos, ah, mire,
+1:17:23
+usted tiene este muro, diseñe el muro acortante o tiene este diagrama de
+1:17:27
+interacción, dígame si cumple, si no cumple,
+1:17:31
+eso lo tienen que hacer en el trabajo y son cosas que se pueden hacer acá.
+1:17:37
+¿Qué necesitan? calculador,
+1:17:43
+igual que la vez pasada, no se va a permitir inteligencia artificial ni nada
+1:17:46
+por el estilo. Ya por ahí normalmente sí. Y les iba a decir que
+1:17:54
+muchas veces en muchas veces varias veces en el en digamos en otros cursos
+1:17:59
+incluyostería, una vez ponía por ahí para que los datos dependieran del
+1:18:03
+número de la cédula. A veces uno puede ser
+1:18:09
+ahí como para cuánto te dio, cuánto me dio Andrés bien pueda que está
+1:18:12
+levantando la mano por acá. Eh, qué pena si no yo que era pues que
+1:18:19
+el examen es como el primero. Me preguntab si también es con notas
+1:18:22
+abiertas o solo calculadora. Ah, ustedes pueden utilizar sus notas en el examen.
+1:18:27
+Pueden utilizar sus notas, no hay problema. No me interesa que se aprendan
+1:18:31
+fórmula. eventualmente si necesitan fórmulas
+1:18:35
+pueda que yo ya miraré si si les dé algunas fórmulas como para que no
+1:18:40
+divaguen tanto que sí me dado cuenta cuando dice ah busque la fórmula y uno
+1:18:44
+nos ve por allá preguntando. Pero respuesta para Andrés y para todos
+1:18:50
+pueden sacar sus notos. No se permite Excel, no se permite uso de inteligencia
+1:18:55
+artificial. Cálculos hay que hacer con calculadoras. Son cálculos bastante
+1:18:59
+sencillos. Okay,
+1:19:04
+repito, si entienden, han estado en eso del trabajo
+1:19:09
+y en el curso, pues si entienden, por supuesto,
+1:19:12
+eso y aspiro y espero como el primer examen regalar cinco a todo mundo y que
+1:19:18
+no sean tan rebeldes para eso de recibir notas regaladas.
+1:19:24
+Quiero un cinco, no, yo quiero un dos con dos.
+1:19:28
+Ha pasado, ¿no crean ustedes? dudas, preguntas, comentarios.
+1:19:36
+Recuerden el examen de manera presencial, a excepción no les he
+1:19:40
+contestado por ahí un par de estudiantes que me escribieron.
+1:19:44
+Eh, quien no me escribió, entonces entiendo que va a venir acá a hacer el
+1:19:48
+examen. Okay, yo les escribiré esas personas están seguramente por ahí de
+1:19:52
+manera virtual para mirar bien y buscar una solución.
+1:19:59
+dudas, preguntas, comentarios. Recuerden, el examen es dentro de 8
+1:20:03
+días. próximo jueves 10 de diciembre el
+1:20:07
+trabajo. Si ven otro aguinaldo por ahí, lo dejé para el domingo 13 de diciembre
+1:20:13
+a las 8 de la mañana para yo, imagínese un domingo yo ya empezar a calcular
+1:20:21
+porque a ustedes les gusta trasnochar. Entonces uno le dice el el sábado a las
+1:20:25
+6 de la tarde. No, no, no. Pero uno dice, "Sábado 6 de la tarde, domingo 6
+1:20:30
+de la mañana, domingo 12 del día, entregan al las 11:59, a las 6:59."
+1:20:36
+Ojo, quien eh Ya voy, Andrés creo que está por acá, quien entregue después, si
+1:20:42
+recibo un correo después de esa hora, cero.
+1:20:47
+Y lean bien, por favor, las instrucciones que están en el documento
+1:20:50
+de cómo entregar. Hay que comprimir toda la información, hay que enviar con un
+1:20:54
+asunto particular y hay que poner en copia a los demás compañeros del grupo.
+1:20:58
+Quien no lo haga como está ahí, penalizaciones van.
+1:21:05
+Okay. Yo no quiero 50,000 archivos porque yo sé que uno por allá a las 7:59
+1:21:10
+am, entonces asunte, asunte, asunte, no la información como se las pedí. Okay.
+1:21:17
+Andrés bien pueda o no sé si Sí. Profe, buenas. quisiera para hacerle una
+1:21:24
+pregunta respecto al trabajo. Sí, señor. Cuénteme.
+1:21:28
+Sino que me revisando nuevamente el trabajo noté que
+1:21:33
+eh usted nos había dado dos espesores de losa, uno el que nos envió mediante
+1:21:38
+correo y otro en el que daban las recomendaciones. ¿Me podía aclarar,
+1:21:41
+profe, cuál es la diferencia entre estos dos?
+1:21:44
+Eventualmente serán 25 mm y la respuesta es con el que quiera
+1:21:50
+trabajar, no hay problema.
+1:21:56
+Ah, vale, profe. Y otra duda, lo que pasa es que para los
+1:22:01
+muros, pues en las zonas donde se intersectan los muros,
+1:22:06
+no sabía si esa longitud tomarla para, digamos, para el muro en X o para el
+1:22:10
+muro en Y. Entonces, yo lo que lo que hice era como tomar un punto medio. Así
+1:22:14
+está bien. Eh, yo te recomiendo que tomes un muro.
+1:22:21
+¿Quién lo que pregunta por acá? Vamos a ver
+1:22:25
+si puedo hacerlo entender con esto. ¿Qué pregunta Andrés? Y lo que le
+1:22:31
+entiendo es, mira, esto es intersecciones. Yo agarré el muro en Y,
+1:22:35
+que llega hasta la mitad, ¿sí? Y el muro en X completo.
+1:22:42
+Sí, pues no, eso no es válido porque
+1:22:45
+eventualmente este muro en y pues llega hasta no es que llega hasta la mitad del
+1:22:50
+OTE, llega de pronto hasta la interfaz, hasta la línea que define el otro muro.
+1:22:56
+Yo defino cuál muro es el que va hasta el fondo, por decirlo en esta esquina,
+1:23:01
+en este M4, M13 y M24. Yo decidí, por ejemplo, que el M24
+1:23:06
+no termina justo en el borde de la estructura, sino que termina en el
+1:23:12
+espesor o digamos [ __ ] del espesor del otro muro. Y yo los calculo así, o
+1:23:17
+sea, este M24 para mí tiene 655 seguramente o o lo que tenga.
+1:23:24
+Profe, el criterio es como que el que esté más largo.
+1:23:28
+El criterio es el que el diseñador estructural crea pertinente.
+1:23:35
+Ah, vale, vale, muchas gracias. Listo. Okay.
+1:23:40
+¿Alguien más? ¿Dudas, preguntas, comentarios?
+1:23:46
+Profe, Juan Carlos. Bien, pueda
+1:23:51
+nada. Era una dudita aquí. O sea, la final,
+1:23:54
+continuando con lo que hablaba el compañero, a la final en la la unión de
+1:23:57
+Murus tendrá que poner una junta de dilatación, ¿cierto?
+1:24:01
+Eventualmente sí, eventualmente no. Normalmente, digamos, en la práctica, en
+1:24:06
+las juntas, en las intersecciones de los muros, se suele trabar,
+1:24:11
+pero eso para efectos de resistencia antecargas laterales no considera o no
+1:24:17
+genera una unión efectiva, que era lo que hablábamos que había que
+1:24:21
+poner entonces esas vigas de adherencia cada uno con 20 m o poner como una
+1:24:25
+especie de un refuerzo de una correa como una Z. No sé si recuerdan. Si yo no
+1:24:31
+pongo eso para efectos prácticos de análisis y diseño, no puedo considerar
+1:24:36
+lo que está en la dirección perpendicular. Lo que se suele hacer en
+1:24:39
+la práctica es muy común por integridad estructural eh, digamos como unir eso
+1:24:47
+ahí, pero repito bajo el concepto de que no necesariamente se genera una unión
+1:24:51
+efectiva, ¿okay? O también se podría poner una
+1:24:56
+junta, que esa sí es la solución, digamos, más eh, por decirlo más
+1:25:02
+parecida a lo que tú estarías evaluando si lo analizaste de manera individual.
+1:25:11
+Es claro, Juan Carlos. Sí, señor.
+1:25:17
+¿Alguien más? dudas, preguntas, comentarios.
+1:25:40
+Compañeros, compañeras, si no hay más dudas, si no hay más preguntas, como les
+1:25:44
+decía, hasta aquí llegamos y la próxima semana es el examen.
+1:25:49
+Recuerden, de manera presencial, excepción, digamos, de quienes les tengo
+1:25:53
+que responder, eh, cómo sería el asunto, confirmar sí o no. Eh,
+1:26:00
+aquí próximo jueves 6 de la tarde, horario de clase, hay que traer
+1:26:04
+calculadora, pueden traer sus notas, copiar las fórmulas como quieran.
+1:26:10
+Voy a tratar de que si necesitan alguna fórmula eh por ahí al menos que sean
+1:26:15
+largas, que yo no creo pero ya me pondré a jugar del todo. Ahí tengo unas ideas
+1:26:22
+plasmadas interesantes. Repito, si entienden cómo se hace el
+1:26:29
+trabajo, que es finalmente una de las grandes o de los grandes objetivos acá,
+1:26:33
+diseñar mampostería, está asociado a eso y a los números que hemos puesto acá.
+1:26:39
+Okay, entonces no siendo más,
+1:26:46
+feliz noche. Pueden ir en paz. Nos vemos el próximo jueves. Cualquier cosa me
+1:26:51
+escriben, yo trato de responderles y en el peor de los casos nos vemos el
+1:26:57
+otro semestre. Ojalá y no. Muy bien, hasta luego.
+1:27:05
+Hasta luego. Es luego, profe.
