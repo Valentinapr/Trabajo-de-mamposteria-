@@ -7,10 +7,12 @@ Este documento describe, en el orden del Excel de Sarmiento (`EXCEL TERMINADO-SA
 En cada tabla hay hasta tres columnas de valores:
 
 - **Sarmiento**: valor del Excel de Sarmiento (R = 3,5; incluye su torsión accidental).
-- **Nuestro Excel**: el mismo cálculo copiado en `Trabajo Mampostería Estructural G-06 (corregido) (2).xlsx`, enlazado a nuestras hojas, con R = 3,15 y sin torsión.
+- **Nuestro Excel**: el mismo cálculo copiado en `Trabajo Mampostería Estructural G-06 (corregido) (3).xlsx`, enlazado a nuestras hojas, con R = 3,15 y sin torsión.
 - **Corregido**: el valor que resulta al aplicar la corrección propuesta. Estas correcciones **no** están en el Excel; están solo aquí para que el grupo decida.
 
 Unidades: kN, m, kN·m y MPa, salvo que se indique otra cosa. Las referencias a la norma son de la NSR-10, Título D.
+
+**Versión.** Los valores de "Nuestro Excel" salen de `(corregido) (3)`, que tiene barra N.º 5 y Fv = 1,55, igual que la memoria. Frente a la versión anterior, hecha con `(corregido) (2)` (barra N.º 4, Fv = 1,56), las fuerzas sísmicas de M14 bajan entre 0,3 y 0,7 % y ninguna conclusión cambia: la flexión con 0,9D + E sigue sin cumplir con el método de Sarmiento (Mu/φMn = 1,025), el cortante sigue sin cumplir con la regla Vu ≥ φVm, y la propuesta N.º 4 @ 0,40 m sigue cumpliendo.
 
 ---
 
@@ -30,9 +32,9 @@ Las fórmulas se dejaron igual y solo se cambiaron las referencias a las hojas d
 | `'Unidad-f´m'!H59` (f′m) | igual | Se creó el nombre `fma.` = `'Unidad-f´m'!$H$59`. |
 | `'DiagInteM14 '!H3` (fy) | `DiagInteM14!H3` | Se creó el nombre `fy.` y se quitó el espacio final del nombre de la hoja. |
 
-Los datos de entrada de M14 son iguales en los dos Excel: lw = 5,65 m, te (carga axial) = 87,45 mm, t = 120 mm, h′ = 2,40 m, f′m = 11,507 MPa. Por eso el diagrama de interacción da exactamente los mismos puntos. Lo que cambia son las fuerzas: nuestro FHE (Vs = 6500,25 kN frente a 6359,89 kN), nuestras rigideces (barra N.º 4 en `MurosEst-Rigi!C16`), R = 3,15 y la ausencia de torsión.
+Los datos de entrada de M14 son iguales en los dos Excel: lw = 5,65 m, te (carga axial) = 87,45 mm, t = 120 mm, h′ = 2,40 m, f′m = 11,507 MPa. Por eso el diagrama de interacción da exactamente los mismos puntos. Las rigideces relativas de M14 (kj/Σki) también coinciden con las de Sarmiento hasta la quinta cifra, porque los dos Excel usan barra N.º 5 (`MurosEst-Rigi!C16 = 5`). Lo que cambia son las fuerzas: nuestro FHE (Vs = 6500,55 kN frente a 6359,89 kN, por Fv = 1,55 y nuestro peso), R = 3,15 y la ausencia de torsión.
 
-**Aviso sobre las barras.** La memoria (main (19).pdf) dice que todos los muros llevan barra N.º 5 y usa K = 87 010 kN/m en Y. El Excel `(corregido) (2)` tiene barra N.º 4 (`MurosEst-Rigi!C16 = 4`), K = 84 362 kN/m y una deriva en Y de 0,509 % en el piso 5 (`Def.Met.Prof!I18`), que no cumple el 0,5 %. Los números de este documento salen del Excel tal como está, con barra N.º 4. Si se cambia a N.º 5, las hojas nuevas se recalculan solas, salvo T141 y T148 de DiagInteM14 (ver paso G-5).
+**Coherencia con la memoria.** El Excel `(corregido) (3)` coincide con la memoria (main (19).pdf): barra N.º 5, Fv = 1,55, K = 87 010 kN/m en Y y deriva en Y de 0,486 % en el piso 5 (`Def.Met.Prof!I18`), que cumple el 0,5 %. Si se cambia algún dato de entrada, las hojas nuevas se recalculan solas, salvo T141 y T148 de DiagInteM14 (ver paso G-5).
 
 ---
 
@@ -50,11 +52,11 @@ Los datos de entrada de M14 son iguales en los dos Excel: lw = 5,65 m, te (carga
 
 | Nivel | hi (m) | Fi Sarmiento | Fi nuestro | Vx Sarmiento | Vx nuestro |
 |---|---|---|---|---|---|
-| 5 | 12,5 | 1837,42 | 1874,83 | 1837,42 | 1874,83 |
-| 4 | 10,0 | 1808,99 | 1850,17 | 3646,41 | 3725,00 |
-| 3 | 7,5 | 1356,74 | 1387,63 | 5003,15 | 5112,62 |
-| 2 | 5,0 | 904,49 | 925,08 | 5907,65 | 6037,71 |
-| 1 | 2,5 | 452,25 | 462,54 | 6359,89 | 6500,25 |
+| 5 | 12,5 | 1837,42 | 1874,89 | 1837,42 | 1874,89 |
+| 4 | 10,0 | 1808,99 | 1850,27 | 3646,41 | 3725,16 |
+| 3 | 7,5 | 1356,74 | 1387,70 | 5003,15 | 5112,86 |
+| 2 | 5,0 | 904,49 | 925,13 | 5907,65 | 6037,99 |
+| 1 | 2,5 | 452,25 | 462,57 | 6359,89 | 6500,55 |
 
 Son iguales en X y en Y porque S_a y k son iguales en las dos direcciones. **Corrección:** ninguna.
 
@@ -71,28 +73,28 @@ Para M14 (dirección X, apto 2, fila 40):
 
 | Piso | kj/Σki Sarmiento | kj/Σki nuestro | Fj nuestro | Vi Sarmiento | Vi nuestro | Mi Sarmiento | Mi nuestro |
 |---|---|---|---|---|---|---|---|
-| 5 (h = 12,5) | 0,16611 | 0,16669 | 312,52 | 305,22 | 312,52 | 0 | 0 |
-| 4 (h = 10,0) | 0,16352 | 0,16411 | 303,63 | 596,26 | 611,31 | 763,05 | 781,30 |
-| 3 (h = 7,5) | 0,15852 | 0,15914 | 220,82 | 793,10 | 813,61 | 2265,62 | 2321,67 |
-| 2 (h = 5,0) | 0,14750 | 0,14817 | 137,07 | 871,36 | 894,60 | 4305,86 | 4414,12 |
-| 1 (h = 2,5) | 0,11980 | 0,12059 | 55,78 | 761,89 | 783,85 | 6679,63 | 6849,23 |
-| Base (h = 0) | — | — | — | 761,89 | 783,85 | 9188,84 | 9423,78 |
+| 5 (h = 12,5) | 0,16611 | 0,16611 | 311,44 | 305,22 | 311,44 | 0 | 0 |
+| 4 (h = 10,0) | 0,16352 | 0,16352 | 302,55 | 596,26 | 609,14 | 763,05 | 778,61 |
+| 3 (h = 7,5) | 0,15852 | 0,15852 | 219,98 | 793,10 | 810,49 | 2265,62 | 2313,61 |
+| 2 (h = 5,0) | 0,14750 | 0,14750 | 136,45 | 871,36 | 890,58 | 4305,86 | 4398,55 |
+| 1 (h = 2,5) | 0,11980 | 0,11980 | 55,41 | 761,89 | 778,74 | 6679,63 | 6824,63 |
+| Base (h = 0) | — | — | — | 761,89 | 778,74 | 9188,84 | 9389,25 |
 
-**Corrección 1: equilibrio del muro.** El cortante y el momento salen de fuerzas distintas. El cortante en la base es 0,12059 × 6500,25 = 783,85 kN, pero las fuerzas Fj con las que se calcula el momento suman 312,52 + 303,63 + 220,82 + 137,07 + 55,78 = 1029,82 kN. Un muro aislado no puede tener 783,85 kN de cortante en la base y, a la vez, un momento producido por 1029,82 kN de fuerzas laterales.
+**Corrección 1: equilibrio del muro.** El cortante y el momento salen de fuerzas distintas. El cortante en la base es 0,11980 × 6500,55 = 778,74 kN, pero las fuerzas Fj con las que se calcula el momento suman 311,44 + 302,55 + 219,98 + 136,45 + 55,41 = 1025,85 kN. Un muro aislado no puede tener 778,74 kN de cortante en la base y, a la vez, un momento producido por 1025,85 kN de fuerzas laterales.
 
-La corrección propuesta conserva el reparto del cortante por piso de Sarmiento y saca el momento integrando ese mismo cortante en la altura: M en la base del piso i = Σ (V de los pisos de arriba e incluido el i) × 2,5 m. Las fuerzas que recibe el muro en cada nivel salen como diferencia de cortantes: 312,52; 298,80; 202,30; 80,98 y −110,75 kN. La fuerza negativa en el nivel 1 es normal en sistemas con muros de rigidez distinta: el diafragma redistribuye fuerza entre muros largos (que trabajan más a cortante) y muros esbeltos.
+La corrección propuesta conserva el reparto del cortante por piso de Sarmiento y saca el momento integrando ese mismo cortante en la altura: M en la base del piso i = Σ (V de los pisos de arriba e incluido el i) × 2,5 m. Las fuerzas que recibe el muro en cada nivel salen como diferencia de cortantes: 311,44; 297,69; 201,36; 80,09 y −111,84 kN. La fuerza negativa en el nivel 1 es normal en sistemas con muros de rigidez distinta: el diafragma redistribuye fuerza entre muros largos (que trabajan más a cortante) y muros esbeltos.
 
 | Sección | M Sarmiento (método original, nuestros datos) | M corregido |
 |---|---|---|
-| Base del piso 5 (h = 10,0) | 781,30 | 781,30 |
-| Base del piso 4 (h = 7,5) | 2321,67 | 2309,60 |
-| Base del piso 3 (h = 5,0) | 4414,12 | 4343,60 |
-| Base del piso 2 (h = 2,5) | 6849,23 | 6580,10 |
-| Base del piso 1 (h = 0) | 9423,78 | **8539,70** |
+| Base del piso 5 (h = 10,0) | 778,61 | 778,61 |
+| Base del piso 4 (h = 7,5) | 2313,61 | 2301,40 |
+| Base del piso 3 (h = 5,0) | 4398,55 | 4327,70 |
+| Base del piso 2 (h = 2,5) | 6824,63 | 6554,10 |
+| Base del piso 1 (h = 0) | 9389,25 | **8501,00** |
 
-Como alternativa se podría usar un único cociente kj/Σki (el de 12,5 m) en todos los niveles, igual que en el modelo de derivas, que trata la estructura como un solo voladizo. El cortante en la base quedaría en 1083,54 kN y el momento en 9689,12 kN·m. Con ese valor, Vu = 344,0 kN supera el máximo φVn,máx = 331,9 kN de la Tabla D.5.8-3 con b = te, así que no se propone salvo que se aumente Amv (ver C-6).
+Como alternativa se podría usar un único cociente kj/Σki (el de 12,5 m) en todos los niveles, igual que en el modelo de derivas, que trata la estructura como un solo voladizo. El cortante en la base quedaría en 1079,83 kN y el momento en 9655,94 kN·m. Con ese valor, Vu = 342,8 kN supera el máximo φVn,máx = 331,9 kN de la Tabla D.5.8-3 con b = te, así que no se propone salvo que se aumente Amv (ver C-6).
 
-**Corrección 2: qué momento acompaña a cada cortante.** En la tabla de Sarmiento, la fila "Piso i" junta el cortante del piso i con el momento en la losa de **arriba** del piso (h = hi). La sección crítica de cada piso es la de **abajo**, donde el momento es mayor y el cortante es el mismo. Para el diseño, cada piso debe usar Vi con el momento en hi−1, que es el de la tabla de la Corrección 1. En la base coincide con lo que ya usa Sarmiento (fila "Base"). En los demás pisos, Sarmiento subestima el momento: por ejemplo, para el piso 2 usa 4414,12 kN·m cuando le corresponde 6580,10 kN·m.
+**Corrección 2: qué momento acompaña a cada cortante.** En la tabla de Sarmiento, la fila "Piso i" junta el cortante del piso i con el momento en la losa de **arriba** del piso (h = hi). La sección crítica de cada piso es la de **abajo**, donde el momento es mayor y el cortante es el mismo. Para el diseño, cada piso debe usar Vi con el momento en hi−1, que es el de la tabla de la Corrección 1. En la base coincide con lo que ya usa Sarmiento (fila "Base"). En los demás pisos, Sarmiento subestima el momento: por ejemplo, para el piso 2 usa 4398,55 kN·m cuando le corresponde 6554,10 kN·m.
 
 ### D-4. Resumen de solicitaciones de M14 (tabla G77:O85)
 
@@ -100,12 +102,12 @@ Como alternativa se podría usar un único cociente kj/Σki (el de 12,5 m) en to
 
 | Piso | Vi final Sarmiento | Vi nuestro | Mi final Sarmiento | Mi nuestro | Pi,D Sarmiento | Pi,D nuestro | Pi,L (ambos) |
 |---|---|---|---|---|---|---|---|
-| 5 | 310,30 | 312,52 | 0 | 0 | 20,07 | 20,71 | 8,42 |
-| 4 | 606,11 | 611,31 | 775,76 | 781,30 | 74,11 | 75,59 | 16,85 |
-| 3 | 806,21 | 813,61 | 2302,94 | 2321,67 | 128,14 | 130,47 | 25,27 |
-| 2 | 886,26 | 894,60 | 4375,95 | 4414,12 | 182,17 | 185,36 | 33,70 |
-| 1 | 777,37 | 783,85 | 6786,97 | 6849,23 | 275,00 | 279,00 | 42,12 |
-| Base | 777,37 | 783,85 | 9337,47 | 9423,78 | 275,00 | 279,00 | 42,12 |
+| 5 | 310,30 | 311,44 | 0 | 0 | 20,07 | 20,71 | 8,42 |
+| 4 | 606,11 | 609,14 | 775,76 | 778,61 | 74,11 | 75,59 | 16,85 |
+| 3 | 806,21 | 810,49 | 2302,94 | 2313,61 | 128,14 | 130,48 | 25,27 |
+| 2 | 886,26 | 890,58 | 4375,95 | 4398,55 | 182,17 | 185,36 | 33,70 |
+| 1 | 777,37 | 778,74 | 6786,97 | 6824,63 | 275,00 | 279,01 | 42,12 |
+| Base | 777,37 | 778,74 | 9337,47 | 9389,25 | 275,00 | 279,01 | 42,12 |
 
 **Correcciones.**
 
@@ -125,12 +127,12 @@ Como alternativa se podría usar un único cociente kj/Σki (el de 12,5 m) en to
 
 | Piso | Vu = Vi/R Sarmiento (R = 3,5) | Vu nuestro (R = 3,15) | Mu Sarmiento | Mu nuestro | Mu corregido (D-3) |
 |---|---|---|---|---|---|
-| 5 | 88,66 | 99,21 | 0 | 0 | 248,03 |
-| 4 | 173,17 | 194,07 | 221,65 | 248,03 | 733,20 |
-| 3 | 230,35 | 258,29 | 657,98 | 737,04 | 1378,93 |
-| 2 | 253,22 | 284,00 | 1250,27 | 1401,31 | 2088,93 |
-| 1 | 222,10 | 248,84 | 1939,13 | 2174,36 | — |
-| Base | 222,10 | 248,84 | 2667,85 | 2991,68 | **2711,03** |
+| 5 | 88,66 | 98,87 | 0 | 0 | 247,18 |
+| 4 | 173,17 | 193,38 | 221,65 | 247,18 | 730,62 |
+| 3 | 230,35 | 257,30 | 657,98 | 734,48 | 1373,87 |
+| 2 | 253,22 | 282,72 | 1250,27 | 1396,37 | 2080,68 |
+| 1 | 222,10 | 247,22 | 1939,13 | 2166,55 | — |
+| Base | 222,10 | 247,22 | 2667,85 | 2980,71 | **2698,73** |
 
 En la columna "corregido", el Mu de cada piso es el de la base de ese piso (Corrección 2 de D-3). La fila "1" ya no hace falta porque la base del piso 1 es la fila "Base".
 
@@ -138,7 +140,7 @@ En la columna "corregido", el Mu de cada piso es el de la base de ese piso (Corr
 
 **Cómo lo hace Sarmiento.** Para cada piso calcula 1,4D; 1,2D + 1,6L; 1,2D + L + E y 0,9D + E. En las dos últimas, Pu sale de D y L, y Mu y Vu salen de E (D y L no producen cortante ni momento en el plano).
 
-Valores en la base, nuestro Excel: 1,4D = 390,60; 1,2D + 1,6L = 402,19; 1,2D + L + E: Pu = 376,92; 0,9D + E: Pu = 251,10 kN; Mu = 2991,68 kN·m; Vu = 248,84 kN. En el Excel de Sarmiento: 384,99; 397,39; 372,12; 247,50 kN; Mu = 2667,85 kN·m; Vu = 222,10 kN.
+Valores en la base, nuestro Excel: 1,4D = 390,61; 1,2D + 1,6L = 402,20; 1,2D + L + E: Pu = 376,93; 0,9D + E: Pu = 251,11 kN; Mu = 2980,71 kN·m; Vu = 247,22 kN. En el Excel de Sarmiento: 384,99; 397,39; 372,12; 247,50 kN; Mu = 2667,85 kN·m; Vu = 222,10 kN.
 
 **Corrección:** las combinaciones están bien.
 
@@ -150,10 +152,10 @@ Valores en la base, nuestro Excel: 1,4D = 390,60; 1,2D + 1,6L = 402,19; 1,2D + L
 |---|---|---|---|
 | 5 | 0 | 0 | 0,553 |
 | 4 | 0,283 | 0,283 | 0,836 |
-| 3 | 0,632 | 0,631 | 1,181 |
-| 2 | 1,092 | 1,092 | 1,627 |
-| 1 | 1,932 | 1,933 | — |
-| Base | 2,657 | 2,660 | 2,410 |
+| 3 | 0,632 | 0,632 | 1,181 |
+| 2 | 1,092 | 1,093 | 1,628 |
+| 1 | 1,932 | 1,939 | — |
+| Base | 2,657 | 2,668 | 2,415 |
 
 **Corrección:** la fórmula está bien. Solo cambia el Mu que se usa (D-3). La norma dice que la relación se toma positiva y no necesita ser mayor que 1, y las fórmulas `SI.CONJUNTO` ya lo respetan.
 
@@ -167,9 +169,9 @@ Valores en la base, nuestro Excel: 1,4D = 390,60; 1,2D + 1,6L = 402,19; 1,2D + L
 
 con Amv = lw·te = 5,65 × 0,08745 = 0,4941 m², √f′m = 3,392 MPa y **Pu = carga muerta D sin mayorar** (F7 = Demanda!N80).
 
-En la base: Vm = 0,20 × 0,4941 × 1000 × 3,392 + 0,25 × 279,00 = 335,20 + 69,75 = **404,95 kN** (Sarmiento: 403,95 kN).
+En la base: Vm = 0,20 × 0,4941 × 1000 × 3,392 + 0,25 × 279,01 = 335,20 + 69,75 = **404,95 kN** (Sarmiento: 403,95 kN).
 
-**Corrección.** Pu debe ser la carga axial mayorada **de la misma combinación** que produce Vu (D.5.8.4.2 habla de Mu "que ocurre simultáneamente con Vu", y lo mismo aplica a Pu). Con sismo hay dos combinaciones, y la de menor carga axial, **0,9D + E**, es la que da menor Vm, así que es la que controla. En la base: Vm = 335,20 + 0,25 × 251,10 = **397,98 kN**.
+**Corrección.** Pu debe ser la carga axial mayorada **de la misma combinación** que produce Vu (D.5.8.4.2 habla de Mu "que ocurre simultáneamente con Vu", y lo mismo aplica a Pu). Con sismo hay dos combinaciones, y la de menor carga axial, **0,9D + E**, es la que da menor Vm, así que es la que controla. En la base: Vm = 335,20 + 0,25 × 251,11 = **397,98 kN**.
 
 ### C-5. Cortante que resiste el refuerzo horizontal, Vs (D.5.8.4.3)
 
@@ -187,27 +189,27 @@ En la base: Vm = 0,20 × 0,4941 × 1000 × 3,392 + 0,25 × 279,00 = 335,20 + 69,
 
 | Piso | φVn Sarmiento | Vu Sarmiento | φVn nuestro | Vu nuestro | ¿Cumple? (fórmula de Sarmiento) |
 |---|---|---|---|---|---|
-| 5 | 363,87 | 88,66 | 363,97 | 99,21 | SI |
-| 4 | 365,13 | 173,17 | 365,41 | 194,07 | SI |
-| 3 | 327,64 | 230,35 | 328,07 | 258,29 | SI |
-| 2 | 287,63 | 253,22 | 288,11 | 284,00 | SI (por 4 kN) |
-| 1 | 301,55 | 222,10 | 302,15 | 248,84 | SI |
-| Base | 301,55 | 222,10 | 302,15 | 248,84 | SI |
+| 5 | 363,87 | 88,66 | 363,97 | 98,87 | SI |
+| 4 | 365,13 | 173,17 | 365,40 | 193,38 | SI |
+| 3 | 327,64 | 230,35 | 328,04 | 257,30 | SI |
+| 2 | 287,63 | 253,22 | 288,11 | 282,72 | SI (por 5 kN) |
+| 1 | 301,55 | 222,10 | 302,15 | 247,22 | SI |
+| Base | 301,55 | 222,10 | 302,15 | 247,22 | SI |
 
 **Corrección 1 (la más importante): falta la condición "si Vu ≥ φVm, el refuerzo toma todo el cortante".** D.5.8.4 y la diapositiva de la clase dicen que, si Vu ≥ φVm, entonces Vn = Vs y no se suma Vm. La hoja de Sarmiento no revisa esta condición:
 
-- En nuestro Excel, en la base: φVm = 0,6 × 404,95 = 242,97 kN < Vu = 248,84 kN. Entonces Vn = Vs = 98,64 kN y φVn = **59,18 kN < 248,84 kN: no cumple**.
+- En nuestro Excel, en la base: φVm = 0,6 × 404,95 = 242,97 kN < Vu = 247,22 kN. Entonces Vn = Vs = 98,64 kN y φVn = **59,18 kN < 247,22 kN: no cumple**.
 - En el propio Excel de Sarmiento, el piso 2 tampoco cumple: φVm = 0,6 × 380,75 = 228,45 kN < Vu = 253,22 kN, y φVn = 59,18 kN.
 
-**Corrección 2: diseño del refuerzo horizontal.** Con todas las correcciones (momento de D-3, Pu = 0,9D, la regla Vu ≥ φVm y η = 0,70) los pisos 3, 2 y 1 necesitan que el acero tome todo el cortante. El mayor Vs requerido es Vu/φ = 284,00/0,6 = 473,3 kN, en el piso 2. Opciones:
+**Corrección 2: diseño del refuerzo horizontal.** Con todas las correcciones (momento de D-3, Pu = 0,9D, la regla Vu ≥ φVm y η = 0,70) los pisos 3, 2 y 1 necesitan que el acero tome todo el cortante. El mayor Vs requerido es Vu/φ = 282,72/0,6 = 471,2 kN, en el piso 2. Opciones:
 
 | Refuerzo horizontal | Vs (kN) | φVn en pisos 1 a 3 (kN) | Vu máx. (kN) | ¿Cumple? |
 |---|---|---|---|---|
-| N.º 3 @ 0,60 m, η = 0,35 (Sarmiento) | 98,6 | 59,2 | 284,0 | No |
-| N.º 3 @ 0,60 m, η = 0,70 | 197,3 | 118,4 | 284,0 | No |
-| **N.º 4 @ 0,40 m, η = 0,70 (propuesta)** | **526,1** | **315,6** | 284,0 | **Sí** |
+| N.º 3 @ 0,60 m, η = 0,35 (Sarmiento) | 98,6 | 59,2 | 282,7 | No |
+| N.º 3 @ 0,60 m, η = 0,70 | 197,3 | 118,4 | 282,7 | No |
+| **N.º 4 @ 0,40 m, η = 0,70 (propuesta)** | **526,1** | **315,6** | 282,7 | **Sí** |
 
-Con N.º 4 @ 0,40 m en vigas embebidas, Vn = 526,1 kN no supera Vn,máx = 553,1 kN, y φVn = 315,6 kN ≥ 284,0 kN. Los pisos 4 y 5 cumplen con Vm + Vs (φVn = 369,8 y 435,2 kN). La cuantía bruta queda ρh = 126,7/(400 × 120) = 0,00264.
+Con N.º 4 @ 0,40 m en vigas embebidas, Vn = 526,1 kN no supera Vn,máx = 553,1 kN, y φVn = 315,6 kN ≥ 282,7 kN. Los pisos 4 y 5 cumplen con Vm + Vs (φVn = 369,8 y 435,2 kN). La cuantía bruta queda ρh = 126,7/(400 × 120) = 0,00264.
 
 **Corrección 3: la verificación de "Cumple".** `SI(Y(Q21>P21;Q21>M21);"SI")` devuelve FALSO en lugar de "NO" cuando no cumple. Debe ser `SI(Q21>=P21;"Cumple";"No cumple")`. Basta con comparar con P21, porque M21 y P21 son el mismo Vu.
 
@@ -242,7 +244,7 @@ Con N.º 4 @ 0,40 m en vigas embebidas, Vn = 526,1 kN no supera Vn,máx = 553,1 
 
 **Cómo lo hace Sarmiento.** lw = 5650 mm, t = 120 mm, t real = 117 mm, te = 87,45 mm, Ae = te·lw = 494 080 mm², f′m = 11,507 MPa, Em = 750·f′m = 8630 MPa, fy = 420 MPa, Es = 200 000 MPa, εmu = 0,003. El refuerzo vertical son 18 barras N.º 6 distribuidas de manera uniforme, con recubrimiento al centro de la primera celda de 52,5 mm y separación s = 325,05 mm. Ast = 18 × 284 = 5112 mm², ρv = 5112/(5650 × 120) = 0,00754.
 
-**Corrección: el refuerzo del diseño no es el del modelo de rigidez.** Para el espesor efectivo de rigidez (MurosEst-Rigi) se supuso barra N.º 4 (N.º 5 según la memoria) en unas 6 celdas, cada 1,1 m. El diagrama usa 18 N.º 6 cada 0,325 m. El refuerzo que se diseñe debe ser el mismo que se usó para la rigidez, o hay que recalcular te y las derivas con el refuerzo final. Con más acero el muro es más rígido, así que las derivas no empeoran, pero el cálculo debe ser coherente. Los requisitos de D.7.3.2 sí se cumplen: separación ≤ 1200 mm y al menos una N.º 4 en cada extremo.
+**Corrección: el refuerzo del diseño no es el del modelo de rigidez.** Para el espesor efectivo de rigidez (MurosEst-Rigi) se supuso barra N.º 5 en unas 6 celdas, cada 1,1 m. El diagrama usa 18 N.º 6 cada 0,325 m. El refuerzo que se diseñe debe ser el mismo que se usó para la rigidez, o hay que recalcular te y las derivas con el refuerzo final. Con más acero el muro es más rígido, así que las derivas no empeoran, pero el cálculo debe ser coherente. Los requisitos de D.7.3.2 sí se cumplen: separación ≤ 1200 mm y al menos una N.º 4 en cada extremo.
 
 ### G-2. Resistencia axial máxima (D.5.5)
 
@@ -287,16 +289,16 @@ Estos puntos son iguales en los dos Excel. **Corrección:** ninguna. Se revisó 
 |---|---|---|---|---|---|---|---|
 | Sarmiento 1,2D + L + E | 372,12 | 2667,85 | 0,3054 | 4982,4 | 2989,4 | 0,892 | Sí |
 | Sarmiento 0,9D + E | 247,50 | 2667,85 | 0,2896 | 4840,8 | 2904,5 | 0,919 | Sí |
-| Nuestro 1,2D + L + E | 376,92 | 2991,68 | 0,3060 | 4987,8 | 2992,7 | 1,000 | Justo |
-| **Nuestro 0,9D + E** | 251,10 | 2991,68 | 0,2901 | 4844,9 | 2906,9 | **1,029** | **No** |
+| Nuestro 1,2D + L + E | 376,93 | 2980,71 | 0,3060 | 4987,8 | 2992,7 | 0,996 | Sí (justo) |
+| **Nuestro 0,9D + E** | 251,11 | 2980,71 | 0,2901 | 4844,9 | 2907,0 | **1,025** | **No** |
 
-En nuestro Excel, T141 y T148 ya se resolvieron para nuestras cargas (0,30602 y 0,29006). La nota en DiagInteM14!S140 recuerda que hay que repetir Buscar objetivo (Y143 = 0 cambiando T141; Y150 = 0 cambiando T148) si cambian las cargas, por ejemplo al pasar a barra N.º 5 o al agregar la torsión.
+En nuestro Excel, T141 y T148 ya se resolvieron para nuestras cargas (0,30603 y 0,29006). La nota en DiagInteM14!S140 recuerda que hay que repetir Buscar objetivo (Y143 = 0 cambiando T141; Y150 = 0 cambiando T148) si cambian las cargas, por ejemplo al agregar la torsión.
 
 **Correcciones y cómo queda:**
 
-1. **Con el momento corregido de D-3** (Mu = 8539,70/3,15 = 2711,03 kN·m), las dos combinaciones cumplen con φ = 0,6: Mu/φMn = 0,906 para 1,2D + L + E y 0,933 para 0,9D + E.
+1. **Con el momento corregido de D-3** (Mu = 8501,00/3,15 = 2698,73 kN·m), las dos combinaciones cumplen con φ = 0,6: Mu/φMn = 0,902 para 1,2D + L + E y 0,928 para 0,9D + E.
 2. **Con φ variable (G-4)**, aun con el momento de Sarmiento:
-   - 0,9D + E: φ = 0,60 + 0,25 × (1 − 251,10/568,5) = 0,7396, φMn = 3583,2 kN·m ≥ 2991,68 ✓;
+   - 0,9D + E: φ = 0,60 + 0,25 × (1 − 251,11/568,5) = 0,7396, φMn = 3583,2 kN·m ≥ 2980,71 ✓;
    - 1,2D + L + E: φ = 0,6843, φMn = 3412,9 kN·m ✓.
 3. **Agregar 1,4D y 1,2D + 1,6L** al gráfico como puntos con M = 0 (390,6 y 402,2 kN). Quedan muy por debajo de φPn,máx = 0,6 × 3463,3 = 2078 kN.
 
@@ -311,23 +313,22 @@ En nuestro Excel, T141 y T148 ya se resolvieron para nuestras cargas (0,30602 y 
 | # | Hoja / celda | Qué hace Sarmiento | Corrección | Efecto en M14 (nuestro Excel) |
 |---|---|---|---|---|
 | 1 | Capacidad!F19 | R = R0 = 3,5 | R = 3,15 (**aplicada en el Excel**) | Vu y Mu suben 11 % |
-| 2 | Demanda (columnas N, S, X, AC, AD) | M con Fj que no suman el cortante del muro | M = Σ Vi·h de piso | M base: 9423,8 → 8539,7 kN·m |
-| 3 | Demanda / Capacidad fila 21 a 26 | Vi con el M de la losa superior del piso | Vi con el M de la base del piso | Mu piso 2: 1401,3 → 2088,9 kN·m |
+| 2 | Demanda (columnas N, S, X, AC, AD) | M con Fj que no suman el cortante del muro | M = Σ Vi·h de piso | M base: 9389,3 → 8501,0 kN·m |
+| 3 | Demanda / Capacidad fila 21 a 26 | Vi con el M de la losa superior del piso | Vi con el M de la base del piso | Mu piso 2: 1396,4 → 2080,7 kN·m |
 | 4 | Demanda!I80:L85 | Torsión de ExcenAcc | 0 hasta tener la torsión (**en el Excel**) | Pendiente A-5 |
 | 5 | Capacidad!F7:F12 | Pu = D sin mayorar en Vm | Pu = 0,9D (combinación simultánea con Vu) | Vm base: 404,95 → 397,98 kN |
 | 6 | Capacidad!M7:P12 | Vn = Vm + Vs siempre | Si Vu ≥ φVm, Vn = Vs | Base: φVn 302,2 → 59,2 kN, **no cumple** |
-| 7 | Capacidad!G7:K12 | N.º 3 @ 0,60, η = 0,35 | N.º 4 @ 0,40 en vigas embebidas, η = 0,70 | φVn = 315,6 ≥ 284,0 kN ✓ |
+| 7 | Capacidad!G7:K12 | N.º 3 @ 0,60, η = 0,35 | N.º 4 @ 0,40 en vigas embebidas, η = 0,70 | φVn = 315,6 ≥ 282,7 kN ✓ |
 | 8 | Capacidad!N7, C33 | ρh sobre te | ρh sobre el área bruta para cuantías mínimas | 0,00136 → 0,00099 (N.º 3) |
 | 9 | Capacidad!C34 | `SI(Y(C33;B33)>=0,0007…)` siempre cumple | `SI(Y(B33>=0,0007;C33>=0,0007)…)` | Sin cambio numérico |
 | 10 | Capacidad!R21:R26 | Sin rama "NO" | `SI(Q21>=P21;"Cumple";"No cumple")` | — |
-| 11 | DiagInteM14!H20:H21 | φ = 0,6 fijo | Opcional: φ variable hasta 0,85 (D.5.1.5.2) | 0,9D+E: 2906,9 → 3583,2 kN·m |
+| 11 | DiagInteM14!H20:H21 | φ = 0,6 fijo | Opcional: φ variable hasta 0,85 (D.5.1.5.2) | 0,9D+E: 2907,0 → 3583,2 kN·m |
 | 12 | DiagInteM14 | Sin Mn ≥ 1,8·Mcr | Agregar D.5.8.2 | 4844,9 ≥ 1287,1 ✓ |
 | 13 | DiagInteM14!F10:F11 | 18 N.º 6 | Mismo refuerzo que el del modelo de rigidez, o recalcular te | Coherencia |
 
-**Cómo quedaría M14 en la base con las correcciones 1 a 7:** Vu = 248,8 kN, Mu = 2711,0 kN·m, Pu = 251,1 kN (0,9D + E) y 376,9 kN (1,2D + L + E). Flexo-compresión: φMn = 2906,9 kN·m ≥ 2711,0 ✓ (φ = 0,6). Cortante con N.º 4 @ 0,40 m en vigas embebidas: φVn = 315,6 kN ≥ Vu ✓. El piso más exigido a cortante es el piso 2 (Vu = 284,0 kN), no la base.
+**Cómo quedaría M14 en la base con las correcciones 1 a 7:** Vu = 247,2 kN, Mu = 2698,7 kN·m, Pu = 251,1 kN (0,9D + E) y 376,9 kN (1,2D + L + E). Flexo-compresión: φMn = 2907,0 kN·m ≥ 2698,7 ✓ (φ = 0,6). Cortante con N.º 4 @ 0,40 m en vigas embebidas: φVn = 315,6 kN ≥ Vu ✓. El piso más exigido a cortante es el piso 2 (Vu = 282,7 kN), no la base.
 
 ## 5. Pendientes que afectan estos resultados
 
-1. **Torsión accidental (A-5).** En la hoja de Sarmiento sube Vu y Mu alrededor de un 2 %. Con la propuesta N.º 4 @ 0,40, el margen a cortante en el piso 2 es 315,6/284,0 = 1,11, así que lo absorbe.
-2. **Barra N.º 4 o N.º 5.** El Excel tiene N.º 4 y una deriva en Y de 0,509 %. La memoria usa N.º 5 (0,486 %). Hay que unificar antes de cerrar los números de diseño.
-3. **Espesor efectivo para cortante (A-6).** Si se confirma b ≈ 117 mm, Amv sube un 34 %. En ese caso se puede revisar si alcanza un refuerzo horizontal menor.
+1. **Torsión accidental (A-5).** En la hoja de Sarmiento sube Vu y Mu alrededor de un 2 %. Con la propuesta N.º 4 @ 0,40, el margen a cortante en el piso 2 es 315,6/282,7 = 1,12, así que lo absorbe.
+2. **Espesor efectivo para cortante (A-6).** Si se confirma b ≈ 117 mm, Amv sube un 34 %. En ese caso se puede revisar si alcanza un refuerzo horizontal menor.
