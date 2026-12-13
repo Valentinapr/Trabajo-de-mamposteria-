@@ -1,0 +1,682 @@
+% =====================================================================
+%  SECCIONES PARA AGREGAR A LA MEMORIA (main.tex en Prism)
+%  Diseño del muro M14: solicitaciones, efecto del refuerzo en las
+%  derivas, cortante, flexo-compresión y requisitos de refuerzo.
+%  Ubicación: después de la sección de derivas (sec:derivas) y antes de
+%  las Conclusiones.
+%  Usa los mismos comandos del documento: \hdrow, \hd{}, columna G,
+%  \res{}, \SI{}{}, \checkmark, color cream y el entorno figure/table [H].
+%  Las figuras son TikZ y las tablas están completas en este archivo.
+%  Valores: Excel "Trabajo Mampostería Estructural G-06 (corregido) (3)",
+%  hoja M14-19N6, y cálculo del diseño de M14.
+% =====================================================================
+
+% Colores de las figuras de esta sección (nombres propios para no chocar con los del documento)
+\definecolor{mazul}{HTML}{1F3B5A}
+\definecolor{mrojo}{HTML}{C0392B}
+\definecolor{mnaranja}{HTML}{E67E22}
+\definecolor{mgris}{HTML}{8C8C8C}
+\definecolor{mcelda}{HTML}{D9D2C3}
+\definecolor{mmuro}{HTML}{F3EFE6}
+
+% ---------------------- SOLICITACIONES DEL MURO M14 ----------------------
+\section{Solicitaciones del muro M14}
+\label{sec:solicitaciones}
+
+El diseño detallado se hace para el muro más solicitado, como pidió el profesor. Ese muro es M14 ($l_w = \SI{5,65}{m}$, dirección X): es el más largo de la planta y el que más rigidez aporta en su dirección, de modo que toma la mayor fracción del cortante sísmico. Con las rigideces a \SI{12,5}{m}, M14 aporta el 16,6\,\% de la rigidez de la dirección X; el muro siguiente en Y, M8 de los apartamentos 2 y 4, aporta el 14,0\,\% de la dirección Y. Se diseña M14 del apartamento 2 (fila 60 de la hoja \textit{MurosEst-Rigi}); por la simetría de la planta, el resultado vale para los cuatro M14.
+
+El cálculo de las solicitaciones se basa en las siguientes hipótesis:
+\begin{itemize}
+  \item Los entrepisos y la cubierta son diafragmas rígidos (Sección~5.1.4), así que todos los muros de una dirección se desplazan lo mismo en cada nivel y trabajan como resortes en paralelo.
+  \item El cortante del piso $i$, $V_{x,i}$ (Tabla~\ref{tab:fhe}), se reparte entre los muros de la dirección según su rigidez, calculada como voladizo de altura igual a la del nivel superior del piso, medida desde la base. Es el procedimiento que indicó el profesor en clase.
+  \item El momento del muro se obtiene integrando su diagrama de cortante. Así el cortante y el momento salen de las mismas fuerzas y el muro queda en equilibrio.
+  \item La sección crítica de cada piso es su base: ahí actúa el cortante del piso con el mayor momento. En esa sección se toman la carga axial y el momento que acompañan al cortante (D.5.8.4.2).
+  \item Las fuerzas sísmicas se dividen por $R = 3{,}15$ (ecuación~2).
+  \item No se incluye todavía la torsión accidental (ajuste A-5).
+\end{itemize}
+
+\subsection{Paso 8: refuerzo vertical de M14}
+
+El refuerzo vertical entra en dos cálculos: en la rigidez del muro, a través de $t_e$ (Sección~8.1), y en su resistencia a flexo-compresión. Si se aumenta el refuerzo para que el muro resista, aumenta también su rigidez y la fuerza que toma. Por eso el refuerzo de M14 se definió en dos vueltas.
+
+\textbf{Vuelta 1: refuerzo del análisis.} Con las 6 barras N.º 5 de la Sección~8 ($s = \SI{1102,4}{mm}$, celdas E60 a G60 de \textit{MurosEst-Rigi}), la resistencia de diseño a flexión en la base es $\phi M_n = \SI{1128,9}{kN\cdot m}$ para la combinación $0{,}9D + E$, frente a $M_u = \SI{2698,7}{kN\cdot m}$. La relación es $M_u/\phi M_n = 2{,}39$: el muro no resiste.
+
+\textbf{Vuelta 2: refuerzo de diseño.} Se probaron arreglos uniformes de barras N.º 5 y N.º 6. Para cada uno se recalcularon $t_e$, la rigidez de M14 y sus fuerzas, y con esas fuerzas se verificó la flexo-compresión en la base de los cinco pisos (Tabla~\ref{tab:m14arreglos}).
+
+\begin{table}[H]
+\centering
+\caption{Arreglos de refuerzo vertical probados en M14. Cada fila recalcula la rigidez y las fuerzas del muro con ese refuerzo; la última columna es la mayor relación $M_u/\phi M_n$ de los cinco pisos con $\phi = 0{,}60$.}
+\label{tab:m14arreglos}
+\small
+\begin{tabular}{G c c c c c c}
+\toprule
+\hdrow \hd{Barra} & \hd{N.º de barras} & \hd{$s$ (mm)} & \hd{$t_e$ (mm)} & \hd{$k/\sum k$ piso 5} & \hd{$M_u$ base (kN·m)} & \hd{máx. $M_u/\phi M_n$} \\
+\midrule
+N.º 5 & 6 & 1\,102,4 & 94,41 & 0,16611 & 2\,698,7 & 2,391 \\
+N.º 5 & 10 & 612,4 & 97,24 & 0,16775 & 2\,731,0 & 1,783 \\
+N.º 5 & 14 & 424,0 & 100,14 & 0,16937 & 2\,763,1 & 1,452 \\
+N.º 5 & 16 & 367,5 & 101,61 & 0,17016 & 2\,778,8 & 1,336 \\
+N.º 5 & 19 & 306,2 & 103,81 & 0,17132 & 2\,802,0 & 1,201 \\
+N.º 6 & 6 & 1\,102,4 & 97,14 & 0,16770 & 2\,730,0 & 1,923 \\
+N.º 6 & 10 & 612,4 & 101,21 & 0,16995 & 2\,774,6 & 1,416 \\
+N.º 6 & 14 & 424,0 & 105,40 & 0,17213 & 2\,818,3 & 1,148 \\
+N.º 6 & 16 & 367,5 & 107,51 & 0,17319 & 2\,839,6 & 1,056 \\
+\rowcolor{cream} \textbf{N.º 6} & \textbf{19} & \textbf{306,2} & \textbf{110,68} & \textbf{0,17473} & \textbf{2\,870,6} & \textbf{0,950} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Se adopta \textbf{19 barras N.º 6, una cada dos celdas} ($s \approx \SI{306}{mm}$), por tres razones:
+\begin{itemize}
+  \item Es el arreglo más liviano de la tabla que cumple con $\phi = 0{,}60$ en todos los pisos. Con N.º 5 harían falta más de 26 barras, casi una por celda.
+  \item Una barra cada dos celdas, es decir una por unidad, es fácil de construir y deja celdas sin barra para controlar la inyección.
+  \item La barra N.º 6 ($d_b = \SI{19,05}{mm}$) es el diámetro máximo para muros de menos de \SI{200}{mm} de espesor (D.4.2.2.1(c)) y no supera un tercio de la menor dimensión de la celda, $76/3 = \SI{25,3}{mm}$ (D.4.2.2.1(d)).
+\end{itemize}
+
+\textbf{Espesor efectivo de rigidez con el refuerzo de diseño} (hoja \textit{M14-19N6}, sección 1). Se aplica el procedimiento de la Sección~8.1. Las 19 barras van del centro de la primera celda al de la última, a $26{,}5 + 85/2 = \SI{69}{mm}$ de cada extremo:
+\begin{equation*}
+s = \frac{l_w - 2t_{tab,ext} - l_c}{n_b - 1} = \frac{5650 - 2(26{,}5) - 85}{19 - 1} = \SI{306,22}{mm}
+\end{equation*}
+Con $A_b = \pi(19{,}05)^2/4 = \SI{285,02}{mm^2}$ y $n - 1 = 22{,}17$, las barras quedan en $x_i = 0, \pm s, \pm 2s, \dots, \pm 9s$ respecto al centro del muro. La suma de sus distancias al cuadrado es $\sum x_i^2 = s^2\,n_b(n_b^2 - 1)/12$:
+\begin{align*}
+I_s &= (n - 1)\,A_b \sum x_i^2 = 22{,}17\,(285{,}02)\,\frac{306{,}22^2\,(19)(19^2 - 1)}{12} = 3{,}378 \times 10^{11}\ \text{mm}^4\\
+I_{total} &= I_{par} + I_s + I_{cel} = 6{,}613 \times 10^{11} + 3{,}378 \times 10^{11} + 6{,}643 \times 10^{11} = 1{,}663 \times 10^{12}\ \text{mm}^4\\
+t_e &= \frac{12\,I_{total}}{l_w^3} = \frac{12\,(1{,}663 \times 10^{12})}{5650^3} \;\Rightarrow\; \res{t_e = \SI{110,68}{mm}}
+\end{align*}
+$I_{par} = 2(22)(5650)^3/12$ y $I_{cel}$ (celda P60 de \textit{MurosEst-Rigi}) no dependen del refuerzo. Con 6 barras N.º 5 el mismo cálculo da \SI{94,41}{mm}, igual a la celda R60, lo que confirma que el procedimiento es el de la Tabla~13. El espesor sube un 17\,\%: el acero pasa de aportar 6,2 a 22,5\,mm del espesor efectivo.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\fill[mmuro] (0,0) rectangle (14.000,1.189);
+\fill[mcelda] (0.066,0.218) rectangle (0.276,0.971);
+\fill[mcelda] (0.435,0.218) rectangle (0.645,0.971);
+\fill[mcelda] (0.804,0.218) rectangle (1.015,0.971);
+\fill[mcelda] (1.173,0.218) rectangle (1.384,0.971);
+\fill[mcelda] (1.542,0.218) rectangle (1.753,0.971);
+\fill[mcelda] (1.911,0.218) rectangle (2.122,0.971);
+\fill[mcelda] (2.280,0.218) rectangle (2.491,0.971);
+\fill[mcelda] (2.650,0.218) rectangle (2.860,0.971);
+\fill[mcelda] (3.019,0.218) rectangle (3.229,0.971);
+\fill[mcelda] (3.388,0.218) rectangle (3.599,0.971);
+\fill[mcelda] (3.757,0.218) rectangle (3.968,0.971);
+\fill[mcelda] (4.126,0.218) rectangle (4.337,0.971);
+\fill[mcelda] (4.495,0.218) rectangle (4.706,0.971);
+\fill[mcelda] (4.864,0.218) rectangle (5.075,0.971);
+\fill[mcelda] (5.234,0.218) rectangle (5.444,0.971);
+\fill[mcelda] (5.603,0.218) rectangle (5.813,0.971);
+\fill[mcelda] (5.972,0.218) rectangle (6.182,0.971);
+\fill[mcelda] (6.341,0.218) rectangle (6.552,0.971);
+\fill[mcelda] (6.710,0.218) rectangle (6.921,0.971);
+\fill[mcelda] (7.079,0.218) rectangle (7.290,0.971);
+\fill[mcelda] (7.448,0.218) rectangle (7.659,0.971);
+\fill[mcelda] (7.818,0.218) rectangle (8.028,0.971);
+\fill[mcelda] (8.187,0.218) rectangle (8.397,0.971);
+\fill[mcelda] (8.556,0.218) rectangle (8.766,0.971);
+\fill[mcelda] (8.925,0.218) rectangle (9.136,0.971);
+\fill[mcelda] (9.294,0.218) rectangle (9.505,0.971);
+\fill[mcelda] (9.663,0.218) rectangle (9.874,0.971);
+\fill[mcelda] (10.032,0.218) rectangle (10.243,0.971);
+\fill[mcelda] (10.401,0.218) rectangle (10.612,0.971);
+\fill[mcelda] (10.771,0.218) rectangle (10.981,0.971);
+\fill[mcelda] (11.140,0.218) rectangle (11.350,0.971);
+\fill[mcelda] (11.509,0.218) rectangle (11.720,0.971);
+\fill[mcelda] (11.878,0.218) rectangle (12.089,0.971);
+\fill[mcelda] (12.247,0.218) rectangle (12.458,0.971);
+\fill[mcelda] (12.616,0.218) rectangle (12.827,0.971);
+\fill[mcelda] (12.985,0.218) rectangle (13.196,0.971);
+\fill[mcelda] (13.355,0.218) rectangle (13.565,0.971);
+\fill[mcelda] (13.724,0.218) rectangle (13.934,0.971);
+\fill[mrojo] (0.171,0.595) circle (0.06);
+\fill[mrojo] (0.930,0.595) circle (0.06);
+\fill[mrojo] (1.689,0.595) circle (0.06);
+\fill[mrojo] (2.447,0.595) circle (0.06);
+\fill[mrojo] (3.206,0.595) circle (0.06);
+\fill[mrojo] (3.965,0.595) circle (0.06);
+\fill[mrojo] (4.724,0.595) circle (0.06);
+\fill[mrojo] (5.482,0.595) circle (0.06);
+\fill[mrojo] (6.241,0.595) circle (0.06);
+\fill[mrojo] (7.000,0.595) circle (0.06);
+\fill[mrojo] (7.759,0.595) circle (0.06);
+\fill[mrojo] (8.518,0.595) circle (0.06);
+\fill[mrojo] (9.276,0.595) circle (0.06);
+\fill[mrojo] (10.035,0.595) circle (0.06);
+\fill[mrojo] (10.794,0.595) circle (0.06);
+\fill[mrojo] (11.553,0.595) circle (0.06);
+\fill[mrojo] (12.311,0.595) circle (0.06);
+\fill[mrojo] (13.070,0.595) circle (0.06);
+\fill[mrojo] (13.829,0.595) circle (0.06);
+\draw[thick] (0,0) rectangle (14.000,1.189);
+\draw[<->] (0,-0.35) -- (14.000,-0.35) node[midway,below,font=\small] {$l_w = \SI{5650}{mm}$};
+\draw[<->] (14.150,0) -- (14.150,1.189) node[midway,right,font=\small] {$t = \SI{120}{mm}$};
+\node[font=\small,anchor=west] at (0,1.639) {38 celdas inyectadas (gris) a \SI{150}{mm} \quad 19 barras N.º 6 (rojo), una cada dos celdas, $s \approx \SI{306}{mm}$};
+\end{tikzpicture}
+\caption{Planta de M14 con el refuerzo vertical de diseño. Escala vertical ampliada 4 veces.}
+\label{fig:m14planta}
+\end{figure}
+
+\subsection{Paso 9: efecto del refuerzo de M14 en las derivas y el período}
+
+El nuevo refuerzo se aplica a los cuatro M14; los demás muros conservan la barra N.º 5. M14 trabaja en la dirección X, así que solo cambian los desplazamientos de esa dirección. Las sumas del voladizo equivalente (Tabla~\ref{tab:sumas}) se actualizan con la diferencia de espesor de los cuatro muros, $\Delta t_e = 110{,}68 - 94{,}41 = \SI{16,27}{mm}$:
+\begin{align*}
+\textstyle\sum t_e l_w^3 &= 99{,}424 + 4\,(16{,}27)(5{,}65)^3/1000 = \SI{111,159}{m^4}\\
+\textstyle\sum t_e l_w &= 7{,}219 + 4\,(16{,}27)(5{,}65)/1000 = \SI{7,587}{m^2}
+\end{align*}
+
+\textbf{Ejemplo: aporte de $F_5$ al desplazamiento de la cubierta en X} con las nuevas sumas:
+\begin{align*}
+\delta_{5,F_5} &= \frac{1874{,}89(12{,}5)}{8\,630\,164}\left[\frac{12}{111{,}159}\left(\frac{12{,}5(12{,}5)}{2} - \frac{12{,}5^2}{6}\right) + \frac{3}{7{,}587}\right]\\
+&= 0{,}0027156\left[0{,}10795(52{,}083) + 0{,}3954\right] \;\Rightarrow\; \res{\delta_{5,F_5} = \SI{16,34}{mm}}
+\end{align*}
+Antes del cambio este aporte era \SI{18,20}{mm}.
+
+\begin{table}[H]
+\centering
+\caption{Desplazamientos en la dirección X (mm) con 19 barras N.º 6 en M14: aporte de cada fuerza, total y deriva de piso (hoja \textit{M14-19N6}, sección 3).}
+\label{tab:despX19}
+\small
+\begin{tabular}{G c c c c c c c c}
+\toprule
+\hdrow \hd{Nivel} & \hd{$h_x$ (m)} & \hd{por $F_5$} & \hd{por $F_4$} & \hd{por $F_3$} & \hd{por $F_2$} & \hd{por $F_1$} & \hd{$\delta_x$ (mm)} & \hd{Deriva (\%)} \\
+\midrule
+5 & 12,5 & 16,343 & 11,456 & 5,359 & 1,779 & 0,264 & 35,20 & 0,370 \\
+4 & 10,0 & 11,608 & 8,563 & 4,138 & 1,417 & 0,219 & 25,95 & 0,362 \\
+3 & 7,5 & 7,240 & 5,518 & 2,918 & 1,056 & 0,174 & 16,91 & 0,322 \\
+2 & 5,0 & 3,605 & 2,835 & 1,584 & 0,694 & 0,128 & 8,85 & 0,242 \\
+1 & 2,5 & 1,070 & 0,875 & 0,521 & 0,257 & 0,083 & 2,81 & 0,112 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Comparación de desplazamientos y derivas antes y después de reforzar M14. La dirección Y no cambia.}
+\label{tab:derivas19}
+\begin{tabular}{G c c c c c}
+\toprule
+\hdrow & \multicolumn{4}{c}{\hd{Dirección X}} & \hd{Dirección Y} \\
+\hdrow \hd{Piso} & \hd{$\delta$ con 6 N.º 5 (mm)} & \hd{$\delta$ con 19 N.º 6 (mm)} & \hd{Deriva con 6 N.º 5 (\%)} & \hd{Deriva con 19 N.º 6 (\%)} & \hd{Deriva (\%)} \\
+\midrule
+5 & 39,18 & 35,20 & 0,413 & 0,370 & 0,486 \\
+4 & 28,84 & 25,95 & 0,403 & 0,362 & 0,471 \\
+3 & 18,77 & 16,91 & 0,359 & 0,322 & 0,416 \\
+2 & 9,79 & 8,85 & 0,268 & 0,242 & 0,308 \\
+1 & 3,09 & 2,81 & 0,123 & 0,112 & 0,135 \\
+\midrule
+\rowcolor{cream} \textbf{Máxima} & & & \textbf{0,413} & \textbf{0,370} & \textbf{0,486} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Las derivas en X bajan cerca de un 10\,\%; la máxima pasa de 0,413 a 0,370\,\% en el piso 5. La deriva que controla el edificio sigue siendo la de Y, 0,486\,\% en el piso 5, que cumple el límite de 0,5\,\% y no cambia, porque M14 no aporta rigidez en esa dirección.
+
+\textbf{Período de Rayleigh en X.} Con los nuevos desplazamientos (Tabla~\ref{tab:despX19}), $\sum m_i\delta_i^2 = 0{,}39279$ y $\sum F_i\delta_i = 146{,}944$:
+\begin{equation*}
+T_X = 2\pi\sqrt{\frac{0{,}39279}{146{,}944}} \;\Rightarrow\; \res{T_X = \SI{0,325}{s}} \qquad (\text{antes } \SI{0,343}{s})
+\end{equation*}
+El período baja, sigue por debajo de $C_uT_a$ y queda en la meseta del espectro ($T < T_C = \SI{0,647}{s}$). Por eso $S_a = 0{,}71875\,g$ y $k = 1$ no cambian, y el cortante basal $V_s = \SI{6500,55}{kN}$ y las fuerzas $F_x$ de la Tabla~\ref{tab:fhe} siguen siendo las mismas. El acero adicional cambia el peso de los cuatro M14 en unos \SI{2,4}{kN} por nivel (0,13\,\%), una diferencia que no se tiene en cuenta.
+
+\subsection{Paso 10: cortante de M14 en cada piso}
+
+La rigidez de M14 con $t_e = \SI{110,68}{mm}$ se recalcula para las cinco alturas con la ecuación~8. Ejemplo, voladizo de \SI{12,5}{m} ($h/l_w = 12\,500/5650 = 2{,}2124$):
+\begin{equation*}
+k = \frac{8630{,}16\,(110{,}68)}{4(2{,}2124)^3 + 3(2{,}2124)} = \frac{955\,147}{49{,}953} = \SI{19121,0}{kN/m}
+\end{equation*}
+La suma de la dirección X cambia porque los cuatro M14 llevan el mismo refuerzo: $\sum k_{nueva} = \sum k + 4\,(k_{M14,nueva} - k_{M14})$. El cortante del piso que toma M14 es:
+\begin{equation}
+V_i = \frac{k_{M14,i}}{\sum k_{X,i}}\,V_{x,i}
+\end{equation}
+\textbf{Ejemplo: piso 1.} $V_1 = 0{,}12973 \times 6500{,}55 = \SI{843,29}{kN}$.
+
+\begin{table}[H]
+\centering
+\caption{Rigidez y cortante elástico de M14 por piso (hoja \textit{M14-19N6}, secciones 2 y 6). $V_x$ de la Tabla~\ref{tab:fhe}.}
+\label{tab:m14cortante}
+\small
+\begin{tabular}{G c c c c c c c}
+\toprule
+\hdrow \hd{Piso} & \hd{$h$ (m)} & \hd{$k_{M14}$ (kN/m)} & \hd{$\sum k_X$ (kN/m)} & \hd{$k/\sum k$} & \hd{$V_x$ (kN)} & \hd{$V_i$ M14 (kN)} & \hd{Otros muros X (\%)} \\
+\midrule
+5 & 12,5 & 19\,121 & 109\,432 & 0,17473 & 1\,874,89 & 327,60 & $-$10,3 \\
+4 & 10,0 & 34\,749 & 201\,701 & 0,17228 & 3\,725,16 & 641,76 & $-$10,1 \\
+3 & 7,5 & 71\,608 & 427\,436 & 0,16753 & 5\,112,86 & 856,56 & $-$9,8 \\
+2 & 5,0 & 175\,997 & 1\,121\,324 & 0,15695 & 6\,037,99 & 947,69 & $-$9,2 \\
+1 & 2,5 & 570\,591 & 4\,398\,464 & 0,12973 & 6\,500,55 & 843,29 & $-$7,6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La última columna indica cuánto cambia el cortante de los demás muros en X: todos bajan en la misma proporción, entre 7,6 y 10,3\,\%, porque M14 toma una parte mayor. M15, por ejemplo, pasa de \SI{435,83}{kN} a \SI{402,60}{kN} en el piso 1. La fracción de M14 en el piso 1 es menor que en los pisos altos: en un voladizo corto domina la deformación por cortante, que depende de $l_w$ y no de $l_w^3$, y allí los muros cortos aportan proporcionalmente más rigidez.
+
+\subsection{Paso 11: diagrama de momento de M14}
+
+El cortante es constante dentro de cada piso y cambia en cada nivel. El cambio es la fuerza que el diafragma le entrega al muro en ese nivel: $F_5 = V_5$ y $F_i = V_i - V_{i+1}$. Como $dM/dz = V$, el momento en la base del piso $i$ es el área del diagrama de cortante por encima de esa sección:
+\begin{equation}
+M_{base,i} = \sum_{j=5}^{i} V_j\,h_p \qquad h_p = \SI{2,5}{m}
+\end{equation}
+\textbf{Ejemplo: base del piso 4} ($h = \SI{7,5}{m}$). $M = (327{,}60 + 641{,}76)(2{,}5) = \SI{2423,40}{kN\cdot m}$.
+
+\begin{table}[H]
+\centering
+\caption{Cortante, fuerza equivalente por nivel y momento elástico de M14 (sin dividir por $R$).}
+\label{tab:m14momento}
+\begin{tabular}{G c c c c}
+\toprule
+\hdrow \hd{Piso} & \hd{$h$ nivel superior (m)} & \hd{$V_i$ (kN)} & \hd{$F$ equivalente en el nivel (kN)} & \hd{$M$ en la base del piso (kN·m)} \\
+\midrule
+5 & 12,5 & 327,60 & 327,60 & 819,00 \\
+4 & 10,0 & 641,76 & 314,16 & 2\,423,40 \\
+3 & 7,5 & 856,56 & 214,80 & 4\,564,80 \\
+2 & 5,0 & 947,69 & 91,13 & 6\,934,02 \\
+1 & 2,5 & 843,29 & $-$104,40 & 9\,042,23 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La fuerza equivalente del nivel 1 sale negativa (\SI{-104,40}{kN}). Es normal en sistemas de muros de rigideces distintas: en el piso 1 los muros cortos, dominados por el cortante, son proporcionalmente más rígidos y le quitan fuerza a M14, y el diafragma redistribuye. Lo importante es que el cortante y el momento salen del mismo diagrama. Si el momento se calculara con las fuerzas $(k/\sum k)\,F_x$ de cada nivel, estas sumarían más que el cortante de la base y el muro no estaría en equilibrio (línea discontinua de la Figura~\ref{fig:m14VM}).
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{scope}
+\fill[mazul!12] (0,6.00) -- (0.983,6.000) -- (0.983,4.800) -- (1.925,4.800) -- (1.925,3.600) -- (2.570,3.600) -- (2.570,2.400) -- (2.843,2.400) -- (2.843,1.200) -- (2.530,1.200) -- (2.530,0.000) -- (0,0);
+\draw[mazul,thick] (0,6.00) -- (0.983,6.000) -- (0.983,4.800) -- (1.925,4.800) -- (1.925,3.600) -- (2.570,3.600) -- (2.570,2.400) -- (2.843,2.400) -- (2.843,1.200) -- (2.530,1.200) -- (2.530,0.000) -- (0,0);
+\draw[->] (0,0) -- (3.6,0) node[below left,font=\small] {$V$ (kN)};
+\draw[->] (0,0) -- (0,6.4) node[left,font=\small] {$h$ (m)};
+\draw (-0.08,0.000) -- (0,0.000) node[left=2pt,font=\scriptsize] {0,0};
+\draw (-0.08,1.200) -- (0,1.200) node[left=2pt,font=\scriptsize] {2,5};
+\draw (-0.08,2.400) -- (0,2.400) node[left=2pt,font=\scriptsize] {5,0};
+\draw (-0.08,3.600) -- (0,3.600) node[left=2pt,font=\scriptsize] {7,5};
+\draw (-0.08,4.800) -- (0,4.800) node[left=2pt,font=\scriptsize] {10,0};
+\draw (-0.08,6.000) -- (0,6.000) node[left=2pt,font=\scriptsize] {12,5};
+\node[font=\scriptsize,right,mazul] at (0.983,5.400) {327,6};
+\node[font=\scriptsize,right,mazul] at (1.925,4.200) {641,8};
+\node[font=\scriptsize,right,mazul] at (2.570,3.000) {856,6};
+\node[font=\scriptsize,right,mazul] at (2.843,1.800) {947,7};
+\node[font=\scriptsize,right,mazul] at (2.530,0.600) {843,3};
+\end{scope}
+\begin{scope}[xshift=5.6cm]
+\draw[->] (0,0) -- (5.4,0) node[below left,font=\small] {$M$ (kN·m)};
+\draw[->] (0,0) -- (0,6.4);
+\draw (-0.08,0.000) -- (0,0.000) node[left=2pt,font=\scriptsize] {0,0};
+\draw (-0.08,1.200) -- (0,1.200) node[left=2pt,font=\scriptsize] {2,5};
+\draw (-0.08,2.400) -- (0,2.400) node[left=2pt,font=\scriptsize] {5,0};
+\draw (-0.08,3.600) -- (0,3.600) node[left=2pt,font=\scriptsize] {7,5};
+\draw (-0.08,4.800) -- (0,4.800) node[left=2pt,font=\scriptsize] {10,0};
+\draw (-0.08,6.000) -- (0,6.000) node[left=2pt,font=\scriptsize] {12,5};
+\draw[mazul,thick] (0.000,6.000) -- (0.409,4.800) -- (1.212,3.600) -- (2.282,2.400) -- (3.467,1.200) -- (4.521,0.000);
+\draw[mrojo,thick,dashed] (0.000,6.000) -- (0.389,4.800) -- (1.157,3.600) -- (2.199,2.400) -- (3.412,1.200) -- (4.695,0.000);
+\node[font=\scriptsize,right,mazul] at (0.409,4.800) {819};
+\node[font=\scriptsize,right,mazul] at (1.212,3.600) {2\,423};
+\node[font=\scriptsize,right,mazul] at (2.282,2.400) {4\,565};
+\node[font=\scriptsize,right,mazul] at (3.467,1.200) {6\,934};
+\node[font=\scriptsize,right,mazul] at (4.521,0.000) {9\,042};
+\draw[mazul,thick] (0.3,6.6) -- (0.8,6.6) node[right,font=\scriptsize,black] {Momento del diagrama de cortante};
+\draw[mrojo,thick,dashed] (0.3,6.25) -- (0.8,6.25) node[right,font=\scriptsize,black] {Momento con $(k/\sum k)F_x$ por nivel};
+\end{scope}
+\end{tikzpicture}
+\caption{Diagramas de cortante y de momento elásticos de M14.}
+\label{fig:m14VM}
+\end{figure}
+
+\subsection{Paso 12: carga axial en la sección crítica de cada piso}
+
+Las cargas de M14 salen de la fila 53 de la hoja \textit{CargaAxial-FHE} (M14 del apartamento 2, $A_{af} = \SI{4,68}{m^2}$, Tabla~12):
+\begin{itemize}
+  \item $F = \SI{20,71}{kN}$: carga muerta de la cubierta, $4{,}4250 \times 4{,}68$.
+  \item $J = \SI{54,88}{kN}$: un nivel típico, losa ($3{,}4456 \times 4{,}68$) más un piso de muro ($2{,}8584 \times 2{,}40 \times 5{,}65 = \SI{38,76}{kN}$).
+  \item $N = \SI{38,76}{kN}$: el muro del primer piso, que la hoja asigna al nivel base.
+  \item $G = K = \SI{8,424}{kN}$ por nivel: carga viva, $1{,}8 \times 4{,}68$.
+\end{itemize}
+La sección crítica del piso $i$ está en su base, debajo de su propio muro. Allí actúan la cubierta, los niveles típicos de encima y el muro del piso:
+\begin{equation}
+P_{D,i} = F + (5 - i)\,J + N \qquad\qquad P_{L,i} = G + (5 - i)\,K
+\end{equation}
+\textbf{Ejemplo: piso 5.} $P_D = 20{,}71 + 38{,}76 = \SI{59,47}{kN}$. \textbf{Piso 1.} $P_D = 20{,}71 + 4(54{,}88) + 38{,}76 = \SI{279,01}{kN}$, que es la carga acumulada en la base (celda P53).
+
+Las combinaciones de B.2.4.2 son $1{,}4D$; $1{,}2D + 1{,}6L$; $1{,}2D + 1{,}0L + 1{,}0E$ y $0{,}9D + 1{,}0E$. En las dos últimas, la carga axial sale de $D$ y $L$, y el cortante y el momento salen solo del sismo, porque las cargas de gravedad no producen fuerzas en el plano del muro.
+
+\begin{table}[H]
+\centering
+\caption{Carga axial de M14 en la base de cada piso y combinaciones de carga (kN).}
+\label{tab:m14axial}
+\begin{tabular}{G c c c c c c}
+\toprule
+\hdrow \hd{Piso} & \hd{$P_D$} & \hd{$P_L$} & \hd{$1{,}4D$} & \hd{$1{,}2D + 1{,}6L$} & \hd{$1{,}2D + L + E$} & \hd{$0{,}9D + E$} \\
+\midrule
+5 & 59,47 & 8,42 & 83,26 & 84,84 & 79,79 & 53,52 \\
+4 & 114,35 & 16,85 & 160,09 & 164,18 & 154,07 & 102,92 \\
+3 & 169,24 & 25,27 & 236,93 & 243,52 & 228,36 & 152,31 \\
+2 & 224,12 & 33,70 & 313,77 & 322,86 & 302,64 & 201,71 \\
+1 & 279,01 & 42,12 & 390,61 & 402,20 & 376,93 & 251,11 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Paso 13: fuerzas de diseño de M14}
+
+Las fuerzas sísmicas de diseño son las elásticas divididas por $R = 3{,}15$: $V_u = V/R$ y $M_u = M/R$. \textbf{Ejemplo: base del piso 1.}
+\begin{equation*}
+V_u = \frac{843{,}29}{3{,}15} \;\Rightarrow\; \res{V_u = \SI{267,71}{kN}} \qquad\qquad
+M_u = \frac{9042{,}23}{3{,}15} \;\Rightarrow\; \res{M_u = \SI{2870,55}{kN\cdot m}}
+\end{equation*}
+
+\begin{table}[H]
+\centering
+\caption{Fuerzas de diseño de M14 en la base de cada piso (hoja \textit{M14-19N6}, sección 6).}
+\label{tab:m14diseno}
+\begin{tabular}{G c c c c c c}
+\toprule
+\hdrow \hd{Piso} & \hd{$V$ (kN)} & \hd{$M$ (kN·m)} & \hd{$V_u$ (kN)} & \hd{$M_u$ (kN·m)} & \hd{$P_u$ $1{,}2D + L + E$} & \hd{$P_u$ $0{,}9D + E$} \\
+\midrule
+5 & 327,60 & 819,00 & 104,00 & 260,00 & 79,79 & 53,52 \\
+4 & 641,76 & 2\,423,40 & 203,73 & 769,33 & 154,07 & 102,92 \\
+3 & 856,56 & 4\,564,80 & 271,92 & 1\,449,14 & 228,36 & 152,31 \\
+2 & 947,69 & 6\,934,02 & 300,85 & 2\,201,28 & 302,64 & 201,71 \\
+1 & 843,29 & 9\,042,23 & 267,71 & 2\,870,55 & 376,93 & 251,11 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Las hojas \textit{Demanda} y \textit{Capacidad} del Excel conservan el procedimiento con el que se armaron y el refuerzo de la Sección~8. Las fuerzas de la Tabla~\ref{tab:m14diseno} son las que se usan en el diseño de las secciones siguientes.
+
+% ---------------------- DISEÑO A CORTANTE DE M14 ----------------------
+\section{Diseño a cortante del muro M14}
+\label{sec:m14cortante}
+
+\subsection{Paso 14: cortante que resiste la mampostería}
+
+Según D.5.8.4, el muro cumple si $V_u \leq \phi V_n$, con $V_n = V_m + V_s$ y $\phi = 0{,}60$ (D.5.1.5.2(c)). La mampostería resiste $V_m$ según la Tabla D.5.8-2, que depende de la relación $M_u/(V_u d)$, con $d = 0{,}8\,l_w$ cuando no se hace un análisis de compatibilidad de deformaciones:
+\begin{equation}
+V_m =
+\begin{cases}
+0{,}30\,A_{mv}\sqrt{f'_m} + 0{,}25\,P_u & \dfrac{M_u}{V_u d} \leq 0{,}25\\[8pt]
+\left[0{,}33 - 0{,}13\,\dfrac{M_u}{V_u d}\right]A_{mv}\sqrt{f'_m} + 0{,}25\,P_u & 0{,}25 < \dfrac{M_u}{V_u d} < 1{,}00\\[8pt]
+0{,}20\,A_{mv}\sqrt{f'_m} + 0{,}25\,P_u & \dfrac{M_u}{V_u d} \geq 1{,}00
+\end{cases}
+\end{equation}
+\begin{itemize}
+  \item $A_{mv}$ es el área neta del alma (D.5.4.5.2): $A_{mv} = l_w\,t_{e,ax} = 5{,}65 \times 0{,}08745 = \SI{0,49408}{m^2}$. Se usa el espesor de igual área ($t_{e,ax} = \SI{87,45}{mm}$, Sección~8.1), porque el mortero de pega va solo sobre las paredes (ajuste A-6).
+  \item $\sqrt{f'_m} = \sqrt{11{,}507} = \SI{3,3922}{MPa}$, así que $A_{mv}\sqrt{f'_m} = 0{,}49408 \times 1000 \times 3{,}3922 = \SI{1676,0}{kN}$.
+  \item $M_u$ es el momento que actúa junto con $V_u$ en la sección (D.5.8.4.2). La relación $M_u/(V_u d)$ se toma positiva y no mayor que 1.
+  \item $P_u$ es la carga axial de la misma combinación. Se usa $0{,}9D + E$, que tiene menos carga y da el menor $V_m$.
+\end{itemize}
+\textbf{Ejemplo: base del piso 1.} $M_u/(V_u d) = 2870{,}55/(267{,}71 \times 0{,}8 \times 5{,}65) = 2{,}372 > 1$, así que se usa 1:
+\begin{equation*}
+V_m = 0{,}20(1676{,}0) + 0{,}25(251{,}11) = 335{,}20 + 62{,}78 \;\Rightarrow\; \res{V_m = \SI{397,98}{kN}} \qquad \phi V_m = \SI{238,79}{kN}
+\end{equation*}
+\textbf{Ejemplo: piso 5.} $M_u/(V_u d) = 0{,}553$, entre 0,25 y 1: $V_m = (0{,}33 - 0{,}13 \times 0{,}553)(1676{,}0) + 0{,}25(53{,}52) = \SI{445,95}{kN}$.
+
+\subsection{Paso 15: refuerzo horizontal}
+
+D.5.8.4 establece que, si $V_u \geq \phi V_m$, el refuerzo debe tomar todo el cortante y $V_n = V_s$. En los pisos 1, 2 y 3 ocurre eso (Tabla~\ref{tab:m14cortante2}), de modo que allí solo cuenta el acero. El mayor requerimiento está en el piso 2:
+\begin{equation*}
+V_s \geq \frac{V_u}{\phi} = \frac{300{,}85}{0{,}60} = \SI{501,4}{kN}
+\end{equation*}
+El refuerzo horizontal de cortante se coloca en unidades especiales tipo viga, inyectadas con mortero de relleno (D.4.5.11.2), como exige D.7.2.1.1(b) para el sistema DES. Para ese caso el factor de eficiencia es $\eta = 0{,}70$; el valor 0,35 corresponde al refuerzo de junta (D.4.5.11.1), que es alambre y no cabe como barra en una junta de \SI{10}{mm}. Con $\rho_n = \eta A_v/(s\,b)$ y $A_{mv} = l_w\,b$, el ancho $b$ se cancela (ecuaciones D.5.8-7 y D.5.8-8):
+\begin{equation}
+V_s = \rho_n\,f_y\,A_{mv} = \frac{\eta\,A_v\,f_y\,l_w}{s}
+\end{equation}
+
+\begin{table}[H]
+\centering
+\caption{Alternativas de refuerzo horizontal para el piso 2. $\phi V_s$ se limita con $V_{n,\text{máx}}$ de la Tabla D.5.8-3.}
+\label{tab:m14horiz}
+\begin{tabular}{G c c c c c}
+\toprule
+\hdrow \hd{Refuerzo} & \hd{$\eta$} & \hd{$V_s$ (kN)} & \hd{$\phi V_s$ (kN)} & \hd{$V_u$ piso 2 (kN)} & \hd{¿Cumple?} \\
+\midrule
+N.º 3 @ 0,60 m & 0,35 & 98,6 & 59,2 & 300,9 & No \\
+N.º 3 @ 0,60 m & 0,70 & 197,3 & 118,4 & 300,9 & No \\
+N.º 4 @ 0,42 m & 0,70 & 501,0 & 300,6 & 300,9 & No \\
+\rowcolor{cream} \textbf{N.º 4 @ 0,35 m} & \textbf{0,70} & \textbf{601,2} & \textbf{331,8} & \textbf{300,9} & \textbf{Sí} \\
+N.º 5 @ 0,42 m & 0,70 & 782,8 & 331,8 & 300,9 & Sí \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Se adopta \textbf{una barra N.º 4 cada \SI{0,35}{m}}:
+\begin{equation*}
+V_s = \frac{0{,}70\,(126{,}68)(420)(5650)}{350} \;\Rightarrow\; \res{V_s = \SI{601,2}{kN}}
+\end{equation*}
+La separación tiene que ser un múltiplo de la altura de la hilada, $60 + 10 = \SI{70}{mm}$: \SI{0,35}{m} son 5 hiladas y \SI{0,42}{m} son 6. Con 6 hiladas el piso 2 queda por debajo por \SI{0,3}{kN}, así que se usan 5. Esta separación también cumple el límite de D.5.8.4.1 para la zona de posible articulación plástica ($s \leq 3t = \SI{360}{mm}$) y se mantiene en toda la altura por facilidad constructiva.
+
+\subsection{Verificación a cortante}
+
+El cortante nominal no puede superar el valor de la Tabla D.5.8-3: $0{,}50\,A_{mv}\sqrt{f'_m}$ si $M_u/(V_u d) \leq 0{,}25$; $(0{,}56 - 0{,}23\,M_u/(V_u d))\,A_{mv}\sqrt{f'_m}$ entre 0,25 y 1; y $0{,}33\,A_{mv}\sqrt{f'_m} = \SI{553,1}{kN}$ si $M_u/(V_u d) \geq 1$.
+
+\begin{table}[H]
+\centering
+\caption{Verificación a cortante de M14 con N.º 4 cada \SI{0,35}{m} en unidades tipo viga (kN).}
+\label{tab:m14cortante2}
+\small
+\begin{tabular}{G c c c c c c c c c}
+\toprule
+\hdrow \hd{Piso} & \hd{$M_u/(V_ud)$} & \hd{$V_m$} & \hd{$\phi V_m$} & \hd{$V_u$} & \hd{¿$V_u \geq \phi V_m$?} & \hd{$V_n$} & \hd{$V_{n,\text{máx}}$} & \hd{$\phi V_n$} & \hd{Cumple} \\
+\midrule
+5 & 0,553 & 446,0 & 267,6 & 104,0 & No, $V_m + V_s$ & 1\,047,2 & 725,4 & 435,2 & \checkmark \\
+4 & 0,835 & 396,8 & 238,1 & 203,7 & No, $V_m + V_s$ & 998,0 & 616,5 & 369,9 & \checkmark \\
+3 & 1,179 & 373,3 & 224,0 & 271,9 & Sí, $V_n = V_s$ & 601,2 & 553,1 & 331,8 & \checkmark \\
+2 & 1,619 & 385,6 & 231,4 & 300,9 & Sí, $V_n = V_s$ & 601,2 & 553,1 & 331,8 & \checkmark \\
+1 & 2,372 & 398,0 & 238,8 & 267,7 & Sí, $V_n = V_s$ & 601,2 & 553,1 & 331,8 & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Todos los pisos cumplen. El más exigido es el piso 2: $\phi V_n = \SI{331,8}{kN} \geq V_u = \SI{300,9}{kN}$, al 91\,\% de su capacidad.
+
+% ---------------------- DISEÑO A FLEXO-COMPRESIÓN DE M14 ----------------------
+\section{Diseño a flexo-compresión del muro M14}
+\label{sec:m14flexion}
+
+\subsection{Paso 16: resistencia a carga axial}
+
+Con 19 barras N.º 6, $A_{st} = 19 \times 285{,}02 = \SI{5415,4}{mm^2}$ y $A_e = \SI{494080}{mm^2}$ (Tabla~13). La esbeltez se evalúa con la altura libre $h' = \SI{2400}{mm}$ y el ancho real de la unidad, $t = \SI{120}{mm}$ (D.5.5.2):
+\begin{equation*}
+\frac{h'}{t} = \frac{2400}{120} = 20 \leq 30 \quad\Rightarrow\quad R_e = 1 - \left[\frac{h'}{42\,t}\right]^2 = 1 - \left[\frac{2400}{42(120)}\right]^2 = 0{,}7732
+\end{equation*}
+\begin{align*}
+P_o &= 0{,}80\,f'_m (A_e - A_{st}) + f_y A_{st} = 0{,}80(11{,}507)(494\,080 - 5415) + 420(5415) = \SI{6772,9}{kN}\\
+P_o &\leq f'_m A_e = 11{,}507(494\,080) = \SI{5685,3}{kN} \;\Rightarrow\; P_o = \SI{5685,3}{kN} \qquad \text{(D.5.5-1)}\\
+P_{n,\text{máx}} &= 0{,}80\,P_o R_e = 0{,}80(5685{,}3)(0{,}7732) \;\Rightarrow\; \res{P_{n,\text{máx}} = \SI{3516,9}{kN}} \qquad \phi P_{n,\text{máx}} = \SI{2110,1}{kN}
+\end{align*}
+La mayor carga axial mayorada, $1{,}2D + 1{,}6L$ en la base, es \SI{402,20}{kN}, muy por debajo de \SI{2110,1}{kN}~\checkmark.
+
+\subsection{Paso 17: diagrama de interacción}
+
+El diagrama se construye con las hipótesis de D.5.1.6: las secciones planas permanecen planas, la deformación máxima de la mampostería es $\varepsilon_{mu} = 0{,}003$, el bloque de compresión tiene un esfuerzo de $0{,}80\,f'_m$ en una profundidad $a = 0{,}85\,c$ sobre el ancho $t_{e,ax}$, el acero es elastoplástico con $f_y = \SI{420}{MPa}$ y la mampostería no resiste tracción. Para cada profundidad del eje neutro $c$:
+\begin{align}
+\varepsilon_{si} &= 0{,}003\,\frac{c - d_i}{c} \qquad f_{si} = E_s\varepsilon_{si},\ |f_{si}| \leq f_y \qquad C_m = 0{,}80\,f'_m\,a\,t_{e,ax}\\
+P_n &= C_m + \sum A_b f_{si} \qquad M_n = C_m\left(\frac{l_w}{2} - \frac{a}{2}\right) + \sum A_b f_{si}\left(\frac{l_w}{2} - d_i\right)
+\end{align}
+donde $d_i$ es la distancia de cada barra a la fibra más comprimida (positivo $f_{si}$ = compresión).
+
+\textbf{Ejemplo: base del piso 1 con $0{,}9D + E$} ($P_u = \SI{251,11}{kN}$). Se busca el $c$ con el que $P_n = P_u$; resulta $c = \SI{1679,5}{mm}$ ($c/l_w = 0{,}2972$):
+\begin{align*}
+a &= 0{,}85(1679{,}5) = \SI{1427,5}{mm} \qquad C_m = 0{,}80(11{,}507)(1427{,}5)(87{,}45)/1000 = \SI{1149,2}{kN}\\
+P_n &= 1149{,}2 + (-898{,}1) = \SI{251,1}{kN} = P_u\ \checkmark\\
+M_n &= 2426{,}2\ (\text{mampostería}) + 2609{,}4\ (\text{acero}) \;\Rightarrow\; \res{M_n = \SI{5035,6}{kN\cdot m}}
+\end{align*}
+9 barras fluyen a tracción y 2 a compresión (Tabla~\ref{tab:m14barras}).
+
+\begin{table}[H]
+\centering
+\caption{Deformación, esfuerzo y fuerza en cada barra para $c = \SI{1679,5}{mm}$ (base, $0{,}9D + E$).}
+\label{tab:m14barras}
+\small
+\begin{tabular}{G c c c c}
+\toprule
+\hdrow \hd{Barra} & \hd{$d_i$ (mm)} & \hd{$\varepsilon_s$ ($\times 10^{-3}$)} & \hd{$f_s$ (MPa)} & \hd{$A_b f_s$ (kN)} \\
+\midrule
+1 & 69 & 2,877 & 420,0 & 119,7 \\
+2 & 375 & 2,330 & 420,0 & 119,7 \\
+3 & 681 & 1,783 & 356,5 & 101,6 \\
+4 & 988 & 1,236 & 247,1 & 70,4 \\
+5 & 1\,294 & 0,689 & 137,7 & 39,3 \\
+6 & 1\,600 & 0,142 & 28,3 & 8,1 \\
+7 & 1\,906 & $-$0,405 & $-$81,1 & $-$23,1 \\
+8 & 2\,213 & $-$0,952 & $-$190,5 & $-$54,3 \\
+9 & 2\,519 & $-$1,499 & $-$299,9 & $-$85,5 \\
+10 & 2\,825 & $-$2,046 & $-$409,3 & $-$116,6 \\
+11 & 3\,131 & $-$2,593 & $-$420,0 & $-$119,7 \\
+12 & 3\,437 & $-$3,140 & $-$420,0 & $-$119,7 \\
+13 & 3\,744 & $-$3,687 & $-$420,0 & $-$119,7 \\
+14 & 4\,050 & $-$4,234 & $-$420,0 & $-$119,7 \\
+15 & 4\,356 & $-$4,781 & $-$420,0 & $-$119,7 \\
+16 & 4\,662 & $-$5,328 & $-$420,0 & $-$119,7 \\
+17 & 4\,969 & $-$5,875 & $-$420,0 & $-$119,7 \\
+18 & 5\,275 & $-$6,422 & $-$420,0 & $-$119,7 \\
+19 & 5\,581 & $-$6,969 & $-$420,0 & $-$119,7 \\
+\midrule
+\rowcolor{cream} \textbf{Suma} & & & & \textbf{-898,1} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Puntos principales del diagrama de interacción nominal de M14 con 19 barras N.º 6.}
+\label{tab:m14puntos}
+\begin{tabular}{G c c c}
+\toprule
+\hdrow \hd{Punto} & \hd{$c$ (mm)} & \hd{$P_n$ (kN)} & \hd{$M_n$ (kN·m)} \\
+\midrule
+$0{,}80\,P_oR_e$ & 3\,951,9 & 3\,516,9 & 5\,128,8 \\
+$\varepsilon_s = 0{,}002$ & 3\,348,6 & 2\,702,1 & 5\,694,3 \\
+Balanceado & 3\,282,9 & 2\,604,3 & 5\,752,9 \\
+$\varepsilon_s = 0{,}005$ & 2\,092,9 & 860,8 & 5\,587,6 \\
+$P = 0$ & 1\,507,3 & 0,0 & 4\,733,3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Paso 18: factor $\phi$ y verificación}
+
+Para flexo-compresión con fuerzas en el plano del muro, $\phi = 0{,}60$ (D.5.1.5.2(b)). La norma permite subirlo linealmente hasta 0,85 cuando $\phi P_n$ baja desde el menor de $0{,}10\,f'_m A_e = \SI{568,5}{kN}$ y $0{,}25\,P_b = \SI{561,6}{kN}$ hasta cero, si el refuerzo es simétrico y $f_y \leq \SI{420}{MPa}$. Para quedar del lado seguro, el diseño se verifica con $\phi = 0{,}60$ y el aumento se deja como margen.
+
+\begin{table}[H]
+\centering
+\caption{Verificación a flexo-compresión de M14 en la base de cada piso ($\phi = 0{,}60$; kN y kN·m).}
+\label{tab:m14flexion}
+\small
+\begin{tabular}{G c c c c c c c c}
+\toprule
+\hdrow \hd{Piso} & \hd{Combinación} & \hd{$P_u$} & \hd{$M_u$} & \hd{$c/l_w$} & \hd{$M_n$} & \hd{$\phi M_n$} & \hd{$M_u/\phi M_n$} & \hd{Cumple} \\
+\midrule
+5 & $1{,}2D + L + E$ & 79,8 & 260,0 & 0,2762 & 4\,831,7 & 2\,899,0 & 0,090 & \checkmark \\
+ & $0{,}9D + E$ & 53,5 & 260,0 & 0,2731 & 4\,799,4 & 2\,879,7 & 0,090 & \checkmark \\
+4 & $1{,}2D + L + E$ & 154,1 & 769,3 & 0,2853 & 4\,922,4 & 2\,953,4 & 0,260 & \checkmark \\
+ & $0{,}9D + E$ & 102,9 & 769,3 & 0,2790 & 4\,860,0 & 2\,916,0 & 0,264 & \checkmark \\
+3 & $1{,}2D + L + E$ & 228,4 & 1\,449,1 & 0,2946 & 5\,011,4 & 3\,006,8 & 0,482 & \checkmark \\
+ & $0{,}9D + E$ & 152,3 & 1\,449,1 & 0,2851 & 4\,920,2 & 2\,952,1 & 0,491 & \checkmark \\
+2 & $1{,}2D + L + E$ & 302,6 & 2\,201,3 & 0,3033 & 5\,090,1 & 3\,054,1 & 0,721 & \checkmark \\
+ & $0{,}9D + E$ & 201,7 & 2\,201,3 & 0,2913 & 4\,980,0 & 2\,988,0 & 0,737 & \checkmark \\
+1 & $1{,}2D + L + E$ & 376,9 & 2\,870,6 & 0,3122 & 5\,168,0 & 3\,100,8 & 0,926 & \checkmark \\
+ & $0{,}9D + E$ & 251,1 & 2\,870,6 & 0,2972 & 5\,035,6 & 3\,021,3 & 0,950 & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El caso que controla es la base del piso 1 con $0{,}9D + E$:
+\begin{equation*}
+\phi M_n = 0{,}60(5035{,}6) = \SI{3021,3}{kN\cdot m} \;\geq\; M_u = \SI{2870,6}{kN\cdot m} \;\Rightarrow\; \res{M_u/\phi M_n = 0{,}950\ \checkmark}
+\end{equation*}
+La combinación con menos carga axial controla porque el muro trabaja por debajo del punto balanceado (\SI{2604,3}{kN}): en esa zona la compresión aumenta la resistencia a flexión.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\draw[gray!30] (0.00,-3.00) -- (0.00,4.60); \node[below,font=\scriptsize] at (0.00,-3.00) {0};
+\draw[gray!30] (2.00,-3.00) -- (2.00,4.60); \node[below,font=\scriptsize] at (2.00,-3.00) {1\,000};
+\draw[gray!30] (4.00,-3.00) -- (4.00,4.60); \node[below,font=\scriptsize] at (4.00,-3.00) {2\,000};
+\draw[gray!30] (6.00,-3.00) -- (6.00,4.60); \node[below,font=\scriptsize] at (6.00,-3.00) {3\,000};
+\draw[gray!30] (8.00,-3.00) -- (8.00,4.60); \node[below,font=\scriptsize] at (8.00,-3.00) {4\,000};
+\draw[gray!30] (0,-3.00) -- (8.00,-3.00); \node[left,font=\scriptsize] at (0,-3.00) {-1\,500};
+\draw[gray!30] (0,-2.00) -- (8.00,-2.00); \node[left,font=\scriptsize] at (0,-2.00) {-1\,000};
+\draw[gray!30] (0,-1.00) -- (8.00,-1.00); \node[left,font=\scriptsize] at (0,-1.00) {-500};
+\draw[gray!30] (0,0.00) -- (8.00,0.00); \node[left,font=\scriptsize] at (0,0.00) {0};
+\draw[gray!30] (0,1.00) -- (8.00,1.00); \node[left,font=\scriptsize] at (0,1.00) {500};
+\draw[gray!30] (0,2.00) -- (8.00,2.00); \node[left,font=\scriptsize] at (0,2.00) {1\,000};
+\draw[gray!30] (0,3.00) -- (8.00,3.00); \node[left,font=\scriptsize] at (0,3.00) {1\,500};
+\draw[gray!30] (0,4.00) -- (8.00,4.00); \node[left,font=\scriptsize] at (0,4.00) {2\,000};
+\draw[gray!70] (0,0) -- (8.00,0);
+\draw[->] (0,-3.00) -- (0,4.70) node[above,font=\small] {$\phi P_n$ (kN)};
+\node[font=\small] at (4.00,-3.80) {$\phi M_n$ (kN·m)};
+\draw[mgris,thick,dashed] (0.000,-0.599) -- (0.014,-0.594) -- (0.043,-0.583) -- (0.081,-0.570) -- (0.311,-0.486) -- (0.511,-0.414) -- (0.658,-0.360) -- (0.780,-0.316) -- (0.891,-0.275) -- (0.995,-0.236) -- (1.091,-0.200) -- (1.176,-0.168) -- (1.265,-0.133) -- (1.357,-0.097) -- (1.452,-0.058) -- (1.549,-0.019) -- (1.649,0.023) -- (1.751,0.066) -- (1.854,0.110) -- (1.959,0.156) -- (2.089,0.218) -- (2.223,0.284) -- (2.355,0.350) -- (2.485,0.415) -- (2.612,0.480) -- (2.736,0.545) -- (2.858,0.611) -- (2.978,0.677) -- (3.096,0.743) -- (3.211,0.810) -- (3.329,0.889) -- (3.445,0.969) -- (3.557,1.048) -- (3.666,1.128) -- (3.771,1.208) -- (3.872,1.288) -- (3.969,1.368) -- (4.062,1.448) -- (4.146,1.536) -- (4.225,1.627) -- (4.299,1.718) -- (4.368,1.808) -- (4.432,1.899) -- (4.491,1.989) -- (4.545,2.080) -- (4.585,2.176) -- (4.614,2.276) -- (4.636,2.375) -- (4.654,2.475) -- (4.665,2.574) -- (4.670,2.674) -- (4.668,2.774) -- (4.639,2.881) -- (4.603,2.989) -- (4.561,3.096) -- (4.512,3.203) -- (4.456,3.311) -- (4.392,3.418) -- (4.318,3.525) -- (4.236,3.631) -- (4.146,3.738) -- (0.000,3.738);
+\draw[mazul,very thick] (0.000,-2.729) -- (0.013,-2.725) -- (0.040,-2.715) -- (0.076,-2.702) -- (0.329,-2.611) -- (0.605,-2.511) -- (0.795,-2.442) -- (0.943,-2.388) -- (1.070,-2.341) -- (1.184,-2.299) -- (1.307,-2.253) -- (1.509,-2.172) -- (1.686,-2.102) -- (1.848,-2.037) -- (1.998,-1.977) -- (2.192,-1.895) -- (2.397,-1.808) -- (2.587,-1.726) -- (2.766,-1.648) -- (2.983,-1.548) -- (3.191,-1.452) -- (3.386,-1.360) -- (3.594,-1.258) -- (3.806,-1.151) -- (4.006,-1.049) -- (4.210,-0.939) -- (4.417,-0.824) -- (4.612,-0.713) -- (4.812,-0.594) -- (5.006,-0.472) -- (5.186,-0.358) -- (5.366,-0.230) -- (5.538,-0.107) -- (5.705,0.020) -- (5.867,0.152) -- (6.021,0.281) -- (6.168,0.420) -- (6.308,0.555) -- (6.437,0.697) -- (6.560,0.839) -- (6.671,0.984) -- (6.773,1.132) -- (6.864,1.280) -- (6.940,1.432) -- (7.004,1.582) -- (7.052,1.738) -- (7.091,1.893) -- (7.112,2.054) -- (7.124,2.213) -- (7.116,2.378) -- (7.097,2.542) -- (7.058,2.711) -- (7.006,2.880) -- (6.935,3.052) -- (6.844,3.225) -- (6.736,3.399) -- (6.627,3.569) -- (6.514,3.736) -- (6.398,3.900) -- (6.279,4.061) -- (6.155,4.220) -- (0.000,4.220);
+\fill[mnaranja] (5.741,0.502) circle (0.07) node[below left,font=\scriptsize] {Piso 1, $0{,}9D+E$};
+\fill[mrojo] (5.741,0.754) circle (0.07) node[above left,font=\scriptsize] {Piso 1, $1{,}2D+L+E$};
+\fill[mnaranja] (4.403,0.403) circle (0.07) node[left,font=\scriptsize] {Piso 2, $0{,}9D+E$};
+\draw[mazul,very thick] (5.2,4.3) -- (5.8,4.3) node[right,font=\scriptsize,black] {19 N.º 6 (diseño)};
+\draw[mgris,thick,dashed] (5.2,3.9) -- (5.8,3.9) node[right,font=\scriptsize,black] {6 N.º 5 (Sección 8)};
+\end{tikzpicture}
+\caption{Diagrama de interacción de diseño de M14 ($\phi = 0{,}60$) con el refuerzo adoptado y con el de la Sección~8, y combinaciones de los pisos 1 y 2.}
+\label{fig:m14interaccion}
+\end{figure}
+
+\textbf{Resistencia mínima a flexión} (D.5.8.2). Para muros con todas las celdas inyectadas, $M_n \geq 1{,}8\,M_{cr}$, con $M_{cr} = f_r\,t\,l_w^2/6$ y $f_r = \SI{1,12}{MPa}$ (Tabla D.5.8-1: perforación vertical rellena, mortero de cemento portland y cal tipo H):
+\begin{equation*}
+M_{cr} = \frac{1{,}12(120)(5650)^2}{6} = \SI{715,1}{kN\cdot m} \qquad 1{,}8\,M_{cr} = \SI{1287,1}{kN\cdot m} \;\leq\; M_{n,\text{mín}} = \SI{4799,4}{kN\cdot m}\ \checkmark
+\end{equation*}
+
+% ---------------------- REQUISITOS DE REFUERZO DE M14 ----------------------
+\section{Requisitos de refuerzo y detalles del muro M14}
+\label{sec:m14detalles}
+
+La Tabla~\ref{tab:m14requisitos} reúne los requisitos del Título D para el refuerzo de M14. Las cuantías se evalúan sobre el área bruta del muro, con $t = \SI{120}{mm}$, como pide D.7.3.1(a). Para los límites de separación de D.7.2.1.1 se tomó la altura libre de un piso, $h = \SI{2,40}{m}$, que da el valor menor ($h/3 = \SI{800}{mm}$).
+
+\begin{table}[H]
+\centering
+\caption{Requisitos de la NSR-10 para el refuerzo de M14.}
+\label{tab:m14requisitos}
+\small
+\begin{tabular}{G c c c}
+\toprule
+\hdrow \hd{Requisito} & \hd{Artículo} & \hd{Valor} & \hd{Cumple} \\
+\midrule
+$\rho_v \geq 0{,}0007$ (área bruta) & D.7.3.1(a) & $5\,415/(5650 \times 120) = 0{,}00799$ & \checkmark \\
+$\rho_h \geq 0{,}0007$ (área bruta) & D.7.3.1(a) & $126{,}68/(350 \times 120) = 0{,}00302$ & \checkmark \\
+$\rho_v + \rho_h \geq 0{,}0020$ & D.7.3.1(b) & $0{,}01100$ & \checkmark \\
+$\rho_v \geq \rho_h/2$ & D.7.3.1(c) & $0{,}00799 \geq 0{,}00151$ & \checkmark \\
+Refuerzo vertical $\geq$ 1/3 del de cortante & D.7.2.1.1(c) & $0{,}00799 \geq 0{,}00101$ & \checkmark \\
+Separación vertical $\leq$ mín($l_w/3$; $h/3$; 1200 mm) & D.7.2.1.1(a), D.7.3.2(a) & $306 \leq \text{mín}(1883;\,800;\,1200)$ & \checkmark \\
+Separación horizontal $\leq$ mín($l_w/3$; $h/3$; 1200 mm) & D.7.2.1.1(b), D.7.3.3(b) & $350 \leq 800$ & \checkmark \\
+Al menos una N.º 4 en cada extremo & D.7.3.2(b) & $\text{N.º 6 en las celdas extremas}$ & \checkmark \\
+$d_b \leq$ N.º 6 y $\leq 76/3 = \SI{25,3}{mm}$ & D.4.2.2.1(c), (d) & $19{,}05\ \text{mm}$ & \checkmark \\
+Una barra por celda & D.4.2.3.1 & $\text{una cada dos celdas}$ & \checkmark \\
+Relleno entre barra y unidad $\geq$ 13 mm & D.4.2.3.3 & $(76 - 19{,}05)/2 = 28{,}5\ \text{mm}$ & \checkmark \\
+Recubrimiento $\geq$ 50 mm (barra $>$ N.º 5) & D.4.2.4.1 & $(120 - 19{,}05)/2 = 50{,}5\ \text{mm}$ & \checkmark \\
+2 N.º 3 en arranque, remate y en cada losa & D.7.3.3(c) & $\text{se indica en el detalle}$ & \checkmark \\
+$M_n \geq 1{,}8\,M_{cr}$ & D.5.8.2 & $4\,799{,}4 \geq 1\,287{,}1$ & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Articulación plástica} (D.5.8.4.1). El cortante asociado a la resistencia a flexión en la base es $V_u M_n/M_u = 267{,}7(5035{,}6)/2870{,}6 = \SI{469,6}{kN}$, menor que $V_n = \SI{601,2}{kN}$, de modo que en la base puede formarse una articulación plástica. Para ese caso la norma pide $V_n = V_s$ hasta una altura $l_w = \SI{5,65}{m}$ y $s \leq 3t = \SI{360}{mm}$. El diseño ya lo cumple: en los pisos 1 a 3 se toma $V_n = V_s$ y la separación es \SI{350}{mm}. El profesor indicó que esta verificación y los elementos de borde no se exigen en el curso; se deja anotada.
+
+\textbf{Refuerzo de M14.} En resumen, los cuatro M14 llevan:
+\begin{itemize}
+  \item Refuerzo vertical: 19 barras N.º 6, una cada dos celdas ($s \approx \SI{306}{mm}$), continuas en los cinco pisos. Todas las celdas se inyectan.
+  \item Refuerzo horizontal de cortante: una barra N.º 4 cada 5 hiladas (\SI{0,35}{m}) dentro de unidades especiales tipo viga inyectadas, con gancho estándar en los extremos (D.4.5.11.2(f)).
+  \item Dos barras N.º 3 en el arranque y en el remate del muro y al nivel de cada losa (D.7.3.3(c)).
+  \item Empalmes y anclajes según D.4.2.5.
+\end{itemize}
+
+% =====================================================================
+%  TEXTO SUGERIDO PARA ACTUALIZAR OTRAS SECCIONES (copiar donde corresponda)
+% =====================================================================
+%
+% --- Conclusiones: reemplazar el punto 4 y agregar al final ---
+% \item Todos los muros llevan barra N.º 5 como refuerzo vertical, excepto los cuatro M14, que llevan 19 barras N.º 6 (una cada dos celdas). Con ese refuerzo el espesor efectivo para rigidez de M14 es \SI{110,68}{mm}; en los demás muros va de 94,4 a 122,0~mm.
+% \item Con el refuerzo de M14, las derivas máximas son 0,486\,\% en Y y 0,370\,\% en X, en el quinto piso. El período de Rayleigh en X baja a \SI{0,325}{s} y sigue en la meseta, así que $V_s$ y las fuerzas por nivel no cambian.
+% \item El muro M14 resiste las solicitaciones de diseño con 19 N.º 6 verticales y una N.º 4 cada \SI{0,35}{m} en unidades tipo viga. La flexo-compresión controla en la base con $0{,}9D + E$ ($M_u/\phi M_n = 0{,}950$) y el cortante en el piso 2 ($V_u/\phi V_n = 0{,}907$).
+%
+% --- Ajustes: A-5 sigue pendiente; agregar al texto de A-5 ---
+% La torsión accidental aumentará el cortante y el momento de M14. Con un aumento cercano al 2\,\%, el piso 2 seguiría cumpliendo a cortante y la base a flexo-compresión, pero se debe verificar al completar la hoja de torsión.
+%
+% --- Anexo B (Tabla 23): filas nuevas ---
+% Refuerzo de M14 & M14-19N6 & C15, C16 & 19 N.º 6 \\
+% $t_e$ de M14 con 19 N.º 6 & M14-19N6 & C26 & 110,68 mm \\
+% Derivas en X con M14 reforzado & M14-19N6 & K46:K50 & máx. 0,370\,\% \\
+% $T_X$ de Rayleigh con M14 reforzado & M14-19N6 & D59 & 0,325 s \\
+% Fuerzas de diseño de M14 & M14-19N6 & G77:L81 & $V_u = 267{,}71$ kN, $M_u = 2870{,}55$ kN·m (base) \\
