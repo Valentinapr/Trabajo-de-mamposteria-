@@ -1,0 +1,40 @@
+name: Compilar memoria
+
+on:
+  push:
+    branches: [agregar-demanda-capacidad-diagint]
+    paths: [memoria_G06_revisada.zip, .github/workflows/compilar-memoria.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descomprimir memoria
+        run: mkdir build && unzip -q memoria_G06_revisada.zip -d build
+      - name: Compilar con pdfLaTeX
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: build
+          latexmk_use_pdflatex: true
+      - name: Guardar log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memoria-log
+          path: |
+            build/main.log
+            build/main.pdf
+      - name: Subir PDF a la rama
+        run: |
+          cp build/main.pdf MC_G-06.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add MC_G-06.pdf
+          git diff --cached --quiet || git commit -m "PDF de la memoria compilado [skip ci]"
+          git push
